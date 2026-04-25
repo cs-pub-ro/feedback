@@ -1,0 +1,5617 @@
+{
+  "attempts": [],
+  "totalattempts": 0,
+  "anonattempts": [
+    {
+      "id": 16600,
+      "courseid": 0,
+      "number": 1,
+      "responses": [
+        {
+          "id": 33200,
+          "name": "Subject",
+          "printval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)",
+          "rawval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)"
+        },
+        {
+          "id": 33201,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33202,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33203,
+          "name": "Is your assessment of this ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 33204,
+          "name": "What grade do you expect to...",
+          "printval": "6",
+          "rawval": "6"
+        },
+        {
+          "id": 33205,
+          "name": "Is the general workload in ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 33206,
+          "name": "Location / hardware and ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 33207,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 33208,
+          "name": "Does the course tutor have ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 33209,
+          "name": "Was the teaching method ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 33210,
+          "name": "Did the course stimulate ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33211,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 16601,
+      "courseid": 0,
+      "number": 2,
+      "responses": [
+        {
+          "id": 33212,
+          "name": "Subject",
+          "printval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)",
+          "rawval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)"
+        },
+        {
+          "id": 33213,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33214,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33215,
+          "name": "Is your assessment of this ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 33216,
+          "name": "What grade do you expect to...",
+          "printval": "6",
+          "rawval": "6"
+        },
+        {
+          "id": 33217,
+          "name": "Is the general workload in ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 33218,
+          "name": "Location / hardware and ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33219,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 33220,
+          "name": "Does the course tutor have ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 33221,
+          "name": "Was the teaching method ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33222,
+          "name": "Did the course stimulate ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 33223,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 16602,
+      "courseid": 0,
+      "number": 3,
+      "responses": [
+        {
+          "id": 33224,
+          "name": "Subject",
+          "printval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)",
+          "rawval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)"
+        },
+        {
+          "id": 33225,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33226,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33227,
+          "name": "Is your assessment of this ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33228,
+          "name": "What grade do you expect to...",
+          "printval": "8",
+          "rawval": "8"
+        },
+        {
+          "id": 33229,
+          "name": "Is the general workload in ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 33230,
+          "name": "Location / hardware and ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33231,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 33232,
+          "name": "Does the course tutor have ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 33233,
+          "name": "Was the teaching method ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 33234,
+          "name": "Did the course stimulate ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33235,
+          "name": "Other personal comments or ...",
+          "printval": "feedback scris",
+          "rawval": "feedback scris"
+        }
+      ]
+    },
+    {
+      "id": 16603,
+      "courseid": 0,
+      "number": 4,
+      "responses": [
+        {
+          "id": 33236,
+          "name": "Subject",
+          "printval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)",
+          "rawval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)"
+        },
+        {
+          "id": 33237,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33238,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33239,
+          "name": "Is your assessment of this ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 33240,
+          "name": "What grade do you expect to...",
+          "printval": "9",
+          "rawval": "9"
+        },
+        {
+          "id": 33241,
+          "name": "Is the general workload in ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 33242,
+          "name": "Location / hardware and ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33243,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 33244,
+          "name": "Does the course tutor have ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 33245,
+          "name": "Was the teaching method ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 33246,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 33247,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 16604,
+      "courseid": 0,
+      "number": 5,
+      "responses": [
+        {
+          "id": 33248,
+          "name": "Subject",
+          "printval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)",
+          "rawval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)"
+        },
+        {
+          "id": 33249,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33250,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33251,
+          "name": "Is your assessment of this ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 33252,
+          "name": "What grade do you expect to...",
+          "printval": "9",
+          "rawval": "9"
+        },
+        {
+          "id": 33253,
+          "name": "Is the general workload in ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 33254,
+          "name": "Location / hardware and ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 33255,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 33256,
+          "name": "Does the course tutor have ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 33257,
+          "name": "Was the teaching method ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 33258,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 33259,
+          "name": "Other personal comments or ...",
+          "printval": "feedback scris",
+          "rawval": "feedback scris"
+        }
+      ]
+    },
+    {
+      "id": 16605,
+      "courseid": 0,
+      "number": 6,
+      "responses": [
+        {
+          "id": 33260,
+          "name": "Subject",
+          "printval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)",
+          "rawval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)"
+        },
+        {
+          "id": 33261,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33262,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33263,
+          "name": "Is your assessment of this ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33264,
+          "name": "What grade do you expect to...",
+          "printval": "10",
+          "rawval": "10"
+        },
+        {
+          "id": 33265,
+          "name": "Is the general workload in ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 33266,
+          "name": "Location / hardware and ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 33267,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 33268,
+          "name": "Does the course tutor have ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 33269,
+          "name": "Was the teaching method ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 33270,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 33271,
+          "name": "Other personal comments or ...",
+          "printval": "feedback scris",
+          "rawval": "feedback scris"
+        }
+      ]
+    },
+    {
+      "id": 16606,
+      "courseid": 0,
+      "number": 7,
+      "responses": [
+        {
+          "id": 33272,
+          "name": "Subject",
+          "printval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)",
+          "rawval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)"
+        },
+        {
+          "id": 33273,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33274,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33275,
+          "name": "Is your assessment of this ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33276,
+          "name": "What grade do you expect to...",
+          "printval": "9",
+          "rawval": "9"
+        },
+        {
+          "id": 33277,
+          "name": "Is the general workload in ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 33278,
+          "name": "Location / hardware and ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 33279,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 33280,
+          "name": "Does the course tutor have ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 33281,
+          "name": "Was the teaching method ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33282,
+          "name": "Did the course stimulate ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33283,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 16607,
+      "courseid": 0,
+      "number": 8,
+      "responses": [
+        {
+          "id": 33284,
+          "name": "Subject",
+          "printval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)",
+          "rawval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)"
+        },
+        {
+          "id": 33285,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33286,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33287,
+          "name": "Is your assessment of this ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33288,
+          "name": "What grade do you expect to...",
+          "printval": "7",
+          "rawval": "7"
+        },
+        {
+          "id": 33289,
+          "name": "Is the general workload in ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 33290,
+          "name": "Location / hardware and ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 33291,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 33292,
+          "name": "Does the course tutor have ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 33293,
+          "name": "Was the teaching method ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 33294,
+          "name": "Did the course stimulate ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 33295,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 16608,
+      "courseid": 0,
+      "number": 9,
+      "responses": [
+        {
+          "id": 33296,
+          "name": "Subject",
+          "printval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)",
+          "rawval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)"
+        },
+        {
+          "id": 33297,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33298,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33299,
+          "name": "Is your assessment of this ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 33300,
+          "name": "What grade do you expect to...",
+          "printval": "7",
+          "rawval": "7"
+        },
+        {
+          "id": 33301,
+          "name": "Is the general workload in ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 33302,
+          "name": "Location / hardware and ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 33303,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 33304,
+          "name": "Does the course tutor have ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 33305,
+          "name": "Was the teaching method ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 33306,
+          "name": "Did the course stimulate ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 33307,
+          "name": "Other personal comments or ...",
+          "printval": "feedback scris",
+          "rawval": "feedback scris"
+        }
+      ]
+    },
+    {
+      "id": 16609,
+      "courseid": 0,
+      "number": 10,
+      "responses": [
+        {
+          "id": 33308,
+          "name": "Subject",
+          "printval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)",
+          "rawval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)"
+        },
+        {
+          "id": 33309,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33310,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33311,
+          "name": "Is your assessment of this ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 33312,
+          "name": "What grade do you expect to...",
+          "printval": "5",
+          "rawval": "5"
+        },
+        {
+          "id": 33313,
+          "name": "Is the general workload in ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 33314,
+          "name": "Location / hardware and ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 33315,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 33316,
+          "name": "Does the course tutor have ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 33317,
+          "name": "Was the teaching method ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 33318,
+          "name": "Did the course stimulate ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 33319,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 16610,
+      "courseid": 0,
+      "number": 11,
+      "responses": [
+        {
+          "id": 33320,
+          "name": "Subject",
+          "printval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)",
+          "rawval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)"
+        },
+        {
+          "id": 33321,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33322,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33323,
+          "name": "Is your assessment of this ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 33324,
+          "name": "What grade do you expect to...",
+          "printval": "7",
+          "rawval": "7"
+        },
+        {
+          "id": 33325,
+          "name": "Is the general workload in ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 33326,
+          "name": "Location / hardware and ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 33327,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 33328,
+          "name": "Does the course tutor have ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33329,
+          "name": "Was the teaching method ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 33330,
+          "name": "Did the course stimulate ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33331,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 16611,
+      "courseid": 0,
+      "number": 12,
+      "responses": [
+        {
+          "id": 33332,
+          "name": "Subject",
+          "printval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)",
+          "rawval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)"
+        },
+        {
+          "id": 33333,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33334,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33335,
+          "name": "Is your assessment of this ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 33336,
+          "name": "What grade do you expect to...",
+          "printval": "7",
+          "rawval": "7"
+        },
+        {
+          "id": 33337,
+          "name": "Is the general workload in ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 33338,
+          "name": "Location / hardware and ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 33339,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 33340,
+          "name": "Does the course tutor have ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33341,
+          "name": "Was the teaching method ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 33342,
+          "name": "Did the course stimulate ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 33343,
+          "name": "Other personal comments or ...",
+          "printval": "feedback scris",
+          "rawval": "feedback scris"
+        }
+      ]
+    },
+    {
+      "id": 16612,
+      "courseid": 0,
+      "number": 13,
+      "responses": [
+        {
+          "id": 33344,
+          "name": "Subject",
+          "printval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)",
+          "rawval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)"
+        },
+        {
+          "id": 33345,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33346,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33347,
+          "name": "Is your assessment of this ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 33348,
+          "name": "What grade do you expect to...",
+          "printval": "8",
+          "rawval": "8"
+        },
+        {
+          "id": 33349,
+          "name": "Is the general workload in ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 33350,
+          "name": "Location / hardware and ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 33351,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 33352,
+          "name": "Does the course tutor have ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33353,
+          "name": "Was the teaching method ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33354,
+          "name": "Did the course stimulate ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33355,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 16613,
+      "courseid": 0,
+      "number": 14,
+      "responses": [
+        {
+          "id": 33356,
+          "name": "Subject",
+          "printval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)",
+          "rawval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)"
+        },
+        {
+          "id": 33357,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33358,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33359,
+          "name": "Is your assessment of this ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 33360,
+          "name": "What grade do you expect to...",
+          "printval": "9",
+          "rawval": "9"
+        },
+        {
+          "id": 33361,
+          "name": "Is the general workload in ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 33362,
+          "name": "Location / hardware and ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 33363,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 33364,
+          "name": "Does the course tutor have ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 33365,
+          "name": "Was the teaching method ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33366,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 33367,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 16614,
+      "courseid": 0,
+      "number": 15,
+      "responses": [
+        {
+          "id": 33368,
+          "name": "Subject",
+          "printval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)",
+          "rawval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)"
+        },
+        {
+          "id": 33369,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33370,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33371,
+          "name": "Is your assessment of this ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33372,
+          "name": "What grade do you expect to...",
+          "printval": "8",
+          "rawval": "8"
+        },
+        {
+          "id": 33373,
+          "name": "Is the general workload in ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33374,
+          "name": "Location / hardware and ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 33375,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 33376,
+          "name": "Does the course tutor have ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 33377,
+          "name": "Was the teaching method ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33378,
+          "name": "Did the course stimulate ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 33379,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 16615,
+      "courseid": 0,
+      "number": 16,
+      "responses": [
+        {
+          "id": 33380,
+          "name": "Subject",
+          "printval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)",
+          "rawval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)"
+        },
+        {
+          "id": 33381,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33382,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33383,
+          "name": "Is your assessment of this ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 33384,
+          "name": "What grade do you expect to...",
+          "printval": "7",
+          "rawval": "7"
+        },
+        {
+          "id": 33385,
+          "name": "Is the general workload in ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 33386,
+          "name": "Location / hardware and ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 33387,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 33388,
+          "name": "Does the course tutor have ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 33389,
+          "name": "Was the teaching method ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 33390,
+          "name": "Did the course stimulate ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 33391,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 16616,
+      "courseid": 0,
+      "number": 17,
+      "responses": [
+        {
+          "id": 33392,
+          "name": "Subject",
+          "printval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)",
+          "rawval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)"
+        },
+        {
+          "id": 33393,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33394,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33395,
+          "name": "Is your assessment of this ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 33396,
+          "name": "What grade do you expect to...",
+          "printval": "9",
+          "rawval": "9"
+        },
+        {
+          "id": 33397,
+          "name": "Is the general workload in ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 33398,
+          "name": "Location / hardware and ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 33399,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 33400,
+          "name": "Does the course tutor have ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 33401,
+          "name": "Was the teaching method ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 33402,
+          "name": "Did the course stimulate ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 33403,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 16617,
+      "courseid": 0,
+      "number": 18,
+      "responses": [
+        {
+          "id": 33404,
+          "name": "Subject",
+          "printval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)",
+          "rawval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)"
+        },
+        {
+          "id": 33405,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33406,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33407,
+          "name": "Is your assessment of this ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 33408,
+          "name": "What grade do you expect to...",
+          "printval": "9",
+          "rawval": "9"
+        },
+        {
+          "id": 33409,
+          "name": "Is the general workload in ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 33410,
+          "name": "Location / hardware and ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 33411,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 33412,
+          "name": "Does the course tutor have ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 33413,
+          "name": "Was the teaching method ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 33414,
+          "name": "Did the course stimulate ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33415,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 16618,
+      "courseid": 0,
+      "number": 19,
+      "responses": [
+        {
+          "id": 33416,
+          "name": "Subject",
+          "printval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)",
+          "rawval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)"
+        },
+        {
+          "id": 33417,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33418,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33419,
+          "name": "Is your assessment of this ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 33420,
+          "name": "What grade do you expect to...",
+          "printval": "9",
+          "rawval": "9"
+        },
+        {
+          "id": 33421,
+          "name": "Is the general workload in ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 33422,
+          "name": "Location / hardware and ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 33423,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 33424,
+          "name": "Does the course tutor have ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 33425,
+          "name": "Was the teaching method ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 33426,
+          "name": "Did the course stimulate ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33427,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 16619,
+      "courseid": 0,
+      "number": 20,
+      "responses": [
+        {
+          "id": 33428,
+          "name": "Subject",
+          "printval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)",
+          "rawval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)"
+        },
+        {
+          "id": 33429,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33430,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33431,
+          "name": "Is your assessment of this ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33432,
+          "name": "What grade do you expect to...",
+          "printval": "7",
+          "rawval": "7"
+        },
+        {
+          "id": 33433,
+          "name": "Is the general workload in ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 33434,
+          "name": "Location / hardware and ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33435,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 33436,
+          "name": "Does the course tutor have ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 33437,
+          "name": "Was the teaching method ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33438,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 33439,
+          "name": "Other personal comments or ...",
+          "printval": "feedback scris",
+          "rawval": "feedback scris"
+        }
+      ]
+    },
+    {
+      "id": 16620,
+      "courseid": 0,
+      "number": 21,
+      "responses": [
+        {
+          "id": 33440,
+          "name": "Subject",
+          "printval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)",
+          "rawval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)"
+        },
+        {
+          "id": 33441,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33442,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33443,
+          "name": "Is your assessment of this ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 33444,
+          "name": "What grade do you expect to...",
+          "printval": "7",
+          "rawval": "7"
+        },
+        {
+          "id": 33445,
+          "name": "Is the general workload in ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 33446,
+          "name": "Location / hardware and ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33447,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 33448,
+          "name": "Does the course tutor have ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33449,
+          "name": "Was the teaching method ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33450,
+          "name": "Did the course stimulate ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 33451,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 16621,
+      "courseid": 0,
+      "number": 22,
+      "responses": [
+        {
+          "id": 33452,
+          "name": "Subject",
+          "printval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)",
+          "rawval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)"
+        },
+        {
+          "id": 33453,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33454,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33455,
+          "name": "Is your assessment of this ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 33456,
+          "name": "What grade do you expect to...",
+          "printval": "7",
+          "rawval": "7"
+        },
+        {
+          "id": 33457,
+          "name": "Is the general workload in ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33458,
+          "name": "Location / hardware and ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 33459,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 33460,
+          "name": "Does the course tutor have ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33461,
+          "name": "Was the teaching method ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 33462,
+          "name": "Did the course stimulate ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 33463,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 16622,
+      "courseid": 0,
+      "number": 23,
+      "responses": [
+        {
+          "id": 33464,
+          "name": "Subject",
+          "printval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)",
+          "rawval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)"
+        },
+        {
+          "id": 33465,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33466,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33467,
+          "name": "Is your assessment of this ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 33468,
+          "name": "What grade do you expect to...",
+          "printval": "5",
+          "rawval": "5"
+        },
+        {
+          "id": 33469,
+          "name": "Is the general workload in ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 33470,
+          "name": "Location / hardware and ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 33471,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 33472,
+          "name": "Does the course tutor have ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33473,
+          "name": "Was the teaching method ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 33474,
+          "name": "Did the course stimulate ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33475,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 16623,
+      "courseid": 0,
+      "number": 24,
+      "responses": [
+        {
+          "id": 33476,
+          "name": "Subject",
+          "printval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)",
+          "rawval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)"
+        },
+        {
+          "id": 33477,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33478,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33479,
+          "name": "Is your assessment of this ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 33480,
+          "name": "What grade do you expect to...",
+          "printval": "5",
+          "rawval": "5"
+        },
+        {
+          "id": 33481,
+          "name": "Is the general workload in ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33482,
+          "name": "Location / hardware and ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33483,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 33484,
+          "name": "Does the course tutor have ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33485,
+          "name": "Was the teaching method ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33486,
+          "name": "Did the course stimulate ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33487,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 16624,
+      "courseid": 0,
+      "number": 25,
+      "responses": [
+        {
+          "id": 33488,
+          "name": "Subject",
+          "printval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)",
+          "rawval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)"
+        },
+        {
+          "id": 33489,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33490,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33491,
+          "name": "Is your assessment of this ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 33492,
+          "name": "What grade do you expect to...",
+          "printval": "10",
+          "rawval": "10"
+        },
+        {
+          "id": 33493,
+          "name": "Is the general workload in ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 33494,
+          "name": "Location / hardware and ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 33495,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 33496,
+          "name": "Does the course tutor have ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 33497,
+          "name": "Was the teaching method ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 33498,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 33499,
+          "name": "Other personal comments or ...",
+          "printval": "feedback scris",
+          "rawval": "feedback scris"
+        }
+      ]
+    },
+    {
+      "id": 16625,
+      "courseid": 0,
+      "number": 26,
+      "responses": [
+        {
+          "id": 33500,
+          "name": "Subject",
+          "printval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)",
+          "rawval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)"
+        },
+        {
+          "id": 33501,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33502,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33503,
+          "name": "Is your assessment of this ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 33504,
+          "name": "What grade do you expect to...",
+          "printval": "9",
+          "rawval": "9"
+        },
+        {
+          "id": 33505,
+          "name": "Is the general workload in ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33506,
+          "name": "Location / hardware and ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 33507,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 33508,
+          "name": "Does the course tutor have ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 33509,
+          "name": "Was the teaching method ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 33510,
+          "name": "Did the course stimulate ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 33511,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 16626,
+      "courseid": 0,
+      "number": 27,
+      "responses": [
+        {
+          "id": 33512,
+          "name": "Subject",
+          "printval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)",
+          "rawval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)"
+        },
+        {
+          "id": 33513,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33514,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33515,
+          "name": "Is your assessment of this ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 33516,
+          "name": "What grade do you expect to...",
+          "printval": "10",
+          "rawval": "10"
+        },
+        {
+          "id": 33517,
+          "name": "Is the general workload in ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 33518,
+          "name": "Location / hardware and ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33519,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 33520,
+          "name": "Does the course tutor have ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 33521,
+          "name": "Was the teaching method ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 33522,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 33523,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 16627,
+      "courseid": 0,
+      "number": 28,
+      "responses": [
+        {
+          "id": 33524,
+          "name": "Subject",
+          "printval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)",
+          "rawval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)"
+        },
+        {
+          "id": 33525,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33526,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33527,
+          "name": "Is your assessment of this ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 33528,
+          "name": "What grade do you expect to...",
+          "printval": "10",
+          "rawval": "10"
+        },
+        {
+          "id": 33529,
+          "name": "Is the general workload in ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33530,
+          "name": "Location / hardware and ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 33531,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 33532,
+          "name": "Does the course tutor have ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 33533,
+          "name": "Was the teaching method ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 33534,
+          "name": "Did the course stimulate ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 33535,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 16628,
+      "courseid": 0,
+      "number": 29,
+      "responses": [
+        {
+          "id": 33536,
+          "name": "Subject",
+          "printval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)",
+          "rawval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)"
+        },
+        {
+          "id": 33537,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33538,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33539,
+          "name": "Is your assessment of this ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 33540,
+          "name": "What grade do you expect to...",
+          "printval": "7",
+          "rawval": "7"
+        },
+        {
+          "id": 33541,
+          "name": "Is the general workload in ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33542,
+          "name": "Location / hardware and ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 33543,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 33544,
+          "name": "Does the course tutor have ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 33545,
+          "name": "Was the teaching method ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 33546,
+          "name": "Did the course stimulate ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 33547,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 16629,
+      "courseid": 0,
+      "number": 30,
+      "responses": [
+        {
+          "id": 33548,
+          "name": "Subject",
+          "printval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)",
+          "rawval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)"
+        },
+        {
+          "id": 33549,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33550,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33551,
+          "name": "Is your assessment of this ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 33552,
+          "name": "What grade do you expect to...",
+          "printval": "5",
+          "rawval": "5"
+        },
+        {
+          "id": 33553,
+          "name": "Is the general workload in ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 33554,
+          "name": "Location / hardware and ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 33555,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 33556,
+          "name": "Does the course tutor have ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 33557,
+          "name": "Was the teaching method ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 33558,
+          "name": "Did the course stimulate ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33559,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 16630,
+      "courseid": 0,
+      "number": 31,
+      "responses": [
+        {
+          "id": 33560,
+          "name": "Subject",
+          "printval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)",
+          "rawval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)"
+        },
+        {
+          "id": 33561,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33562,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33563,
+          "name": "Is your assessment of this ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 33564,
+          "name": "What grade do you expect to...",
+          "printval": "5",
+          "rawval": "5"
+        },
+        {
+          "id": 33565,
+          "name": "Is the general workload in ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 33566,
+          "name": "Location / hardware and ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33567,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 33568,
+          "name": "Does the course tutor have ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 33569,
+          "name": "Was the teaching method ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 33570,
+          "name": "Did the course stimulate ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33571,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 16631,
+      "courseid": 0,
+      "number": 32,
+      "responses": [
+        {
+          "id": 33572,
+          "name": "Subject",
+          "printval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)",
+          "rawval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)"
+        },
+        {
+          "id": 33573,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33574,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33575,
+          "name": "Is your assessment of this ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 33576,
+          "name": "What grade do you expect to...",
+          "printval": "7",
+          "rawval": "7"
+        },
+        {
+          "id": 33577,
+          "name": "Is the general workload in ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 33578,
+          "name": "Location / hardware and ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 33579,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 33580,
+          "name": "Does the course tutor have ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33581,
+          "name": "Was the teaching method ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 33582,
+          "name": "Did the course stimulate ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 33583,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 16632,
+      "courseid": 0,
+      "number": 33,
+      "responses": [
+        {
+          "id": 33584,
+          "name": "Subject",
+          "printval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)",
+          "rawval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)"
+        },
+        {
+          "id": 33585,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33586,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33587,
+          "name": "Is your assessment of this ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 33588,
+          "name": "What grade do you expect to...",
+          "printval": "8",
+          "rawval": "8"
+        },
+        {
+          "id": 33589,
+          "name": "Is the general workload in ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 33590,
+          "name": "Location / hardware and ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 33591,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 33592,
+          "name": "Does the course tutor have ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 33593,
+          "name": "Was the teaching method ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 33594,
+          "name": "Did the course stimulate ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 33595,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 16633,
+      "courseid": 0,
+      "number": 34,
+      "responses": [
+        {
+          "id": 33596,
+          "name": "Subject",
+          "printval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)",
+          "rawval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)"
+        },
+        {
+          "id": 33597,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33598,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33599,
+          "name": "Is your assessment of this ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33600,
+          "name": "What grade do you expect to...",
+          "printval": "8",
+          "rawval": "8"
+        },
+        {
+          "id": 33601,
+          "name": "Is the general workload in ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 33602,
+          "name": "Location / hardware and ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33603,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 33604,
+          "name": "Does the course tutor have ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 33605,
+          "name": "Was the teaching method ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 33606,
+          "name": "Did the course stimulate ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 33607,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 16634,
+      "courseid": 0,
+      "number": 35,
+      "responses": [
+        {
+          "id": 33608,
+          "name": "Subject",
+          "printval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)",
+          "rawval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)"
+        },
+        {
+          "id": 33609,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33610,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33611,
+          "name": "Is your assessment of this ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33612,
+          "name": "What grade do you expect to...",
+          "printval": "7",
+          "rawval": "7"
+        },
+        {
+          "id": 33613,
+          "name": "Is the general workload in ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 33614,
+          "name": "Location / hardware and ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 33615,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 33616,
+          "name": "Does the course tutor have ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 33617,
+          "name": "Was the teaching method ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33618,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 33619,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 16635,
+      "courseid": 0,
+      "number": 36,
+      "responses": [
+        {
+          "id": 33620,
+          "name": "Subject",
+          "printval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)",
+          "rawval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)"
+        },
+        {
+          "id": 33621,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33622,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33623,
+          "name": "Is your assessment of this ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 33624,
+          "name": "What grade do you expect to...",
+          "printval": "7",
+          "rawval": "7"
+        },
+        {
+          "id": 33625,
+          "name": "Is the general workload in ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 33626,
+          "name": "Location / hardware and ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 33627,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 33628,
+          "name": "Does the course tutor have ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33629,
+          "name": "Was the teaching method ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 33630,
+          "name": "Did the course stimulate ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33631,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 16636,
+      "courseid": 0,
+      "number": 37,
+      "responses": [
+        {
+          "id": 33632,
+          "name": "Subject",
+          "printval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)",
+          "rawval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)"
+        },
+        {
+          "id": 33633,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33634,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33635,
+          "name": "Is your assessment of this ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 33636,
+          "name": "What grade do you expect to...",
+          "printval": "9",
+          "rawval": "9"
+        },
+        {
+          "id": 33637,
+          "name": "Is the general workload in ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 33638,
+          "name": "Location / hardware and ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 33639,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 33640,
+          "name": "Does the course tutor have ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33641,
+          "name": "Was the teaching method ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33642,
+          "name": "Did the course stimulate ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33643,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 16637,
+      "courseid": 0,
+      "number": 38,
+      "responses": [
+        {
+          "id": 33644,
+          "name": "Subject",
+          "printval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)",
+          "rawval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)"
+        },
+        {
+          "id": 33645,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33646,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33647,
+          "name": "Is your assessment of this ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 33648,
+          "name": "What grade do you expect to...",
+          "printval": "7",
+          "rawval": "7"
+        },
+        {
+          "id": 33649,
+          "name": "Is the general workload in ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 33650,
+          "name": "Location / hardware and ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 33651,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 33652,
+          "name": "Does the course tutor have ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 33653,
+          "name": "Was the teaching method ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 33654,
+          "name": "Did the course stimulate ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 33655,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 16638,
+      "courseid": 0,
+      "number": 39,
+      "responses": [
+        {
+          "id": 33656,
+          "name": "Subject",
+          "printval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)",
+          "rawval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)"
+        },
+        {
+          "id": 33657,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33658,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33659,
+          "name": "Is your assessment of this ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 33660,
+          "name": "What grade do you expect to...",
+          "printval": "8",
+          "rawval": "8"
+        },
+        {
+          "id": 33661,
+          "name": "Is the general workload in ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 33662,
+          "name": "Location / hardware and ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 33663,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 33664,
+          "name": "Does the course tutor have ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 33665,
+          "name": "Was the teaching method ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33666,
+          "name": "Did the course stimulate ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 33667,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 16639,
+      "courseid": 0,
+      "number": 40,
+      "responses": [
+        {
+          "id": 33668,
+          "name": "Subject",
+          "printval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)",
+          "rawval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)"
+        },
+        {
+          "id": 33669,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33670,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33671,
+          "name": "Is your assessment of this ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 33672,
+          "name": "What grade do you expect to...",
+          "printval": "7",
+          "rawval": "7"
+        },
+        {
+          "id": 33673,
+          "name": "Is the general workload in ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 33674,
+          "name": "Location / hardware and ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33675,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 33676,
+          "name": "Does the course tutor have ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 33677,
+          "name": "Was the teaching method ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 33678,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 33679,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 16640,
+      "courseid": 0,
+      "number": 41,
+      "responses": [
+        {
+          "id": 33680,
+          "name": "Subject",
+          "printval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)",
+          "rawval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)"
+        },
+        {
+          "id": 33681,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33682,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33683,
+          "name": "Is your assessment of this ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 33684,
+          "name": "What grade do you expect to...",
+          "printval": "10",
+          "rawval": "10"
+        },
+        {
+          "id": 33685,
+          "name": "Is the general workload in ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 33686,
+          "name": "Location / hardware and ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 33687,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 33688,
+          "name": "Does the course tutor have ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33689,
+          "name": "Was the teaching method ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 33690,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 33691,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 16641,
+      "courseid": 0,
+      "number": 42,
+      "responses": [
+        {
+          "id": 33692,
+          "name": "Subject",
+          "printval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)",
+          "rawval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)"
+        },
+        {
+          "id": 33693,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33694,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33695,
+          "name": "Is your assessment of this ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 33696,
+          "name": "What grade do you expect to...",
+          "printval": "10",
+          "rawval": "10"
+        },
+        {
+          "id": 33697,
+          "name": "Is the general workload in ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33698,
+          "name": "Location / hardware and ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 33699,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 33700,
+          "name": "Does the course tutor have ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33701,
+          "name": "Was the teaching method ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 33702,
+          "name": "Did the course stimulate ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 33703,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 16642,
+      "courseid": 0,
+      "number": 43,
+      "responses": [
+        {
+          "id": 33704,
+          "name": "Subject",
+          "printval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)",
+          "rawval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)"
+        },
+        {
+          "id": 33705,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33706,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33707,
+          "name": "Is your assessment of this ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 33708,
+          "name": "What grade do you expect to...",
+          "printval": "9",
+          "rawval": "9"
+        },
+        {
+          "id": 33709,
+          "name": "Is the general workload in ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 33710,
+          "name": "Location / hardware and ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 33711,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 33712,
+          "name": "Does the course tutor have ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 33713,
+          "name": "Was the teaching method ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 33714,
+          "name": "Did the course stimulate ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 33715,
+          "name": "Other personal comments or ...",
+          "printval": "feedback scris",
+          "rawval": "feedback scris"
+        }
+      ]
+    },
+    {
+      "id": 16643,
+      "courseid": 0,
+      "number": 44,
+      "responses": [
+        {
+          "id": 33716,
+          "name": "Subject",
+          "printval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)",
+          "rawval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)"
+        },
+        {
+          "id": 33717,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33718,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33719,
+          "name": "Is your assessment of this ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 33720,
+          "name": "What grade do you expect to...",
+          "printval": "10",
+          "rawval": "10"
+        },
+        {
+          "id": 33721,
+          "name": "Is the general workload in ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33722,
+          "name": "Location / hardware and ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33723,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 33724,
+          "name": "Does the course tutor have ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 33725,
+          "name": "Was the teaching method ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 33726,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 33727,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 16644,
+      "courseid": 0,
+      "number": 45,
+      "responses": [
+        {
+          "id": 33728,
+          "name": "Subject",
+          "printval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)",
+          "rawval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)"
+        },
+        {
+          "id": 33729,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33730,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33731,
+          "name": "Is your assessment of this ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 33732,
+          "name": "What grade do you expect to...",
+          "printval": "5",
+          "rawval": "5"
+        },
+        {
+          "id": 33733,
+          "name": "Is the general workload in ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 33734,
+          "name": "Location / hardware and ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 33735,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 33736,
+          "name": "Does the course tutor have ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33737,
+          "name": "Was the teaching method ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 33738,
+          "name": "Did the course stimulate ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 33739,
+          "name": "Other personal comments or ...",
+          "printval": "feedback scris",
+          "rawval": "feedback scris"
+        }
+      ]
+    },
+    {
+      "id": 16645,
+      "courseid": 0,
+      "number": 46,
+      "responses": [
+        {
+          "id": 33740,
+          "name": "Subject",
+          "printval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)",
+          "rawval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)"
+        },
+        {
+          "id": 33741,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33742,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33743,
+          "name": "Is your assessment of this ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 33744,
+          "name": "What grade do you expect to...",
+          "printval": "9",
+          "rawval": "9"
+        },
+        {
+          "id": 33745,
+          "name": "Is the general workload in ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 33746,
+          "name": "Location / hardware and ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33747,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 33748,
+          "name": "Does the course tutor have ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 33749,
+          "name": "Was the teaching method ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 33750,
+          "name": "Did the course stimulate ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 33751,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 16646,
+      "courseid": 0,
+      "number": 47,
+      "responses": [
+        {
+          "id": 33752,
+          "name": "Subject",
+          "printval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)",
+          "rawval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)"
+        },
+        {
+          "id": 33753,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33754,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33755,
+          "name": "Is your assessment of this ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33756,
+          "name": "What grade do you expect to...",
+          "printval": "8",
+          "rawval": "8"
+        },
+        {
+          "id": 33757,
+          "name": "Is the general workload in ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 33758,
+          "name": "Location / hardware and ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 33759,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 33760,
+          "name": "Does the course tutor have ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 33761,
+          "name": "Was the teaching method ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 33762,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 33763,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 16647,
+      "courseid": 0,
+      "number": 48,
+      "responses": [
+        {
+          "id": 33764,
+          "name": "Subject",
+          "printval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)",
+          "rawval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)"
+        },
+        {
+          "id": 33765,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33766,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33767,
+          "name": "Is your assessment of this ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 33768,
+          "name": "What grade do you expect to...",
+          "printval": "5",
+          "rawval": "5"
+        },
+        {
+          "id": 33769,
+          "name": "Is the general workload in ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33770,
+          "name": "Location / hardware and ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 33771,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 33772,
+          "name": "Does the course tutor have ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33773,
+          "name": "Was the teaching method ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 33774,
+          "name": "Did the course stimulate ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 33775,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 16648,
+      "courseid": 0,
+      "number": 49,
+      "responses": [
+        {
+          "id": 33776,
+          "name": "Subject",
+          "printval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)",
+          "rawval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)"
+        },
+        {
+          "id": 33777,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33778,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33779,
+          "name": "Is your assessment of this ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33780,
+          "name": "What grade do you expect to...",
+          "printval": "9",
+          "rawval": "9"
+        },
+        {
+          "id": 33781,
+          "name": "Is the general workload in ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 33782,
+          "name": "Location / hardware and ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 33783,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 33784,
+          "name": "Does the course tutor have ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 33785,
+          "name": "Was the teaching method ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 33786,
+          "name": "Did the course stimulate ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 33787,
+          "name": "Other personal comments or ...",
+          "printval": "feedback scris",
+          "rawval": "feedback scris"
+        }
+      ]
+    },
+    {
+      "id": 16649,
+      "courseid": 0,
+      "number": 50,
+      "responses": [
+        {
+          "id": 33788,
+          "name": "Subject",
+          "printval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)",
+          "rawval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)"
+        },
+        {
+          "id": 33789,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33790,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33791,
+          "name": "Is your assessment of this ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 33792,
+          "name": "What grade do you expect to...",
+          "printval": "9",
+          "rawval": "9"
+        },
+        {
+          "id": 33793,
+          "name": "Is the general workload in ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 33794,
+          "name": "Location / hardware and ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33795,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 33796,
+          "name": "Does the course tutor have ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33797,
+          "name": "Was the teaching method ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33798,
+          "name": "Did the course stimulate ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33799,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 16650,
+      "courseid": 0,
+      "number": 51,
+      "responses": [
+        {
+          "id": 33800,
+          "name": "Subject",
+          "printval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)",
+          "rawval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)"
+        },
+        {
+          "id": 33801,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33802,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33803,
+          "name": "Is your assessment of this ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 33804,
+          "name": "What grade do you expect to...",
+          "printval": "10",
+          "rawval": "10"
+        },
+        {
+          "id": 33805,
+          "name": "Is the general workload in ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 33806,
+          "name": "Location / hardware and ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 33807,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 33808,
+          "name": "Does the course tutor have ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 33809,
+          "name": "Was the teaching method ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 33810,
+          "name": "Did the course stimulate ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33811,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 16651,
+      "courseid": 0,
+      "number": 52,
+      "responses": [
+        {
+          "id": 33812,
+          "name": "Subject",
+          "printval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)",
+          "rawval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)"
+        },
+        {
+          "id": 33813,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33814,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33815,
+          "name": "Is your assessment of this ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 33816,
+          "name": "What grade do you expect to...",
+          "printval": "9",
+          "rawval": "9"
+        },
+        {
+          "id": 33817,
+          "name": "Is the general workload in ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 33818,
+          "name": "Location / hardware and ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 33819,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 33820,
+          "name": "Does the course tutor have ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 33821,
+          "name": "Was the teaching method ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 33822,
+          "name": "Did the course stimulate ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 33823,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 16652,
+      "courseid": 0,
+      "number": 53,
+      "responses": [
+        {
+          "id": 33824,
+          "name": "Subject",
+          "printval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)",
+          "rawval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)"
+        },
+        {
+          "id": 33825,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33826,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33827,
+          "name": "Is your assessment of this ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 33828,
+          "name": "What grade do you expect to...",
+          "printval": "10",
+          "rawval": "10"
+        },
+        {
+          "id": 33829,
+          "name": "Is the general workload in ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33830,
+          "name": "Location / hardware and ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 33831,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 33832,
+          "name": "Does the course tutor have ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 33833,
+          "name": "Was the teaching method ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 33834,
+          "name": "Did the course stimulate ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 33835,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 16653,
+      "courseid": 0,
+      "number": 54,
+      "responses": [
+        {
+          "id": 33836,
+          "name": "Subject",
+          "printval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)",
+          "rawval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)"
+        },
+        {
+          "id": 33837,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33838,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33839,
+          "name": "Is your assessment of this ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33840,
+          "name": "What grade do you expect to...",
+          "printval": "7",
+          "rawval": "7"
+        },
+        {
+          "id": 33841,
+          "name": "Is the general workload in ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 33842,
+          "name": "Location / hardware and ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33843,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 33844,
+          "name": "Does the course tutor have ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 33845,
+          "name": "Was the teaching method ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 33846,
+          "name": "Did the course stimulate ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 33847,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 16654,
+      "courseid": 0,
+      "number": 55,
+      "responses": [
+        {
+          "id": 33848,
+          "name": "Subject",
+          "printval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)",
+          "rawval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)"
+        },
+        {
+          "id": 33849,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33850,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33851,
+          "name": "Is your assessment of this ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33852,
+          "name": "What grade do you expect to...",
+          "printval": "10",
+          "rawval": "10"
+        },
+        {
+          "id": 33853,
+          "name": "Is the general workload in ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 33854,
+          "name": "Location / hardware and ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33855,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 33856,
+          "name": "Does the course tutor have ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 33857,
+          "name": "Was the teaching method ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 33858,
+          "name": "Did the course stimulate ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 33859,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 16655,
+      "courseid": 0,
+      "number": 56,
+      "responses": [
+        {
+          "id": 33860,
+          "name": "Subject",
+          "printval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)",
+          "rawval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)"
+        },
+        {
+          "id": 33861,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33862,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33863,
+          "name": "Is your assessment of this ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 33864,
+          "name": "What grade do you expect to...",
+          "printval": "7",
+          "rawval": "7"
+        },
+        {
+          "id": 33865,
+          "name": "Is the general workload in ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 33866,
+          "name": "Location / hardware and ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 33867,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 33868,
+          "name": "Does the course tutor have ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 33869,
+          "name": "Was the teaching method ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 33870,
+          "name": "Did the course stimulate ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 33871,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 16656,
+      "courseid": 0,
+      "number": 57,
+      "responses": [
+        {
+          "id": 33872,
+          "name": "Subject",
+          "printval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)",
+          "rawval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)"
+        },
+        {
+          "id": 33873,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33874,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33875,
+          "name": "Is your assessment of this ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 33876,
+          "name": "What grade do you expect to...",
+          "printval": "10",
+          "rawval": "10"
+        },
+        {
+          "id": 33877,
+          "name": "Is the general workload in ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 33878,
+          "name": "Location / hardware and ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33879,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 33880,
+          "name": "Does the course tutor have ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 33881,
+          "name": "Was the teaching method ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33882,
+          "name": "Did the course stimulate ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 33883,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 16657,
+      "courseid": 0,
+      "number": 58,
+      "responses": [
+        {
+          "id": 33884,
+          "name": "Subject",
+          "printval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)",
+          "rawval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)"
+        },
+        {
+          "id": 33885,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33886,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33887,
+          "name": "Is your assessment of this ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 33888,
+          "name": "What grade do you expect to...",
+          "printval": "8",
+          "rawval": "8"
+        },
+        {
+          "id": 33889,
+          "name": "Is the general workload in ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 33890,
+          "name": "Location / hardware and ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 33891,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 33892,
+          "name": "Does the course tutor have ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33893,
+          "name": "Was the teaching method ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33894,
+          "name": "Did the course stimulate ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 33895,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 16658,
+      "courseid": 0,
+      "number": 59,
+      "responses": [
+        {
+          "id": 33896,
+          "name": "Subject",
+          "printval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)",
+          "rawval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)"
+        },
+        {
+          "id": 33897,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33898,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33899,
+          "name": "Is your assessment of this ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 33900,
+          "name": "What grade do you expect to...",
+          "printval": "6",
+          "rawval": "6"
+        },
+        {
+          "id": 33901,
+          "name": "Is the general workload in ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 33902,
+          "name": "Location / hardware and ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 33903,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 33904,
+          "name": "Does the course tutor have ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33905,
+          "name": "Was the teaching method ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 33906,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 33907,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 16659,
+      "courseid": 0,
+      "number": 60,
+      "responses": [
+        {
+          "id": 33908,
+          "name": "Subject",
+          "printval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)",
+          "rawval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)"
+        },
+        {
+          "id": 33909,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33910,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33911,
+          "name": "Is your assessment of this ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 33912,
+          "name": "What grade do you expect to...",
+          "printval": "10",
+          "rawval": "10"
+        },
+        {
+          "id": 33913,
+          "name": "Is the general workload in ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 33914,
+          "name": "Location / hardware and ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 33915,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 33916,
+          "name": "Does the course tutor have ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 33917,
+          "name": "Was the teaching method ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33918,
+          "name": "Did the course stimulate ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33919,
+          "name": "Other personal comments or ...",
+          "printval": "feedback scris",
+          "rawval": "feedback scris"
+        }
+      ]
+    },
+    {
+      "id": 16660,
+      "courseid": 0,
+      "number": 61,
+      "responses": [
+        {
+          "id": 33920,
+          "name": "Subject",
+          "printval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)",
+          "rawval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)"
+        },
+        {
+          "id": 33921,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33922,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33923,
+          "name": "Is your assessment of this ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 33924,
+          "name": "What grade do you expect to...",
+          "printval": "9",
+          "rawval": "9"
+        },
+        {
+          "id": 33925,
+          "name": "Is the general workload in ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 33926,
+          "name": "Location / hardware and ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 33927,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 33928,
+          "name": "Does the course tutor have ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 33929,
+          "name": "Was the teaching method ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33930,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 33931,
+          "name": "Other personal comments or ...",
+          "printval": "feedback scris",
+          "rawval": "feedback scris"
+        }
+      ]
+    },
+    {
+      "id": 16661,
+      "courseid": 0,
+      "number": 62,
+      "responses": [
+        {
+          "id": 33932,
+          "name": "Subject",
+          "printval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)",
+          "rawval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)"
+        },
+        {
+          "id": 33933,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33934,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33935,
+          "name": "Is your assessment of this ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 33936,
+          "name": "What grade do you expect to...",
+          "printval": "10",
+          "rawval": "10"
+        },
+        {
+          "id": 33937,
+          "name": "Is the general workload in ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 33938,
+          "name": "Location / hardware and ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 33939,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 33940,
+          "name": "Does the course tutor have ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 33941,
+          "name": "Was the teaching method ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 33942,
+          "name": "Did the course stimulate ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 33943,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 16662,
+      "courseid": 0,
+      "number": 63,
+      "responses": [
+        {
+          "id": 33944,
+          "name": "Subject",
+          "printval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)",
+          "rawval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)"
+        },
+        {
+          "id": 33945,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33946,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33947,
+          "name": "Is your assessment of this ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33948,
+          "name": "What grade do you expect to...",
+          "printval": "7",
+          "rawval": "7"
+        },
+        {
+          "id": 33949,
+          "name": "Is the general workload in ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 33950,
+          "name": "Location / hardware and ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 33951,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 33952,
+          "name": "Does the course tutor have ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 33953,
+          "name": "Was the teaching method ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 33954,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 33955,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 16663,
+      "courseid": 0,
+      "number": 64,
+      "responses": [
+        {
+          "id": 33956,
+          "name": "Subject",
+          "printval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)",
+          "rawval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)"
+        },
+        {
+          "id": 33957,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33958,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33959,
+          "name": "Is your assessment of this ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33960,
+          "name": "What grade do you expect to...",
+          "printval": "10",
+          "rawval": "10"
+        },
+        {
+          "id": 33961,
+          "name": "Is the general workload in ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 33962,
+          "name": "Location / hardware and ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 33963,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 33964,
+          "name": "Does the course tutor have ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 33965,
+          "name": "Was the teaching method ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 33966,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 33967,
+          "name": "Other personal comments or ...",
+          "printval": "feedback scris",
+          "rawval": "feedback scris"
+        }
+      ]
+    },
+    {
+      "id": 16664,
+      "courseid": 0,
+      "number": 65,
+      "responses": [
+        {
+          "id": 33968,
+          "name": "Subject",
+          "printval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)",
+          "rawval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)"
+        },
+        {
+          "id": 33969,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33970,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33971,
+          "name": "Is your assessment of this ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33972,
+          "name": "What grade do you expect to...",
+          "printval": "5",
+          "rawval": "5"
+        },
+        {
+          "id": 33973,
+          "name": "Is the general workload in ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 33974,
+          "name": "Location / hardware and ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 33975,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 33976,
+          "name": "Does the course tutor have ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 33977,
+          "name": "Was the teaching method ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 33978,
+          "name": "Did the course stimulate ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 33979,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 16665,
+      "courseid": 0,
+      "number": 66,
+      "responses": [
+        {
+          "id": 33980,
+          "name": "Subject",
+          "printval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)",
+          "rawval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)"
+        },
+        {
+          "id": 33981,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33982,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33983,
+          "name": "Is your assessment of this ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 33984,
+          "name": "What grade do you expect to...",
+          "printval": "6",
+          "rawval": "6"
+        },
+        {
+          "id": 33985,
+          "name": "Is the general workload in ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33986,
+          "name": "Location / hardware and ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 33987,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 33988,
+          "name": "Does the course tutor have ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 33989,
+          "name": "Was the teaching method ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 33990,
+          "name": "Did the course stimulate ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 33991,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 16666,
+      "courseid": 0,
+      "number": 67,
+      "responses": [
+        {
+          "id": 33992,
+          "name": "Subject",
+          "printval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)",
+          "rawval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)"
+        },
+        {
+          "id": 33993,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33994,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 33995,
+          "name": "Is your assessment of this ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33996,
+          "name": "What grade do you expect to...",
+          "printval": "7",
+          "rawval": "7"
+        },
+        {
+          "id": 33997,
+          "name": "Is the general workload in ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 33998,
+          "name": "Location / hardware and ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 33999,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 34000,
+          "name": "Does the course tutor have ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 34001,
+          "name": "Was the teaching method ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 34002,
+          "name": "Did the course stimulate ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 34003,
+          "name": "Other personal comments or ...",
+          "printval": "feedback scris",
+          "rawval": "feedback scris"
+        }
+      ]
+    },
+    {
+      "id": 16667,
+      "courseid": 0,
+      "number": 68,
+      "responses": [
+        {
+          "id": 34004,
+          "name": "Subject",
+          "printval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)",
+          "rawval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)"
+        },
+        {
+          "id": 34005,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 34006,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 34007,
+          "name": "Is your assessment of this ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 34008,
+          "name": "What grade do you expect to...",
+          "printval": "9",
+          "rawval": "9"
+        },
+        {
+          "id": 34009,
+          "name": "Is the general workload in ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 34010,
+          "name": "Location / hardware and ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 34011,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 34012,
+          "name": "Does the course tutor have ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 34013,
+          "name": "Was the teaching method ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 34014,
+          "name": "Did the course stimulate ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 34015,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 16668,
+      "courseid": 0,
+      "number": 69,
+      "responses": [
+        {
+          "id": 34016,
+          "name": "Subject",
+          "printval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)",
+          "rawval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)"
+        },
+        {
+          "id": 34017,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 34018,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 34019,
+          "name": "Is your assessment of this ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 34020,
+          "name": "What grade do you expect to...",
+          "printval": "9",
+          "rawval": "9"
+        },
+        {
+          "id": 34021,
+          "name": "Is the general workload in ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 34022,
+          "name": "Location / hardware and ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 34023,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 34024,
+          "name": "Does the course tutor have ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 34025,
+          "name": "Was the teaching method ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 34026,
+          "name": "Did the course stimulate ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 34027,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 16669,
+      "courseid": 0,
+      "number": 70,
+      "responses": [
+        {
+          "id": 34028,
+          "name": "Subject",
+          "printval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)",
+          "rawval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)"
+        },
+        {
+          "id": 34029,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 34030,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 34031,
+          "name": "Is your assessment of this ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 34032,
+          "name": "What grade do you expect to...",
+          "printval": "7",
+          "rawval": "7"
+        },
+        {
+          "id": 34033,
+          "name": "Is the general workload in ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 34034,
+          "name": "Location / hardware and ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 34035,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 34036,
+          "name": "Does the course tutor have ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 34037,
+          "name": "Was the teaching method ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 34038,
+          "name": "Did the course stimulate ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 34039,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 16670,
+      "courseid": 0,
+      "number": 71,
+      "responses": [
+        {
+          "id": 34040,
+          "name": "Subject",
+          "printval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)",
+          "rawval": "03-ACS-M-A2-S1: Cercetare științifică și practică (Seria SEM - 2024)"
+        },
+        {
+          "id": 34041,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 34042,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 34043,
+          "name": "Is your assessment of this ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 34044,
+          "name": "What grade do you expect to...",
+          "printval": "10",
+          "rawval": "10"
+        },
+        {
+          "id": 34045,
+          "name": "Is the general workload in ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 34046,
+          "name": "Location / hardware and ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 34047,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 34048,
+          "name": "Does the course tutor have ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 34049,
+          "name": "Was the teaching method ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 34050,
+          "name": "Did the course stimulate ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 34051,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    }
+  ],
+  "totalanonattempts": 71,
+  "warnings": []
+}

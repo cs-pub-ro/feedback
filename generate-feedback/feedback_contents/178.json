@@ -1,0 +1,3800 @@
+{
+  "attempts": [],
+  "totalattempts": 0,
+  "anonattempts": [
+    {
+      "id": 17800,
+      "courseid": 0,
+      "number": 1,
+      "responses": [
+        {
+          "id": 35600,
+          "name": "Subject",
+          "printval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)",
+          "rawval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)"
+        },
+        {
+          "id": 35601,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 35602,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 35603,
+          "name": "Is your assessment of this ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 35604,
+          "name": "What grade do you expect to...",
+          "printval": "8",
+          "rawval": "8"
+        },
+        {
+          "id": 35605,
+          "name": "Is the general workload in ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 35606,
+          "name": "Location / hardware and ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 35607,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 35608,
+          "name": "Does the course tutor have ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 35609,
+          "name": "Was the teaching method ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 35610,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 35611,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 17801,
+      "courseid": 0,
+      "number": 2,
+      "responses": [
+        {
+          "id": 35612,
+          "name": "Subject",
+          "printval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)",
+          "rawval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)"
+        },
+        {
+          "id": 35613,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 35614,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 35615,
+          "name": "Is your assessment of this ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 35616,
+          "name": "What grade do you expect to...",
+          "printval": "9",
+          "rawval": "9"
+        },
+        {
+          "id": 35617,
+          "name": "Is the general workload in ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 35618,
+          "name": "Location / hardware and ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 35619,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 35620,
+          "name": "Does the course tutor have ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 35621,
+          "name": "Was the teaching method ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 35622,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 35623,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 17802,
+      "courseid": 0,
+      "number": 3,
+      "responses": [
+        {
+          "id": 35624,
+          "name": "Subject",
+          "printval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)",
+          "rawval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)"
+        },
+        {
+          "id": 35625,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 35626,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 35627,
+          "name": "Is your assessment of this ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 35628,
+          "name": "What grade do you expect to...",
+          "printval": "9",
+          "rawval": "9"
+        },
+        {
+          "id": 35629,
+          "name": "Is the general workload in ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 35630,
+          "name": "Location / hardware and ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 35631,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 35632,
+          "name": "Does the course tutor have ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 35633,
+          "name": "Was the teaching method ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 35634,
+          "name": "Did the course stimulate ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 35635,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 17803,
+      "courseid": 0,
+      "number": 4,
+      "responses": [
+        {
+          "id": 35636,
+          "name": "Subject",
+          "printval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)",
+          "rawval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)"
+        },
+        {
+          "id": 35637,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 35638,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 35639,
+          "name": "Is your assessment of this ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 35640,
+          "name": "What grade do you expect to...",
+          "printval": "7",
+          "rawval": "7"
+        },
+        {
+          "id": 35641,
+          "name": "Is the general workload in ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 35642,
+          "name": "Location / hardware and ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 35643,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 35644,
+          "name": "Does the course tutor have ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 35645,
+          "name": "Was the teaching method ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 35646,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 35647,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 17804,
+      "courseid": 0,
+      "number": 5,
+      "responses": [
+        {
+          "id": 35648,
+          "name": "Subject",
+          "printval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)",
+          "rawval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)"
+        },
+        {
+          "id": 35649,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 35650,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 35651,
+          "name": "Is your assessment of this ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 35652,
+          "name": "What grade do you expect to...",
+          "printval": "7",
+          "rawval": "7"
+        },
+        {
+          "id": 35653,
+          "name": "Is the general workload in ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 35654,
+          "name": "Location / hardware and ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 35655,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 35656,
+          "name": "Does the course tutor have ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 35657,
+          "name": "Was the teaching method ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 35658,
+          "name": "Did the course stimulate ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 35659,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 17805,
+      "courseid": 0,
+      "number": 6,
+      "responses": [
+        {
+          "id": 35660,
+          "name": "Subject",
+          "printval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)",
+          "rawval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)"
+        },
+        {
+          "id": 35661,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 35662,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 35663,
+          "name": "Is your assessment of this ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 35664,
+          "name": "What grade do you expect to...",
+          "printval": "9",
+          "rawval": "9"
+        },
+        {
+          "id": 35665,
+          "name": "Is the general workload in ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 35666,
+          "name": "Location / hardware and ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 35667,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 35668,
+          "name": "Does the course tutor have ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 35669,
+          "name": "Was the teaching method ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 35670,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 35671,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 17806,
+      "courseid": 0,
+      "number": 7,
+      "responses": [
+        {
+          "id": 35672,
+          "name": "Subject",
+          "printval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)",
+          "rawval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)"
+        },
+        {
+          "id": 35673,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 35674,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 35675,
+          "name": "Is your assessment of this ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 35676,
+          "name": "What grade do you expect to...",
+          "printval": "10",
+          "rawval": "10"
+        },
+        {
+          "id": 35677,
+          "name": "Is the general workload in ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 35678,
+          "name": "Location / hardware and ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 35679,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 35680,
+          "name": "Does the course tutor have ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 35681,
+          "name": "Was the teaching method ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 35682,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 35683,
+          "name": "Other personal comments or ...",
+          "printval": "feedback scris",
+          "rawval": "feedback scris"
+        }
+      ]
+    },
+    {
+      "id": 17807,
+      "courseid": 0,
+      "number": 8,
+      "responses": [
+        {
+          "id": 35684,
+          "name": "Subject",
+          "printval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)",
+          "rawval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)"
+        },
+        {
+          "id": 35685,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 35686,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 35687,
+          "name": "Is your assessment of this ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 35688,
+          "name": "What grade do you expect to...",
+          "printval": "8",
+          "rawval": "8"
+        },
+        {
+          "id": 35689,
+          "name": "Is the general workload in ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 35690,
+          "name": "Location / hardware and ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 35691,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 35692,
+          "name": "Does the course tutor have ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 35693,
+          "name": "Was the teaching method ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 35694,
+          "name": "Did the course stimulate ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 35695,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 17808,
+      "courseid": 0,
+      "number": 9,
+      "responses": [
+        {
+          "id": 35696,
+          "name": "Subject",
+          "printval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)",
+          "rawval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)"
+        },
+        {
+          "id": 35697,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 35698,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 35699,
+          "name": "Is your assessment of this ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 35700,
+          "name": "What grade do you expect to...",
+          "printval": "7",
+          "rawval": "7"
+        },
+        {
+          "id": 35701,
+          "name": "Is the general workload in ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 35702,
+          "name": "Location / hardware and ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 35703,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 35704,
+          "name": "Does the course tutor have ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 35705,
+          "name": "Was the teaching method ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 35706,
+          "name": "Did the course stimulate ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 35707,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 17809,
+      "courseid": 0,
+      "number": 10,
+      "responses": [
+        {
+          "id": 35708,
+          "name": "Subject",
+          "printval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)",
+          "rawval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)"
+        },
+        {
+          "id": 35709,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 35710,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 35711,
+          "name": "Is your assessment of this ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 35712,
+          "name": "What grade do you expect to...",
+          "printval": "9",
+          "rawval": "9"
+        },
+        {
+          "id": 35713,
+          "name": "Is the general workload in ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 35714,
+          "name": "Location / hardware and ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 35715,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 35716,
+          "name": "Does the course tutor have ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 35717,
+          "name": "Was the teaching method ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 35718,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 35719,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 17810,
+      "courseid": 0,
+      "number": 11,
+      "responses": [
+        {
+          "id": 35720,
+          "name": "Subject",
+          "printval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)",
+          "rawval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)"
+        },
+        {
+          "id": 35721,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 35722,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 35723,
+          "name": "Is your assessment of this ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 35724,
+          "name": "What grade do you expect to...",
+          "printval": "5",
+          "rawval": "5"
+        },
+        {
+          "id": 35725,
+          "name": "Is the general workload in ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 35726,
+          "name": "Location / hardware and ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 35727,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 35728,
+          "name": "Does the course tutor have ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 35729,
+          "name": "Was the teaching method ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 35730,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 35731,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 17811,
+      "courseid": 0,
+      "number": 12,
+      "responses": [
+        {
+          "id": 35732,
+          "name": "Subject",
+          "printval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)",
+          "rawval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)"
+        },
+        {
+          "id": 35733,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 35734,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 35735,
+          "name": "Is your assessment of this ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 35736,
+          "name": "What grade do you expect to...",
+          "printval": "9",
+          "rawval": "9"
+        },
+        {
+          "id": 35737,
+          "name": "Is the general workload in ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 35738,
+          "name": "Location / hardware and ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 35739,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 35740,
+          "name": "Does the course tutor have ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 35741,
+          "name": "Was the teaching method ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 35742,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 35743,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 17812,
+      "courseid": 0,
+      "number": 13,
+      "responses": [
+        {
+          "id": 35744,
+          "name": "Subject",
+          "printval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)",
+          "rawval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)"
+        },
+        {
+          "id": 35745,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 35746,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 35747,
+          "name": "Is your assessment of this ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 35748,
+          "name": "What grade do you expect to...",
+          "printval": "9",
+          "rawval": "9"
+        },
+        {
+          "id": 35749,
+          "name": "Is the general workload in ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 35750,
+          "name": "Location / hardware and ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 35751,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 35752,
+          "name": "Does the course tutor have ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 35753,
+          "name": "Was the teaching method ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 35754,
+          "name": "Did the course stimulate ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 35755,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 17813,
+      "courseid": 0,
+      "number": 14,
+      "responses": [
+        {
+          "id": 35756,
+          "name": "Subject",
+          "printval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)",
+          "rawval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)"
+        },
+        {
+          "id": 35757,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 35758,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 35759,
+          "name": "Is your assessment of this ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 35760,
+          "name": "What grade do you expect to...",
+          "printval": "7",
+          "rawval": "7"
+        },
+        {
+          "id": 35761,
+          "name": "Is the general workload in ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 35762,
+          "name": "Location / hardware and ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 35763,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 35764,
+          "name": "Does the course tutor have ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 35765,
+          "name": "Was the teaching method ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 35766,
+          "name": "Did the course stimulate ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 35767,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 17814,
+      "courseid": 0,
+      "number": 15,
+      "responses": [
+        {
+          "id": 35768,
+          "name": "Subject",
+          "printval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)",
+          "rawval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)"
+        },
+        {
+          "id": 35769,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 35770,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 35771,
+          "name": "Is your assessment of this ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 35772,
+          "name": "What grade do you expect to...",
+          "printval": "6",
+          "rawval": "6"
+        },
+        {
+          "id": 35773,
+          "name": "Is the general workload in ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 35774,
+          "name": "Location / hardware and ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 35775,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 35776,
+          "name": "Does the course tutor have ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 35777,
+          "name": "Was the teaching method ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 35778,
+          "name": "Did the course stimulate ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 35779,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 17815,
+      "courseid": 0,
+      "number": 16,
+      "responses": [
+        {
+          "id": 35780,
+          "name": "Subject",
+          "printval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)",
+          "rawval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)"
+        },
+        {
+          "id": 35781,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 35782,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 35783,
+          "name": "Is your assessment of this ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 35784,
+          "name": "What grade do you expect to...",
+          "printval": "5",
+          "rawval": "5"
+        },
+        {
+          "id": 35785,
+          "name": "Is the general workload in ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 35786,
+          "name": "Location / hardware and ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 35787,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 35788,
+          "name": "Does the course tutor have ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 35789,
+          "name": "Was the teaching method ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 35790,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 35791,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 17816,
+      "courseid": 0,
+      "number": 17,
+      "responses": [
+        {
+          "id": 35792,
+          "name": "Subject",
+          "printval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)",
+          "rawval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)"
+        },
+        {
+          "id": 35793,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 35794,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 35795,
+          "name": "Is your assessment of this ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 35796,
+          "name": "What grade do you expect to...",
+          "printval": "10",
+          "rawval": "10"
+        },
+        {
+          "id": 35797,
+          "name": "Is the general workload in ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 35798,
+          "name": "Location / hardware and ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 35799,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 35800,
+          "name": "Does the course tutor have ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 35801,
+          "name": "Was the teaching method ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 35802,
+          "name": "Did the course stimulate ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 35803,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 17817,
+      "courseid": 0,
+      "number": 18,
+      "responses": [
+        {
+          "id": 35804,
+          "name": "Subject",
+          "printval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)",
+          "rawval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)"
+        },
+        {
+          "id": 35805,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 35806,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 35807,
+          "name": "Is your assessment of this ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 35808,
+          "name": "What grade do you expect to...",
+          "printval": "8",
+          "rawval": "8"
+        },
+        {
+          "id": 35809,
+          "name": "Is the general workload in ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 35810,
+          "name": "Location / hardware and ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 35811,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 35812,
+          "name": "Does the course tutor have ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 35813,
+          "name": "Was the teaching method ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 35814,
+          "name": "Did the course stimulate ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 35815,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 17818,
+      "courseid": 0,
+      "number": 19,
+      "responses": [
+        {
+          "id": 35816,
+          "name": "Subject",
+          "printval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)",
+          "rawval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)"
+        },
+        {
+          "id": 35817,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 35818,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 35819,
+          "name": "Is your assessment of this ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 35820,
+          "name": "What grade do you expect to...",
+          "printval": "6",
+          "rawval": "6"
+        },
+        {
+          "id": 35821,
+          "name": "Is the general workload in ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 35822,
+          "name": "Location / hardware and ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 35823,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 35824,
+          "name": "Does the course tutor have ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 35825,
+          "name": "Was the teaching method ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 35826,
+          "name": "Did the course stimulate ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 35827,
+          "name": "Other personal comments or ...",
+          "printval": "feedback scris",
+          "rawval": "feedback scris"
+        }
+      ]
+    },
+    {
+      "id": 17819,
+      "courseid": 0,
+      "number": 20,
+      "responses": [
+        {
+          "id": 35828,
+          "name": "Subject",
+          "printval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)",
+          "rawval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)"
+        },
+        {
+          "id": 35829,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 35830,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 35831,
+          "name": "Is your assessment of this ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 35832,
+          "name": "What grade do you expect to...",
+          "printval": "10",
+          "rawval": "10"
+        },
+        {
+          "id": 35833,
+          "name": "Is the general workload in ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 35834,
+          "name": "Location / hardware and ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 35835,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 35836,
+          "name": "Does the course tutor have ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 35837,
+          "name": "Was the teaching method ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 35838,
+          "name": "Did the course stimulate ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 35839,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 17820,
+      "courseid": 0,
+      "number": 21,
+      "responses": [
+        {
+          "id": 35840,
+          "name": "Subject",
+          "printval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)",
+          "rawval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)"
+        },
+        {
+          "id": 35841,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 35842,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 35843,
+          "name": "Is your assessment of this ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 35844,
+          "name": "What grade do you expect to...",
+          "printval": "6",
+          "rawval": "6"
+        },
+        {
+          "id": 35845,
+          "name": "Is the general workload in ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 35846,
+          "name": "Location / hardware and ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 35847,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 35848,
+          "name": "Does the course tutor have ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 35849,
+          "name": "Was the teaching method ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 35850,
+          "name": "Did the course stimulate ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 35851,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 17821,
+      "courseid": 0,
+      "number": 22,
+      "responses": [
+        {
+          "id": 35852,
+          "name": "Subject",
+          "printval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)",
+          "rawval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)"
+        },
+        {
+          "id": 35853,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 35854,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 35855,
+          "name": "Is your assessment of this ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 35856,
+          "name": "What grade do you expect to...",
+          "printval": "7",
+          "rawval": "7"
+        },
+        {
+          "id": 35857,
+          "name": "Is the general workload in ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 35858,
+          "name": "Location / hardware and ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 35859,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 35860,
+          "name": "Does the course tutor have ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 35861,
+          "name": "Was the teaching method ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 35862,
+          "name": "Did the course stimulate ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 35863,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 17822,
+      "courseid": 0,
+      "number": 23,
+      "responses": [
+        {
+          "id": 35864,
+          "name": "Subject",
+          "printval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)",
+          "rawval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)"
+        },
+        {
+          "id": 35865,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 35866,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 35867,
+          "name": "Is your assessment of this ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 35868,
+          "name": "What grade do you expect to...",
+          "printval": "8",
+          "rawval": "8"
+        },
+        {
+          "id": 35869,
+          "name": "Is the general workload in ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 35870,
+          "name": "Location / hardware and ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 35871,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 35872,
+          "name": "Does the course tutor have ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 35873,
+          "name": "Was the teaching method ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 35874,
+          "name": "Did the course stimulate ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 35875,
+          "name": "Other personal comments or ...",
+          "printval": "feedback scris",
+          "rawval": "feedback scris"
+        }
+      ]
+    },
+    {
+      "id": 17823,
+      "courseid": 0,
+      "number": 24,
+      "responses": [
+        {
+          "id": 35876,
+          "name": "Subject",
+          "printval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)",
+          "rawval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)"
+        },
+        {
+          "id": 35877,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 35878,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 35879,
+          "name": "Is your assessment of this ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 35880,
+          "name": "What grade do you expect to...",
+          "printval": "6",
+          "rawval": "6"
+        },
+        {
+          "id": 35881,
+          "name": "Is the general workload in ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 35882,
+          "name": "Location / hardware and ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 35883,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 35884,
+          "name": "Does the course tutor have ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 35885,
+          "name": "Was the teaching method ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 35886,
+          "name": "Did the course stimulate ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 35887,
+          "name": "Other personal comments or ...",
+          "printval": "feedback scris",
+          "rawval": "feedback scris"
+        }
+      ]
+    },
+    {
+      "id": 17824,
+      "courseid": 0,
+      "number": 25,
+      "responses": [
+        {
+          "id": 35888,
+          "name": "Subject",
+          "printval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)",
+          "rawval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)"
+        },
+        {
+          "id": 35889,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 35890,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 35891,
+          "name": "Is your assessment of this ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 35892,
+          "name": "What grade do you expect to...",
+          "printval": "5",
+          "rawval": "5"
+        },
+        {
+          "id": 35893,
+          "name": "Is the general workload in ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 35894,
+          "name": "Location / hardware and ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 35895,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 35896,
+          "name": "Does the course tutor have ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 35897,
+          "name": "Was the teaching method ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 35898,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 35899,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 17825,
+      "courseid": 0,
+      "number": 26,
+      "responses": [
+        {
+          "id": 35900,
+          "name": "Subject",
+          "printval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)",
+          "rawval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)"
+        },
+        {
+          "id": 35901,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 35902,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 35903,
+          "name": "Is your assessment of this ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 35904,
+          "name": "What grade do you expect to...",
+          "printval": "10",
+          "rawval": "10"
+        },
+        {
+          "id": 35905,
+          "name": "Is the general workload in ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 35906,
+          "name": "Location / hardware and ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 35907,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 35908,
+          "name": "Does the course tutor have ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 35909,
+          "name": "Was the teaching method ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 35910,
+          "name": "Did the course stimulate ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 35911,
+          "name": "Other personal comments or ...",
+          "printval": "feedback scris",
+          "rawval": "feedback scris"
+        }
+      ]
+    },
+    {
+      "id": 17826,
+      "courseid": 0,
+      "number": 27,
+      "responses": [
+        {
+          "id": 35912,
+          "name": "Subject",
+          "printval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)",
+          "rawval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)"
+        },
+        {
+          "id": 35913,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 35914,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 35915,
+          "name": "Is your assessment of this ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 35916,
+          "name": "What grade do you expect to...",
+          "printval": "6",
+          "rawval": "6"
+        },
+        {
+          "id": 35917,
+          "name": "Is the general workload in ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 35918,
+          "name": "Location / hardware and ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 35919,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 35920,
+          "name": "Does the course tutor have ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 35921,
+          "name": "Was the teaching method ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 35922,
+          "name": "Did the course stimulate ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 35923,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 17827,
+      "courseid": 0,
+      "number": 28,
+      "responses": [
+        {
+          "id": 35924,
+          "name": "Subject",
+          "printval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)",
+          "rawval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)"
+        },
+        {
+          "id": 35925,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 35926,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 35927,
+          "name": "Is your assessment of this ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 35928,
+          "name": "What grade do you expect to...",
+          "printval": "5",
+          "rawval": "5"
+        },
+        {
+          "id": 35929,
+          "name": "Is the general workload in ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 35930,
+          "name": "Location / hardware and ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 35931,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 35932,
+          "name": "Does the course tutor have ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 35933,
+          "name": "Was the teaching method ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 35934,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 35935,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 17828,
+      "courseid": 0,
+      "number": 29,
+      "responses": [
+        {
+          "id": 35936,
+          "name": "Subject",
+          "printval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)",
+          "rawval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)"
+        },
+        {
+          "id": 35937,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 35938,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 35939,
+          "name": "Is your assessment of this ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 35940,
+          "name": "What grade do you expect to...",
+          "printval": "7",
+          "rawval": "7"
+        },
+        {
+          "id": 35941,
+          "name": "Is the general workload in ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 35942,
+          "name": "Location / hardware and ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 35943,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 35944,
+          "name": "Does the course tutor have ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 35945,
+          "name": "Was the teaching method ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 35946,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 35947,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 17829,
+      "courseid": 0,
+      "number": 30,
+      "responses": [
+        {
+          "id": 35948,
+          "name": "Subject",
+          "printval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)",
+          "rawval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)"
+        },
+        {
+          "id": 35949,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 35950,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 35951,
+          "name": "Is your assessment of this ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 35952,
+          "name": "What grade do you expect to...",
+          "printval": "6",
+          "rawval": "6"
+        },
+        {
+          "id": 35953,
+          "name": "Is the general workload in ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 35954,
+          "name": "Location / hardware and ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 35955,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 35956,
+          "name": "Does the course tutor have ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 35957,
+          "name": "Was the teaching method ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 35958,
+          "name": "Did the course stimulate ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 35959,
+          "name": "Other personal comments or ...",
+          "printval": "feedback scris",
+          "rawval": "feedback scris"
+        }
+      ]
+    },
+    {
+      "id": 17830,
+      "courseid": 0,
+      "number": 31,
+      "responses": [
+        {
+          "id": 35960,
+          "name": "Subject",
+          "printval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)",
+          "rawval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)"
+        },
+        {
+          "id": 35961,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 35962,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 35963,
+          "name": "Is your assessment of this ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 35964,
+          "name": "What grade do you expect to...",
+          "printval": "7",
+          "rawval": "7"
+        },
+        {
+          "id": 35965,
+          "name": "Is the general workload in ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 35966,
+          "name": "Location / hardware and ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 35967,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 35968,
+          "name": "Does the course tutor have ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 35969,
+          "name": "Was the teaching method ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 35970,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 35971,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 17831,
+      "courseid": 0,
+      "number": 32,
+      "responses": [
+        {
+          "id": 35972,
+          "name": "Subject",
+          "printval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)",
+          "rawval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)"
+        },
+        {
+          "id": 35973,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 35974,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 35975,
+          "name": "Is your assessment of this ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 35976,
+          "name": "What grade do you expect to...",
+          "printval": "9",
+          "rawval": "9"
+        },
+        {
+          "id": 35977,
+          "name": "Is the general workload in ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 35978,
+          "name": "Location / hardware and ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 35979,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 35980,
+          "name": "Does the course tutor have ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 35981,
+          "name": "Was the teaching method ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 35982,
+          "name": "Did the course stimulate ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 35983,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 17832,
+      "courseid": 0,
+      "number": 33,
+      "responses": [
+        {
+          "id": 35984,
+          "name": "Subject",
+          "printval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)",
+          "rawval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)"
+        },
+        {
+          "id": 35985,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 35986,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 35987,
+          "name": "Is your assessment of this ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 35988,
+          "name": "What grade do you expect to...",
+          "printval": "8",
+          "rawval": "8"
+        },
+        {
+          "id": 35989,
+          "name": "Is the general workload in ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 35990,
+          "name": "Location / hardware and ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 35991,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 35992,
+          "name": "Does the course tutor have ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 35993,
+          "name": "Was the teaching method ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 35994,
+          "name": "Did the course stimulate ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 35995,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 17833,
+      "courseid": 0,
+      "number": 34,
+      "responses": [
+        {
+          "id": 35996,
+          "name": "Subject",
+          "printval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)",
+          "rawval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)"
+        },
+        {
+          "id": 35997,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 35998,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 35999,
+          "name": "Is your assessment of this ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 36000,
+          "name": "What grade do you expect to...",
+          "printval": "10",
+          "rawval": "10"
+        },
+        {
+          "id": 36001,
+          "name": "Is the general workload in ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 36002,
+          "name": "Location / hardware and ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 36003,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 36004,
+          "name": "Does the course tutor have ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 36005,
+          "name": "Was the teaching method ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 36006,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 36007,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 17834,
+      "courseid": 0,
+      "number": 35,
+      "responses": [
+        {
+          "id": 36008,
+          "name": "Subject",
+          "printval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)",
+          "rawval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)"
+        },
+        {
+          "id": 36009,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 36010,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 36011,
+          "name": "Is your assessment of this ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 36012,
+          "name": "What grade do you expect to...",
+          "printval": "10",
+          "rawval": "10"
+        },
+        {
+          "id": 36013,
+          "name": "Is the general workload in ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 36014,
+          "name": "Location / hardware and ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 36015,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 36016,
+          "name": "Does the course tutor have ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 36017,
+          "name": "Was the teaching method ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 36018,
+          "name": "Did the course stimulate ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 36019,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 17835,
+      "courseid": 0,
+      "number": 36,
+      "responses": [
+        {
+          "id": 36020,
+          "name": "Subject",
+          "printval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)",
+          "rawval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)"
+        },
+        {
+          "id": 36021,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 36022,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 36023,
+          "name": "Is your assessment of this ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 36024,
+          "name": "What grade do you expect to...",
+          "printval": "9",
+          "rawval": "9"
+        },
+        {
+          "id": 36025,
+          "name": "Is the general workload in ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 36026,
+          "name": "Location / hardware and ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 36027,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 36028,
+          "name": "Does the course tutor have ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 36029,
+          "name": "Was the teaching method ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 36030,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 36031,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 17836,
+      "courseid": 0,
+      "number": 37,
+      "responses": [
+        {
+          "id": 36032,
+          "name": "Subject",
+          "printval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)",
+          "rawval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)"
+        },
+        {
+          "id": 36033,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 36034,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 36035,
+          "name": "Is your assessment of this ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 36036,
+          "name": "What grade do you expect to...",
+          "printval": "5",
+          "rawval": "5"
+        },
+        {
+          "id": 36037,
+          "name": "Is the general workload in ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 36038,
+          "name": "Location / hardware and ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 36039,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 36040,
+          "name": "Does the course tutor have ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 36041,
+          "name": "Was the teaching method ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 36042,
+          "name": "Did the course stimulate ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 36043,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 17837,
+      "courseid": 0,
+      "number": 38,
+      "responses": [
+        {
+          "id": 36044,
+          "name": "Subject",
+          "printval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)",
+          "rawval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)"
+        },
+        {
+          "id": 36045,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 36046,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 36047,
+          "name": "Is your assessment of this ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 36048,
+          "name": "What grade do you expect to...",
+          "printval": "7",
+          "rawval": "7"
+        },
+        {
+          "id": 36049,
+          "name": "Is the general workload in ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 36050,
+          "name": "Location / hardware and ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 36051,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 36052,
+          "name": "Does the course tutor have ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 36053,
+          "name": "Was the teaching method ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 36054,
+          "name": "Did the course stimulate ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 36055,
+          "name": "Other personal comments or ...",
+          "printval": "feedback scris",
+          "rawval": "feedback scris"
+        }
+      ]
+    },
+    {
+      "id": 17838,
+      "courseid": 0,
+      "number": 39,
+      "responses": [
+        {
+          "id": 36056,
+          "name": "Subject",
+          "printval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)",
+          "rawval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)"
+        },
+        {
+          "id": 36057,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 36058,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 36059,
+          "name": "Is your assessment of this ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 36060,
+          "name": "What grade do you expect to...",
+          "printval": "7",
+          "rawval": "7"
+        },
+        {
+          "id": 36061,
+          "name": "Is the general workload in ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 36062,
+          "name": "Location / hardware and ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 36063,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 36064,
+          "name": "Does the course tutor have ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 36065,
+          "name": "Was the teaching method ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 36066,
+          "name": "Did the course stimulate ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 36067,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 17839,
+      "courseid": 0,
+      "number": 40,
+      "responses": [
+        {
+          "id": 36068,
+          "name": "Subject",
+          "printval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)",
+          "rawval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)"
+        },
+        {
+          "id": 36069,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 36070,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 36071,
+          "name": "Is your assessment of this ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 36072,
+          "name": "What grade do you expect to...",
+          "printval": "9",
+          "rawval": "9"
+        },
+        {
+          "id": 36073,
+          "name": "Is the general workload in ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 36074,
+          "name": "Location / hardware and ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 36075,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 36076,
+          "name": "Does the course tutor have ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 36077,
+          "name": "Was the teaching method ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 36078,
+          "name": "Did the course stimulate ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 36079,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 17840,
+      "courseid": 0,
+      "number": 41,
+      "responses": [
+        {
+          "id": 36080,
+          "name": "Subject",
+          "printval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)",
+          "rawval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)"
+        },
+        {
+          "id": 36081,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 36082,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 36083,
+          "name": "Is your assessment of this ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 36084,
+          "name": "What grade do you expect to...",
+          "printval": "9",
+          "rawval": "9"
+        },
+        {
+          "id": 36085,
+          "name": "Is the general workload in ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 36086,
+          "name": "Location / hardware and ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 36087,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 36088,
+          "name": "Does the course tutor have ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 36089,
+          "name": "Was the teaching method ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 36090,
+          "name": "Did the course stimulate ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 36091,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 17841,
+      "courseid": 0,
+      "number": 42,
+      "responses": [
+        {
+          "id": 36092,
+          "name": "Subject",
+          "printval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)",
+          "rawval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)"
+        },
+        {
+          "id": 36093,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 36094,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 36095,
+          "name": "Is your assessment of this ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 36096,
+          "name": "What grade do you expect to...",
+          "printval": "10",
+          "rawval": "10"
+        },
+        {
+          "id": 36097,
+          "name": "Is the general workload in ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 36098,
+          "name": "Location / hardware and ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 36099,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 36100,
+          "name": "Does the course tutor have ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 36101,
+          "name": "Was the teaching method ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 36102,
+          "name": "Did the course stimulate ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 36103,
+          "name": "Other personal comments or ...",
+          "printval": "feedback scris",
+          "rawval": "feedback scris"
+        }
+      ]
+    },
+    {
+      "id": 17842,
+      "courseid": 0,
+      "number": 43,
+      "responses": [
+        {
+          "id": 36104,
+          "name": "Subject",
+          "printval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)",
+          "rawval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)"
+        },
+        {
+          "id": 36105,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 36106,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 36107,
+          "name": "Is your assessment of this ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 36108,
+          "name": "What grade do you expect to...",
+          "printval": "5",
+          "rawval": "5"
+        },
+        {
+          "id": 36109,
+          "name": "Is the general workload in ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 36110,
+          "name": "Location / hardware and ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 36111,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 36112,
+          "name": "Does the course tutor have ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 36113,
+          "name": "Was the teaching method ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 36114,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 36115,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 17843,
+      "courseid": 0,
+      "number": 44,
+      "responses": [
+        {
+          "id": 36116,
+          "name": "Subject",
+          "printval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)",
+          "rawval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)"
+        },
+        {
+          "id": 36117,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 36118,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 36119,
+          "name": "Is your assessment of this ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 36120,
+          "name": "What grade do you expect to...",
+          "printval": "9",
+          "rawval": "9"
+        },
+        {
+          "id": 36121,
+          "name": "Is the general workload in ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 36122,
+          "name": "Location / hardware and ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 36123,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 36124,
+          "name": "Does the course tutor have ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 36125,
+          "name": "Was the teaching method ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 36126,
+          "name": "Did the course stimulate ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 36127,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 17844,
+      "courseid": 0,
+      "number": 45,
+      "responses": [
+        {
+          "id": 36128,
+          "name": "Subject",
+          "printval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)",
+          "rawval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)"
+        },
+        {
+          "id": 36129,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 36130,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 36131,
+          "name": "Is your assessment of this ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 36132,
+          "name": "What grade do you expect to...",
+          "printval": "5",
+          "rawval": "5"
+        },
+        {
+          "id": 36133,
+          "name": "Is the general workload in ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 36134,
+          "name": "Location / hardware and ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 36135,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 36136,
+          "name": "Does the course tutor have ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 36137,
+          "name": "Was the teaching method ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 36138,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 36139,
+          "name": "Other personal comments or ...",
+          "printval": "feedback scris",
+          "rawval": "feedback scris"
+        }
+      ]
+    },
+    {
+      "id": 17845,
+      "courseid": 0,
+      "number": 46,
+      "responses": [
+        {
+          "id": 36140,
+          "name": "Subject",
+          "printval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)",
+          "rawval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)"
+        },
+        {
+          "id": 36141,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 36142,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 36143,
+          "name": "Is your assessment of this ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 36144,
+          "name": "What grade do you expect to...",
+          "printval": "6",
+          "rawval": "6"
+        },
+        {
+          "id": 36145,
+          "name": "Is the general workload in ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 36146,
+          "name": "Location / hardware and ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 36147,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 36148,
+          "name": "Does the course tutor have ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 36149,
+          "name": "Was the teaching method ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 36150,
+          "name": "Did the course stimulate ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 36151,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 17846,
+      "courseid": 0,
+      "number": 47,
+      "responses": [
+        {
+          "id": 36152,
+          "name": "Subject",
+          "printval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)",
+          "rawval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)"
+        },
+        {
+          "id": 36153,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 36154,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 36155,
+          "name": "Is your assessment of this ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 36156,
+          "name": "What grade do you expect to...",
+          "printval": "10",
+          "rawval": "10"
+        },
+        {
+          "id": 36157,
+          "name": "Is the general workload in ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 36158,
+          "name": "Location / hardware and ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 36159,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 36160,
+          "name": "Does the course tutor have ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 36161,
+          "name": "Was the teaching method ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 36162,
+          "name": "Did the course stimulate ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 36163,
+          "name": "Other personal comments or ...",
+          "printval": "feedback scris",
+          "rawval": "feedback scris"
+        }
+      ]
+    },
+    {
+      "id": 17847,
+      "courseid": 0,
+      "number": 48,
+      "responses": [
+        {
+          "id": 36164,
+          "name": "Subject",
+          "printval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)",
+          "rawval": "03-ACS-L-A4-S1: Sisteme bazate pe cunoştinţe (Seria A - 2024)"
+        },
+        {
+          "id": 36165,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 36166,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 36167,
+          "name": "Is your assessment of this ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 36168,
+          "name": "What grade do you expect to...",
+          "printval": "9",
+          "rawval": "9"
+        },
+        {
+          "id": 36169,
+          "name": "Is the general workload in ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 36170,
+          "name": "Location / hardware and ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 36171,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 36172,
+          "name": "Does the course tutor have ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 36173,
+          "name": "Was the teaching method ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 36174,
+          "name": "Did the course stimulate ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 36175,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    }
+  ],
+  "totalanonattempts": 48,
+  "warnings": []
+}

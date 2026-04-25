@@ -1,0 +1,5301 @@
+{
+  "attempts": [],
+  "totalattempts": 0,
+  "anonattempts": [
+    {
+      "id": 60000,
+      "courseid": 0,
+      "number": 1,
+      "responses": [
+        {
+          "id": 120000,
+          "name": "Subject",
+          "printval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)",
+          "rawval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)"
+        },
+        {
+          "id": 120001,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120002,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120003,
+          "name": "Is your assessment of this ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120004,
+          "name": "What grade do you expect to...",
+          "printval": "6",
+          "rawval": "6"
+        },
+        {
+          "id": 120005,
+          "name": "Is the general workload in ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 120006,
+          "name": "Location / hardware and ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 120007,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 120008,
+          "name": "Does the course tutor have ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120009,
+          "name": "Was the teaching method ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 120010,
+          "name": "Did the course stimulate ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 120011,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 60001,
+      "courseid": 0,
+      "number": 2,
+      "responses": [
+        {
+          "id": 120012,
+          "name": "Subject",
+          "printval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)",
+          "rawval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)"
+        },
+        {
+          "id": 120013,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120014,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120015,
+          "name": "Is your assessment of this ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 120016,
+          "name": "What grade do you expect to...",
+          "printval": "5",
+          "rawval": "5"
+        },
+        {
+          "id": 120017,
+          "name": "Is the general workload in ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 120018,
+          "name": "Location / hardware and ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 120019,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 120020,
+          "name": "Does the course tutor have ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 120021,
+          "name": "Was the teaching method ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120022,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 120023,
+          "name": "Other personal comments or ...",
+          "printval": "feedback scris",
+          "rawval": "feedback scris"
+        }
+      ]
+    },
+    {
+      "id": 60002,
+      "courseid": 0,
+      "number": 3,
+      "responses": [
+        {
+          "id": 120024,
+          "name": "Subject",
+          "printval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)",
+          "rawval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)"
+        },
+        {
+          "id": 120025,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120026,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120027,
+          "name": "Is your assessment of this ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 120028,
+          "name": "What grade do you expect to...",
+          "printval": "10",
+          "rawval": "10"
+        },
+        {
+          "id": 120029,
+          "name": "Is the general workload in ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 120030,
+          "name": "Location / hardware and ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 120031,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 120032,
+          "name": "Does the course tutor have ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120033,
+          "name": "Was the teaching method ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 120034,
+          "name": "Did the course stimulate ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 120035,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 60003,
+      "courseid": 0,
+      "number": 4,
+      "responses": [
+        {
+          "id": 120036,
+          "name": "Subject",
+          "printval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)",
+          "rawval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)"
+        },
+        {
+          "id": 120037,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120038,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120039,
+          "name": "Is your assessment of this ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 120040,
+          "name": "What grade do you expect to...",
+          "printval": "6",
+          "rawval": "6"
+        },
+        {
+          "id": 120041,
+          "name": "Is the general workload in ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 120042,
+          "name": "Location / hardware and ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 120043,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 120044,
+          "name": "Does the course tutor have ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120045,
+          "name": "Was the teaching method ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 120046,
+          "name": "Did the course stimulate ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120047,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 60004,
+      "courseid": 0,
+      "number": 5,
+      "responses": [
+        {
+          "id": 120048,
+          "name": "Subject",
+          "printval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)",
+          "rawval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)"
+        },
+        {
+          "id": 120049,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120050,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120051,
+          "name": "Is your assessment of this ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 120052,
+          "name": "What grade do you expect to...",
+          "printval": "7",
+          "rawval": "7"
+        },
+        {
+          "id": 120053,
+          "name": "Is the general workload in ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 120054,
+          "name": "Location / hardware and ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120055,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 120056,
+          "name": "Does the course tutor have ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 120057,
+          "name": "Was the teaching method ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 120058,
+          "name": "Did the course stimulate ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 120059,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 60005,
+      "courseid": 0,
+      "number": 6,
+      "responses": [
+        {
+          "id": 120060,
+          "name": "Subject",
+          "printval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)",
+          "rawval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)"
+        },
+        {
+          "id": 120061,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120062,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120063,
+          "name": "Is your assessment of this ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 120064,
+          "name": "What grade do you expect to...",
+          "printval": "6",
+          "rawval": "6"
+        },
+        {
+          "id": 120065,
+          "name": "Is the general workload in ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 120066,
+          "name": "Location / hardware and ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 120067,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 120068,
+          "name": "Does the course tutor have ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 120069,
+          "name": "Was the teaching method ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 120070,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 120071,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 60006,
+      "courseid": 0,
+      "number": 7,
+      "responses": [
+        {
+          "id": 120072,
+          "name": "Subject",
+          "printval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)",
+          "rawval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)"
+        },
+        {
+          "id": 120073,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120074,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120075,
+          "name": "Is your assessment of this ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 120076,
+          "name": "What grade do you expect to...",
+          "printval": "6",
+          "rawval": "6"
+        },
+        {
+          "id": 120077,
+          "name": "Is the general workload in ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 120078,
+          "name": "Location / hardware and ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 120079,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 120080,
+          "name": "Does the course tutor have ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 120081,
+          "name": "Was the teaching method ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 120082,
+          "name": "Did the course stimulate ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 120083,
+          "name": "Other personal comments or ...",
+          "printval": "feedback scris",
+          "rawval": "feedback scris"
+        }
+      ]
+    },
+    {
+      "id": 60007,
+      "courseid": 0,
+      "number": 8,
+      "responses": [
+        {
+          "id": 120084,
+          "name": "Subject",
+          "printval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)",
+          "rawval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)"
+        },
+        {
+          "id": 120085,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120086,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120087,
+          "name": "Is your assessment of this ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 120088,
+          "name": "What grade do you expect to...",
+          "printval": "10",
+          "rawval": "10"
+        },
+        {
+          "id": 120089,
+          "name": "Is the general workload in ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 120090,
+          "name": "Location / hardware and ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 120091,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 120092,
+          "name": "Does the course tutor have ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 120093,
+          "name": "Was the teaching method ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 120094,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 120095,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 60008,
+      "courseid": 0,
+      "number": 9,
+      "responses": [
+        {
+          "id": 120096,
+          "name": "Subject",
+          "printval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)",
+          "rawval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)"
+        },
+        {
+          "id": 120097,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120098,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120099,
+          "name": "Is your assessment of this ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 120100,
+          "name": "What grade do you expect to...",
+          "printval": "8",
+          "rawval": "8"
+        },
+        {
+          "id": 120101,
+          "name": "Is the general workload in ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 120102,
+          "name": "Location / hardware and ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 120103,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 120104,
+          "name": "Does the course tutor have ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120105,
+          "name": "Was the teaching method ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120106,
+          "name": "Did the course stimulate ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 120107,
+          "name": "Other personal comments or ...",
+          "printval": "feedback scris",
+          "rawval": "feedback scris"
+        }
+      ]
+    },
+    {
+      "id": 60009,
+      "courseid": 0,
+      "number": 10,
+      "responses": [
+        {
+          "id": 120108,
+          "name": "Subject",
+          "printval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)",
+          "rawval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)"
+        },
+        {
+          "id": 120109,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120110,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120111,
+          "name": "Is your assessment of this ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 120112,
+          "name": "What grade do you expect to...",
+          "printval": "6",
+          "rawval": "6"
+        },
+        {
+          "id": 120113,
+          "name": "Is the general workload in ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 120114,
+          "name": "Location / hardware and ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 120115,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 120116,
+          "name": "Does the course tutor have ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 120117,
+          "name": "Was the teaching method ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120118,
+          "name": "Did the course stimulate ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120119,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 60010,
+      "courseid": 0,
+      "number": 11,
+      "responses": [
+        {
+          "id": 120120,
+          "name": "Subject",
+          "printval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)",
+          "rawval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)"
+        },
+        {
+          "id": 120121,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120122,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120123,
+          "name": "Is your assessment of this ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 120124,
+          "name": "What grade do you expect to...",
+          "printval": "8",
+          "rawval": "8"
+        },
+        {
+          "id": 120125,
+          "name": "Is the general workload in ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 120126,
+          "name": "Location / hardware and ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 120127,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 120128,
+          "name": "Does the course tutor have ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 120129,
+          "name": "Was the teaching method ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 120130,
+          "name": "Did the course stimulate ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 120131,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 60011,
+      "courseid": 0,
+      "number": 12,
+      "responses": [
+        {
+          "id": 120132,
+          "name": "Subject",
+          "printval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)",
+          "rawval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)"
+        },
+        {
+          "id": 120133,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120134,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120135,
+          "name": "Is your assessment of this ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120136,
+          "name": "What grade do you expect to...",
+          "printval": "6",
+          "rawval": "6"
+        },
+        {
+          "id": 120137,
+          "name": "Is the general workload in ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 120138,
+          "name": "Location / hardware and ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 120139,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 120140,
+          "name": "Does the course tutor have ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 120141,
+          "name": "Was the teaching method ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 120142,
+          "name": "Did the course stimulate ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 120143,
+          "name": "Other personal comments or ...",
+          "printval": "feedback scris",
+          "rawval": "feedback scris"
+        }
+      ]
+    },
+    {
+      "id": 60012,
+      "courseid": 0,
+      "number": 13,
+      "responses": [
+        {
+          "id": 120144,
+          "name": "Subject",
+          "printval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)",
+          "rawval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)"
+        },
+        {
+          "id": 120145,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120146,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120147,
+          "name": "Is your assessment of this ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 120148,
+          "name": "What grade do you expect to...",
+          "printval": "10",
+          "rawval": "10"
+        },
+        {
+          "id": 120149,
+          "name": "Is the general workload in ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 120150,
+          "name": "Location / hardware and ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120151,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 120152,
+          "name": "Does the course tutor have ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120153,
+          "name": "Was the teaching method ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 120154,
+          "name": "Did the course stimulate ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120155,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 60013,
+      "courseid": 0,
+      "number": 14,
+      "responses": [
+        {
+          "id": 120156,
+          "name": "Subject",
+          "printval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)",
+          "rawval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)"
+        },
+        {
+          "id": 120157,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120158,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120159,
+          "name": "Is your assessment of this ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120160,
+          "name": "What grade do you expect to...",
+          "printval": "7",
+          "rawval": "7"
+        },
+        {
+          "id": 120161,
+          "name": "Is the general workload in ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 120162,
+          "name": "Location / hardware and ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 120163,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 120164,
+          "name": "Does the course tutor have ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 120165,
+          "name": "Was the teaching method ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120166,
+          "name": "Did the course stimulate ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 120167,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 60014,
+      "courseid": 0,
+      "number": 15,
+      "responses": [
+        {
+          "id": 120168,
+          "name": "Subject",
+          "printval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)",
+          "rawval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)"
+        },
+        {
+          "id": 120169,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120170,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120171,
+          "name": "Is your assessment of this ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 120172,
+          "name": "What grade do you expect to...",
+          "printval": "6",
+          "rawval": "6"
+        },
+        {
+          "id": 120173,
+          "name": "Is the general workload in ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 120174,
+          "name": "Location / hardware and ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 120175,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 120176,
+          "name": "Does the course tutor have ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 120177,
+          "name": "Was the teaching method ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 120178,
+          "name": "Did the course stimulate ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 120179,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 60015,
+      "courseid": 0,
+      "number": 16,
+      "responses": [
+        {
+          "id": 120180,
+          "name": "Subject",
+          "printval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)",
+          "rawval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)"
+        },
+        {
+          "id": 120181,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120182,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120183,
+          "name": "Is your assessment of this ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120184,
+          "name": "What grade do you expect to...",
+          "printval": "5",
+          "rawval": "5"
+        },
+        {
+          "id": 120185,
+          "name": "Is the general workload in ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120186,
+          "name": "Location / hardware and ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 120187,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 120188,
+          "name": "Does the course tutor have ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 120189,
+          "name": "Was the teaching method ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 120190,
+          "name": "Did the course stimulate ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120191,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 60016,
+      "courseid": 0,
+      "number": 17,
+      "responses": [
+        {
+          "id": 120192,
+          "name": "Subject",
+          "printval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)",
+          "rawval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)"
+        },
+        {
+          "id": 120193,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120194,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120195,
+          "name": "Is your assessment of this ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 120196,
+          "name": "What grade do you expect to...",
+          "printval": "5",
+          "rawval": "5"
+        },
+        {
+          "id": 120197,
+          "name": "Is the general workload in ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 120198,
+          "name": "Location / hardware and ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 120199,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 120200,
+          "name": "Does the course tutor have ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 120201,
+          "name": "Was the teaching method ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 120202,
+          "name": "Did the course stimulate ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120203,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 60017,
+      "courseid": 0,
+      "number": 18,
+      "responses": [
+        {
+          "id": 120204,
+          "name": "Subject",
+          "printval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)",
+          "rawval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)"
+        },
+        {
+          "id": 120205,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120206,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120207,
+          "name": "Is your assessment of this ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 120208,
+          "name": "What grade do you expect to...",
+          "printval": "5",
+          "rawval": "5"
+        },
+        {
+          "id": 120209,
+          "name": "Is the general workload in ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120210,
+          "name": "Location / hardware and ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 120211,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 120212,
+          "name": "Does the course tutor have ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 120213,
+          "name": "Was the teaching method ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 120214,
+          "name": "Did the course stimulate ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120215,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 60018,
+      "courseid": 0,
+      "number": 19,
+      "responses": [
+        {
+          "id": 120216,
+          "name": "Subject",
+          "printval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)",
+          "rawval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)"
+        },
+        {
+          "id": 120217,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120218,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120219,
+          "name": "Is your assessment of this ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120220,
+          "name": "What grade do you expect to...",
+          "printval": "7",
+          "rawval": "7"
+        },
+        {
+          "id": 120221,
+          "name": "Is the general workload in ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 120222,
+          "name": "Location / hardware and ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120223,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 120224,
+          "name": "Does the course tutor have ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 120225,
+          "name": "Was the teaching method ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120226,
+          "name": "Did the course stimulate ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 120227,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 60019,
+      "courseid": 0,
+      "number": 20,
+      "responses": [
+        {
+          "id": 120228,
+          "name": "Subject",
+          "printval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)",
+          "rawval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)"
+        },
+        {
+          "id": 120229,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120230,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120231,
+          "name": "Is your assessment of this ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 120232,
+          "name": "What grade do you expect to...",
+          "printval": "5",
+          "rawval": "5"
+        },
+        {
+          "id": 120233,
+          "name": "Is the general workload in ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 120234,
+          "name": "Location / hardware and ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 120235,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 120236,
+          "name": "Does the course tutor have ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 120237,
+          "name": "Was the teaching method ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 120238,
+          "name": "Did the course stimulate ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120239,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 60020,
+      "courseid": 0,
+      "number": 21,
+      "responses": [
+        {
+          "id": 120240,
+          "name": "Subject",
+          "printval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)",
+          "rawval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)"
+        },
+        {
+          "id": 120241,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120242,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120243,
+          "name": "Is your assessment of this ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 120244,
+          "name": "What grade do you expect to...",
+          "printval": "9",
+          "rawval": "9"
+        },
+        {
+          "id": 120245,
+          "name": "Is the general workload in ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 120246,
+          "name": "Location / hardware and ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 120247,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 120248,
+          "name": "Does the course tutor have ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 120249,
+          "name": "Was the teaching method ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 120250,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 120251,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 60021,
+      "courseid": 0,
+      "number": 22,
+      "responses": [
+        {
+          "id": 120252,
+          "name": "Subject",
+          "printval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)",
+          "rawval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)"
+        },
+        {
+          "id": 120253,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120254,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120255,
+          "name": "Is your assessment of this ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 120256,
+          "name": "What grade do you expect to...",
+          "printval": "9",
+          "rawval": "9"
+        },
+        {
+          "id": 120257,
+          "name": "Is the general workload in ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 120258,
+          "name": "Location / hardware and ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 120259,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 120260,
+          "name": "Does the course tutor have ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120261,
+          "name": "Was the teaching method ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 120262,
+          "name": "Did the course stimulate ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 120263,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 60022,
+      "courseid": 0,
+      "number": 23,
+      "responses": [
+        {
+          "id": 120264,
+          "name": "Subject",
+          "printval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)",
+          "rawval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)"
+        },
+        {
+          "id": 120265,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120266,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120267,
+          "name": "Is your assessment of this ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 120268,
+          "name": "What grade do you expect to...",
+          "printval": "9",
+          "rawval": "9"
+        },
+        {
+          "id": 120269,
+          "name": "Is the general workload in ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 120270,
+          "name": "Location / hardware and ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 120271,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 120272,
+          "name": "Does the course tutor have ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 120273,
+          "name": "Was the teaching method ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 120274,
+          "name": "Did the course stimulate ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 120275,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 60023,
+      "courseid": 0,
+      "number": 24,
+      "responses": [
+        {
+          "id": 120276,
+          "name": "Subject",
+          "printval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)",
+          "rawval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)"
+        },
+        {
+          "id": 120277,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120278,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120279,
+          "name": "Is your assessment of this ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 120280,
+          "name": "What grade do you expect to...",
+          "printval": "9",
+          "rawval": "9"
+        },
+        {
+          "id": 120281,
+          "name": "Is the general workload in ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 120282,
+          "name": "Location / hardware and ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 120283,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 120284,
+          "name": "Does the course tutor have ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 120285,
+          "name": "Was the teaching method ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 120286,
+          "name": "Did the course stimulate ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 120287,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 60024,
+      "courseid": 0,
+      "number": 25,
+      "responses": [
+        {
+          "id": 120288,
+          "name": "Subject",
+          "printval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)",
+          "rawval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)"
+        },
+        {
+          "id": 120289,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120290,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120291,
+          "name": "Is your assessment of this ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120292,
+          "name": "What grade do you expect to...",
+          "printval": "5",
+          "rawval": "5"
+        },
+        {
+          "id": 120293,
+          "name": "Is the general workload in ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120294,
+          "name": "Location / hardware and ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 120295,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 120296,
+          "name": "Does the course tutor have ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 120297,
+          "name": "Was the teaching method ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 120298,
+          "name": "Did the course stimulate ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120299,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 60025,
+      "courseid": 0,
+      "number": 26,
+      "responses": [
+        {
+          "id": 120300,
+          "name": "Subject",
+          "printval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)",
+          "rawval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)"
+        },
+        {
+          "id": 120301,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120302,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120303,
+          "name": "Is your assessment of this ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 120304,
+          "name": "What grade do you expect to...",
+          "printval": "10",
+          "rawval": "10"
+        },
+        {
+          "id": 120305,
+          "name": "Is the general workload in ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 120306,
+          "name": "Location / hardware and ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 120307,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 120308,
+          "name": "Does the course tutor have ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 120309,
+          "name": "Was the teaching method ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120310,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 120311,
+          "name": "Other personal comments or ...",
+          "printval": "feedback scris",
+          "rawval": "feedback scris"
+        }
+      ]
+    },
+    {
+      "id": 60026,
+      "courseid": 0,
+      "number": 27,
+      "responses": [
+        {
+          "id": 120312,
+          "name": "Subject",
+          "printval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)",
+          "rawval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)"
+        },
+        {
+          "id": 120313,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120314,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120315,
+          "name": "Is your assessment of this ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 120316,
+          "name": "What grade do you expect to...",
+          "printval": "8",
+          "rawval": "8"
+        },
+        {
+          "id": 120317,
+          "name": "Is the general workload in ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120318,
+          "name": "Location / hardware and ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 120319,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 120320,
+          "name": "Does the course tutor have ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 120321,
+          "name": "Was the teaching method ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 120322,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 120323,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 60027,
+      "courseid": 0,
+      "number": 28,
+      "responses": [
+        {
+          "id": 120324,
+          "name": "Subject",
+          "printval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)",
+          "rawval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)"
+        },
+        {
+          "id": 120325,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120326,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120327,
+          "name": "Is your assessment of this ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120328,
+          "name": "What grade do you expect to...",
+          "printval": "10",
+          "rawval": "10"
+        },
+        {
+          "id": 120329,
+          "name": "Is the general workload in ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 120330,
+          "name": "Location / hardware and ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 120331,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 120332,
+          "name": "Does the course tutor have ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 120333,
+          "name": "Was the teaching method ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 120334,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 120335,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 60028,
+      "courseid": 0,
+      "number": 29,
+      "responses": [
+        {
+          "id": 120336,
+          "name": "Subject",
+          "printval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)",
+          "rawval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)"
+        },
+        {
+          "id": 120337,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120338,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120339,
+          "name": "Is your assessment of this ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 120340,
+          "name": "What grade do you expect to...",
+          "printval": "7",
+          "rawval": "7"
+        },
+        {
+          "id": 120341,
+          "name": "Is the general workload in ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 120342,
+          "name": "Location / hardware and ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 120343,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 120344,
+          "name": "Does the course tutor have ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 120345,
+          "name": "Was the teaching method ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 120346,
+          "name": "Did the course stimulate ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 120347,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 60029,
+      "courseid": 0,
+      "number": 30,
+      "responses": [
+        {
+          "id": 120348,
+          "name": "Subject",
+          "printval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)",
+          "rawval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)"
+        },
+        {
+          "id": 120349,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120350,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120351,
+          "name": "Is your assessment of this ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120352,
+          "name": "What grade do you expect to...",
+          "printval": "6",
+          "rawval": "6"
+        },
+        {
+          "id": 120353,
+          "name": "Is the general workload in ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 120354,
+          "name": "Location / hardware and ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120355,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 120356,
+          "name": "Does the course tutor have ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 120357,
+          "name": "Was the teaching method ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 120358,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 120359,
+          "name": "Other personal comments or ...",
+          "printval": "feedback scris",
+          "rawval": "feedback scris"
+        }
+      ]
+    },
+    {
+      "id": 60030,
+      "courseid": 0,
+      "number": 31,
+      "responses": [
+        {
+          "id": 120360,
+          "name": "Subject",
+          "printval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)",
+          "rawval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)"
+        },
+        {
+          "id": 120361,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120362,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120363,
+          "name": "Is your assessment of this ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 120364,
+          "name": "What grade do you expect to...",
+          "printval": "9",
+          "rawval": "9"
+        },
+        {
+          "id": 120365,
+          "name": "Is the general workload in ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120366,
+          "name": "Location / hardware and ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120367,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 120368,
+          "name": "Does the course tutor have ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 120369,
+          "name": "Was the teaching method ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 120370,
+          "name": "Did the course stimulate ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 120371,
+          "name": "Other personal comments or ...",
+          "printval": "feedback scris",
+          "rawval": "feedback scris"
+        }
+      ]
+    },
+    {
+      "id": 60031,
+      "courseid": 0,
+      "number": 32,
+      "responses": [
+        {
+          "id": 120372,
+          "name": "Subject",
+          "printval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)",
+          "rawval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)"
+        },
+        {
+          "id": 120373,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120374,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120375,
+          "name": "Is your assessment of this ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 120376,
+          "name": "What grade do you expect to...",
+          "printval": "7",
+          "rawval": "7"
+        },
+        {
+          "id": 120377,
+          "name": "Is the general workload in ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 120378,
+          "name": "Location / hardware and ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120379,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 120380,
+          "name": "Does the course tutor have ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120381,
+          "name": "Was the teaching method ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 120382,
+          "name": "Did the course stimulate ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 120383,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 60032,
+      "courseid": 0,
+      "number": 33,
+      "responses": [
+        {
+          "id": 120384,
+          "name": "Subject",
+          "printval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)",
+          "rawval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)"
+        },
+        {
+          "id": 120385,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120386,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120387,
+          "name": "Is your assessment of this ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120388,
+          "name": "What grade do you expect to...",
+          "printval": "6",
+          "rawval": "6"
+        },
+        {
+          "id": 120389,
+          "name": "Is the general workload in ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 120390,
+          "name": "Location / hardware and ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 120391,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 120392,
+          "name": "Does the course tutor have ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 120393,
+          "name": "Was the teaching method ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120394,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 120395,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 60033,
+      "courseid": 0,
+      "number": 34,
+      "responses": [
+        {
+          "id": 120396,
+          "name": "Subject",
+          "printval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)",
+          "rawval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)"
+        },
+        {
+          "id": 120397,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120398,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120399,
+          "name": "Is your assessment of this ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 120400,
+          "name": "What grade do you expect to...",
+          "printval": "8",
+          "rawval": "8"
+        },
+        {
+          "id": 120401,
+          "name": "Is the general workload in ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 120402,
+          "name": "Location / hardware and ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 120403,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 120404,
+          "name": "Does the course tutor have ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 120405,
+          "name": "Was the teaching method ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 120406,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 120407,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 60034,
+      "courseid": 0,
+      "number": 35,
+      "responses": [
+        {
+          "id": 120408,
+          "name": "Subject",
+          "printval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)",
+          "rawval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)"
+        },
+        {
+          "id": 120409,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120410,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120411,
+          "name": "Is your assessment of this ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120412,
+          "name": "What grade do you expect to...",
+          "printval": "7",
+          "rawval": "7"
+        },
+        {
+          "id": 120413,
+          "name": "Is the general workload in ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 120414,
+          "name": "Location / hardware and ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 120415,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 120416,
+          "name": "Does the course tutor have ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 120417,
+          "name": "Was the teaching method ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 120418,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 120419,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 60035,
+      "courseid": 0,
+      "number": 36,
+      "responses": [
+        {
+          "id": 120420,
+          "name": "Subject",
+          "printval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)",
+          "rawval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)"
+        },
+        {
+          "id": 120421,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120422,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120423,
+          "name": "Is your assessment of this ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 120424,
+          "name": "What grade do you expect to...",
+          "printval": "10",
+          "rawval": "10"
+        },
+        {
+          "id": 120425,
+          "name": "Is the general workload in ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 120426,
+          "name": "Location / hardware and ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120427,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 120428,
+          "name": "Does the course tutor have ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 120429,
+          "name": "Was the teaching method ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 120430,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 120431,
+          "name": "Other personal comments or ...",
+          "printval": "feedback scris",
+          "rawval": "feedback scris"
+        }
+      ]
+    },
+    {
+      "id": 60036,
+      "courseid": 0,
+      "number": 37,
+      "responses": [
+        {
+          "id": 120432,
+          "name": "Subject",
+          "printval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)",
+          "rawval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)"
+        },
+        {
+          "id": 120433,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120434,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120435,
+          "name": "Is your assessment of this ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 120436,
+          "name": "What grade do you expect to...",
+          "printval": "5",
+          "rawval": "5"
+        },
+        {
+          "id": 120437,
+          "name": "Is the general workload in ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 120438,
+          "name": "Location / hardware and ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120439,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 120440,
+          "name": "Does the course tutor have ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 120441,
+          "name": "Was the teaching method ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 120442,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 120443,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 60037,
+      "courseid": 0,
+      "number": 38,
+      "responses": [
+        {
+          "id": 120444,
+          "name": "Subject",
+          "printval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)",
+          "rawval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)"
+        },
+        {
+          "id": 120445,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120446,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120447,
+          "name": "Is your assessment of this ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 120448,
+          "name": "What grade do you expect to...",
+          "printval": "8",
+          "rawval": "8"
+        },
+        {
+          "id": 120449,
+          "name": "Is the general workload in ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 120450,
+          "name": "Location / hardware and ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 120451,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 120452,
+          "name": "Does the course tutor have ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 120453,
+          "name": "Was the teaching method ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 120454,
+          "name": "Did the course stimulate ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 120455,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 60038,
+      "courseid": 0,
+      "number": 39,
+      "responses": [
+        {
+          "id": 120456,
+          "name": "Subject",
+          "printval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)",
+          "rawval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)"
+        },
+        {
+          "id": 120457,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120458,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120459,
+          "name": "Is your assessment of this ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 120460,
+          "name": "What grade do you expect to...",
+          "printval": "7",
+          "rawval": "7"
+        },
+        {
+          "id": 120461,
+          "name": "Is the general workload in ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 120462,
+          "name": "Location / hardware and ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 120463,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 120464,
+          "name": "Does the course tutor have ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 120465,
+          "name": "Was the teaching method ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 120466,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 120467,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 60039,
+      "courseid": 0,
+      "number": 40,
+      "responses": [
+        {
+          "id": 120468,
+          "name": "Subject",
+          "printval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)",
+          "rawval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)"
+        },
+        {
+          "id": 120469,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120470,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120471,
+          "name": "Is your assessment of this ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 120472,
+          "name": "What grade do you expect to...",
+          "printval": "10",
+          "rawval": "10"
+        },
+        {
+          "id": 120473,
+          "name": "Is the general workload in ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120474,
+          "name": "Location / hardware and ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 120475,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 120476,
+          "name": "Does the course tutor have ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120477,
+          "name": "Was the teaching method ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 120478,
+          "name": "Did the course stimulate ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120479,
+          "name": "Other personal comments or ...",
+          "printval": "feedback scris",
+          "rawval": "feedback scris"
+        }
+      ]
+    },
+    {
+      "id": 60040,
+      "courseid": 0,
+      "number": 41,
+      "responses": [
+        {
+          "id": 120480,
+          "name": "Subject",
+          "printval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)",
+          "rawval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)"
+        },
+        {
+          "id": 120481,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120482,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120483,
+          "name": "Is your assessment of this ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 120484,
+          "name": "What grade do you expect to...",
+          "printval": "9",
+          "rawval": "9"
+        },
+        {
+          "id": 120485,
+          "name": "Is the general workload in ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 120486,
+          "name": "Location / hardware and ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 120487,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 120488,
+          "name": "Does the course tutor have ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 120489,
+          "name": "Was the teaching method ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 120490,
+          "name": "Did the course stimulate ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120491,
+          "name": "Other personal comments or ...",
+          "printval": "feedback scris",
+          "rawval": "feedback scris"
+        }
+      ]
+    },
+    {
+      "id": 60041,
+      "courseid": 0,
+      "number": 42,
+      "responses": [
+        {
+          "id": 120492,
+          "name": "Subject",
+          "printval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)",
+          "rawval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)"
+        },
+        {
+          "id": 120493,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120494,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120495,
+          "name": "Is your assessment of this ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 120496,
+          "name": "What grade do you expect to...",
+          "printval": "10",
+          "rawval": "10"
+        },
+        {
+          "id": 120497,
+          "name": "Is the general workload in ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 120498,
+          "name": "Location / hardware and ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 120499,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 120500,
+          "name": "Does the course tutor have ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 120501,
+          "name": "Was the teaching method ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120502,
+          "name": "Did the course stimulate ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 120503,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 60042,
+      "courseid": 0,
+      "number": 43,
+      "responses": [
+        {
+          "id": 120504,
+          "name": "Subject",
+          "printval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)",
+          "rawval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)"
+        },
+        {
+          "id": 120505,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120506,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120507,
+          "name": "Is your assessment of this ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120508,
+          "name": "What grade do you expect to...",
+          "printval": "9",
+          "rawval": "9"
+        },
+        {
+          "id": 120509,
+          "name": "Is the general workload in ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120510,
+          "name": "Location / hardware and ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120511,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 120512,
+          "name": "Does the course tutor have ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 120513,
+          "name": "Was the teaching method ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 120514,
+          "name": "Did the course stimulate ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 120515,
+          "name": "Other personal comments or ...",
+          "printval": "feedback scris",
+          "rawval": "feedback scris"
+        }
+      ]
+    },
+    {
+      "id": 60043,
+      "courseid": 0,
+      "number": 44,
+      "responses": [
+        {
+          "id": 120516,
+          "name": "Subject",
+          "printval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)",
+          "rawval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)"
+        },
+        {
+          "id": 120517,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120518,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120519,
+          "name": "Is your assessment of this ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120520,
+          "name": "What grade do you expect to...",
+          "printval": "7",
+          "rawval": "7"
+        },
+        {
+          "id": 120521,
+          "name": "Is the general workload in ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 120522,
+          "name": "Location / hardware and ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 120523,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 120524,
+          "name": "Does the course tutor have ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 120525,
+          "name": "Was the teaching method ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 120526,
+          "name": "Did the course stimulate ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 120527,
+          "name": "Other personal comments or ...",
+          "printval": "feedback scris",
+          "rawval": "feedback scris"
+        }
+      ]
+    },
+    {
+      "id": 60044,
+      "courseid": 0,
+      "number": 45,
+      "responses": [
+        {
+          "id": 120528,
+          "name": "Subject",
+          "printval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)",
+          "rawval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)"
+        },
+        {
+          "id": 120529,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120530,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120531,
+          "name": "Is your assessment of this ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 120532,
+          "name": "What grade do you expect to...",
+          "printval": "6",
+          "rawval": "6"
+        },
+        {
+          "id": 120533,
+          "name": "Is the general workload in ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 120534,
+          "name": "Location / hardware and ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 120535,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 120536,
+          "name": "Does the course tutor have ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 120537,
+          "name": "Was the teaching method ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120538,
+          "name": "Did the course stimulate ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120539,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 60045,
+      "courseid": 0,
+      "number": 46,
+      "responses": [
+        {
+          "id": 120540,
+          "name": "Subject",
+          "printval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)",
+          "rawval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)"
+        },
+        {
+          "id": 120541,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120542,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120543,
+          "name": "Is your assessment of this ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 120544,
+          "name": "What grade do you expect to...",
+          "printval": "10",
+          "rawval": "10"
+        },
+        {
+          "id": 120545,
+          "name": "Is the general workload in ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 120546,
+          "name": "Location / hardware and ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 120547,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 120548,
+          "name": "Does the course tutor have ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 120549,
+          "name": "Was the teaching method ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120550,
+          "name": "Did the course stimulate ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 120551,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 60046,
+      "courseid": 0,
+      "number": 47,
+      "responses": [
+        {
+          "id": 120552,
+          "name": "Subject",
+          "printval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)",
+          "rawval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)"
+        },
+        {
+          "id": 120553,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120554,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120555,
+          "name": "Is your assessment of this ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120556,
+          "name": "What grade do you expect to...",
+          "printval": "9",
+          "rawval": "9"
+        },
+        {
+          "id": 120557,
+          "name": "Is the general workload in ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 120558,
+          "name": "Location / hardware and ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120559,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 120560,
+          "name": "Does the course tutor have ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 120561,
+          "name": "Was the teaching method ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120562,
+          "name": "Did the course stimulate ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 120563,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 60047,
+      "courseid": 0,
+      "number": 48,
+      "responses": [
+        {
+          "id": 120564,
+          "name": "Subject",
+          "printval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)",
+          "rawval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)"
+        },
+        {
+          "id": 120565,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120566,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120567,
+          "name": "Is your assessment of this ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120568,
+          "name": "What grade do you expect to...",
+          "printval": "6",
+          "rawval": "6"
+        },
+        {
+          "id": 120569,
+          "name": "Is the general workload in ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 120570,
+          "name": "Location / hardware and ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120571,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 120572,
+          "name": "Does the course tutor have ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120573,
+          "name": "Was the teaching method ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 120574,
+          "name": "Did the course stimulate ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 120575,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 60048,
+      "courseid": 0,
+      "number": 49,
+      "responses": [
+        {
+          "id": 120576,
+          "name": "Subject",
+          "printval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)",
+          "rawval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)"
+        },
+        {
+          "id": 120577,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120578,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120579,
+          "name": "Is your assessment of this ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 120580,
+          "name": "What grade do you expect to...",
+          "printval": "8",
+          "rawval": "8"
+        },
+        {
+          "id": 120581,
+          "name": "Is the general workload in ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120582,
+          "name": "Location / hardware and ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 120583,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 120584,
+          "name": "Does the course tutor have ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 120585,
+          "name": "Was the teaching method ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 120586,
+          "name": "Did the course stimulate ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 120587,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 60049,
+      "courseid": 0,
+      "number": 50,
+      "responses": [
+        {
+          "id": 120588,
+          "name": "Subject",
+          "printval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)",
+          "rawval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)"
+        },
+        {
+          "id": 120589,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120590,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120591,
+          "name": "Is your assessment of this ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 120592,
+          "name": "What grade do you expect to...",
+          "printval": "9",
+          "rawval": "9"
+        },
+        {
+          "id": 120593,
+          "name": "Is the general workload in ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 120594,
+          "name": "Location / hardware and ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 120595,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 120596,
+          "name": "Does the course tutor have ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120597,
+          "name": "Was the teaching method ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 120598,
+          "name": "Did the course stimulate ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 120599,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 60050,
+      "courseid": 0,
+      "number": 51,
+      "responses": [
+        {
+          "id": 120600,
+          "name": "Subject",
+          "printval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)",
+          "rawval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)"
+        },
+        {
+          "id": 120601,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120602,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120603,
+          "name": "Is your assessment of this ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 120604,
+          "name": "What grade do you expect to...",
+          "printval": "9",
+          "rawval": "9"
+        },
+        {
+          "id": 120605,
+          "name": "Is the general workload in ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 120606,
+          "name": "Location / hardware and ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 120607,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 120608,
+          "name": "Does the course tutor have ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 120609,
+          "name": "Was the teaching method ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 120610,
+          "name": "Did the course stimulate ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 120611,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 60051,
+      "courseid": 0,
+      "number": 52,
+      "responses": [
+        {
+          "id": 120612,
+          "name": "Subject",
+          "printval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)",
+          "rawval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)"
+        },
+        {
+          "id": 120613,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120614,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120615,
+          "name": "Is your assessment of this ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 120616,
+          "name": "What grade do you expect to...",
+          "printval": "6",
+          "rawval": "6"
+        },
+        {
+          "id": 120617,
+          "name": "Is the general workload in ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120618,
+          "name": "Location / hardware and ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 120619,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 120620,
+          "name": "Does the course tutor have ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120621,
+          "name": "Was the teaching method ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120622,
+          "name": "Did the course stimulate ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 120623,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 60052,
+      "courseid": 0,
+      "number": 53,
+      "responses": [
+        {
+          "id": 120624,
+          "name": "Subject",
+          "printval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)",
+          "rawval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)"
+        },
+        {
+          "id": 120625,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120626,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120627,
+          "name": "Is your assessment of this ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 120628,
+          "name": "What grade do you expect to...",
+          "printval": "10",
+          "rawval": "10"
+        },
+        {
+          "id": 120629,
+          "name": "Is the general workload in ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 120630,
+          "name": "Location / hardware and ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 120631,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 120632,
+          "name": "Does the course tutor have ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 120633,
+          "name": "Was the teaching method ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 120634,
+          "name": "Did the course stimulate ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 120635,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 60053,
+      "courseid": 0,
+      "number": 54,
+      "responses": [
+        {
+          "id": 120636,
+          "name": "Subject",
+          "printval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)",
+          "rawval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)"
+        },
+        {
+          "id": 120637,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120638,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120639,
+          "name": "Is your assessment of this ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 120640,
+          "name": "What grade do you expect to...",
+          "printval": "6",
+          "rawval": "6"
+        },
+        {
+          "id": 120641,
+          "name": "Is the general workload in ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 120642,
+          "name": "Location / hardware and ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 120643,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 120644,
+          "name": "Does the course tutor have ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 120645,
+          "name": "Was the teaching method ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 120646,
+          "name": "Did the course stimulate ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 120647,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 60054,
+      "courseid": 0,
+      "number": 55,
+      "responses": [
+        {
+          "id": 120648,
+          "name": "Subject",
+          "printval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)",
+          "rawval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)"
+        },
+        {
+          "id": 120649,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120650,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120651,
+          "name": "Is your assessment of this ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 120652,
+          "name": "What grade do you expect to...",
+          "printval": "5",
+          "rawval": "5"
+        },
+        {
+          "id": 120653,
+          "name": "Is the general workload in ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120654,
+          "name": "Location / hardware and ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 120655,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 120656,
+          "name": "Does the course tutor have ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120657,
+          "name": "Was the teaching method ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120658,
+          "name": "Did the course stimulate ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120659,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 60055,
+      "courseid": 0,
+      "number": 56,
+      "responses": [
+        {
+          "id": 120660,
+          "name": "Subject",
+          "printval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)",
+          "rawval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)"
+        },
+        {
+          "id": 120661,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120662,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120663,
+          "name": "Is your assessment of this ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 120664,
+          "name": "What grade do you expect to...",
+          "printval": "5",
+          "rawval": "5"
+        },
+        {
+          "id": 120665,
+          "name": "Is the general workload in ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 120666,
+          "name": "Location / hardware and ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 120667,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 120668,
+          "name": "Does the course tutor have ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120669,
+          "name": "Was the teaching method ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 120670,
+          "name": "Did the course stimulate ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 120671,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 60056,
+      "courseid": 0,
+      "number": 57,
+      "responses": [
+        {
+          "id": 120672,
+          "name": "Subject",
+          "printval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)",
+          "rawval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)"
+        },
+        {
+          "id": 120673,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120674,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120675,
+          "name": "Is your assessment of this ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 120676,
+          "name": "What grade do you expect to...",
+          "printval": "7",
+          "rawval": "7"
+        },
+        {
+          "id": 120677,
+          "name": "Is the general workload in ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 120678,
+          "name": "Location / hardware and ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 120679,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 120680,
+          "name": "Does the course tutor have ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120681,
+          "name": "Was the teaching method ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120682,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 120683,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 60057,
+      "courseid": 0,
+      "number": 58,
+      "responses": [
+        {
+          "id": 120684,
+          "name": "Subject",
+          "printval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)",
+          "rawval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)"
+        },
+        {
+          "id": 120685,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120686,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120687,
+          "name": "Is your assessment of this ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 120688,
+          "name": "What grade do you expect to...",
+          "printval": "8",
+          "rawval": "8"
+        },
+        {
+          "id": 120689,
+          "name": "Is the general workload in ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 120690,
+          "name": "Location / hardware and ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 120691,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 120692,
+          "name": "Does the course tutor have ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 120693,
+          "name": "Was the teaching method ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 120694,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 120695,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 60058,
+      "courseid": 0,
+      "number": 59,
+      "responses": [
+        {
+          "id": 120696,
+          "name": "Subject",
+          "printval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)",
+          "rawval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)"
+        },
+        {
+          "id": 120697,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120698,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120699,
+          "name": "Is your assessment of this ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 120700,
+          "name": "What grade do you expect to...",
+          "printval": "6",
+          "rawval": "6"
+        },
+        {
+          "id": 120701,
+          "name": "Is the general workload in ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 120702,
+          "name": "Location / hardware and ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120703,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 120704,
+          "name": "Does the course tutor have ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 120705,
+          "name": "Was the teaching method ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 120706,
+          "name": "Did the course stimulate ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120707,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 60059,
+      "courseid": 0,
+      "number": 60,
+      "responses": [
+        {
+          "id": 120708,
+          "name": "Subject",
+          "printval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)",
+          "rawval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)"
+        },
+        {
+          "id": 120709,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120710,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120711,
+          "name": "Is your assessment of this ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120712,
+          "name": "What grade do you expect to...",
+          "printval": "8",
+          "rawval": "8"
+        },
+        {
+          "id": 120713,
+          "name": "Is the general workload in ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 120714,
+          "name": "Location / hardware and ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120715,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 120716,
+          "name": "Does the course tutor have ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120717,
+          "name": "Was the teaching method ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120718,
+          "name": "Did the course stimulate ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 120719,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 60060,
+      "courseid": 0,
+      "number": 61,
+      "responses": [
+        {
+          "id": 120720,
+          "name": "Subject",
+          "printval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)",
+          "rawval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)"
+        },
+        {
+          "id": 120721,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120722,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120723,
+          "name": "Is your assessment of this ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120724,
+          "name": "What grade do you expect to...",
+          "printval": "9",
+          "rawval": "9"
+        },
+        {
+          "id": 120725,
+          "name": "Is the general workload in ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 120726,
+          "name": "Location / hardware and ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 120727,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 120728,
+          "name": "Does the course tutor have ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 120729,
+          "name": "Was the teaching method ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 120730,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 120731,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 60061,
+      "courseid": 0,
+      "number": 62,
+      "responses": [
+        {
+          "id": 120732,
+          "name": "Subject",
+          "printval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)",
+          "rawval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)"
+        },
+        {
+          "id": 120733,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120734,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120735,
+          "name": "Is your assessment of this ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120736,
+          "name": "What grade do you expect to...",
+          "printval": "7",
+          "rawval": "7"
+        },
+        {
+          "id": 120737,
+          "name": "Is the general workload in ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120738,
+          "name": "Location / hardware and ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 120739,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 120740,
+          "name": "Does the course tutor have ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 120741,
+          "name": "Was the teaching method ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 120742,
+          "name": "Did the course stimulate ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 120743,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 60062,
+      "courseid": 0,
+      "number": 63,
+      "responses": [
+        {
+          "id": 120744,
+          "name": "Subject",
+          "printval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)",
+          "rawval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)"
+        },
+        {
+          "id": 120745,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120746,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120747,
+          "name": "Is your assessment of this ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 120748,
+          "name": "What grade do you expect to...",
+          "printval": "5",
+          "rawval": "5"
+        },
+        {
+          "id": 120749,
+          "name": "Is the general workload in ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 120750,
+          "name": "Location / hardware and ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120751,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 120752,
+          "name": "Does the course tutor have ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 120753,
+          "name": "Was the teaching method ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 120754,
+          "name": "Did the course stimulate ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120755,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 60063,
+      "courseid": 0,
+      "number": 64,
+      "responses": [
+        {
+          "id": 120756,
+          "name": "Subject",
+          "printval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)",
+          "rawval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)"
+        },
+        {
+          "id": 120757,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120758,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120759,
+          "name": "Is your assessment of this ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 120760,
+          "name": "What grade do you expect to...",
+          "printval": "8",
+          "rawval": "8"
+        },
+        {
+          "id": 120761,
+          "name": "Is the general workload in ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 120762,
+          "name": "Location / hardware and ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 120763,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 120764,
+          "name": "Does the course tutor have ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120765,
+          "name": "Was the teaching method ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120766,
+          "name": "Did the course stimulate ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 120767,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 60064,
+      "courseid": 0,
+      "number": 65,
+      "responses": [
+        {
+          "id": 120768,
+          "name": "Subject",
+          "printval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)",
+          "rawval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)"
+        },
+        {
+          "id": 120769,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120770,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120771,
+          "name": "Is your assessment of this ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 120772,
+          "name": "What grade do you expect to...",
+          "printval": "7",
+          "rawval": "7"
+        },
+        {
+          "id": 120773,
+          "name": "Is the general workload in ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 120774,
+          "name": "Location / hardware and ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 120775,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 120776,
+          "name": "Does the course tutor have ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 120777,
+          "name": "Was the teaching method ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 120778,
+          "name": "Did the course stimulate ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 120779,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 60065,
+      "courseid": 0,
+      "number": 66,
+      "responses": [
+        {
+          "id": 120780,
+          "name": "Subject",
+          "printval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)",
+          "rawval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)"
+        },
+        {
+          "id": 120781,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120782,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120783,
+          "name": "Is your assessment of this ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120784,
+          "name": "What grade do you expect to...",
+          "printval": "10",
+          "rawval": "10"
+        },
+        {
+          "id": 120785,
+          "name": "Is the general workload in ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 120786,
+          "name": "Location / hardware and ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120787,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 120788,
+          "name": "Does the course tutor have ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 120789,
+          "name": "Was the teaching method ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 120790,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 120791,
+          "name": "Other personal comments or ...",
+          "printval": "feedback scris",
+          "rawval": "feedback scris"
+        }
+      ]
+    },
+    {
+      "id": 60066,
+      "courseid": 0,
+      "number": 67,
+      "responses": [
+        {
+          "id": 120792,
+          "name": "Subject",
+          "printval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)",
+          "rawval": "06-IIR-M-A1-S2: Practică de cercetare 2 (Seria ISSM - 2024)"
+        },
+        {
+          "id": 120793,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120794,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 120795,
+          "name": "Is your assessment of this ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120796,
+          "name": "What grade do you expect to...",
+          "printval": "5",
+          "rawval": "5"
+        },
+        {
+          "id": 120797,
+          "name": "Is the general workload in ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120798,
+          "name": "Location / hardware and ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 120799,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 120800,
+          "name": "Does the course tutor have ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 120801,
+          "name": "Was the teaching method ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 120802,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 120803,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    }
+  ],
+  "totalanonattempts": 67,
+  "warnings": []
+}

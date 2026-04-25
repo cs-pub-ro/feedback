@@ -1,0 +1,3484 @@
+{
+  "attempts": [],
+  "totalattempts": 0,
+  "anonattempts": [
+    {
+      "id": 200,
+      "courseid": 0,
+      "number": 1,
+      "responses": [
+        {
+          "id": 400,
+          "name": "Subject",
+          "printval": "Template Course - Sem 2",
+          "rawval": "Template Course - Sem 2"
+        },
+        {
+          "id": 401,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 402,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 403,
+          "name": "Is your assessment of this ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 404,
+          "name": "What grade do you expect to...",
+          "printval": "5",
+          "rawval": "5"
+        },
+        {
+          "id": 405,
+          "name": "Is the general workload in ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 406,
+          "name": "Location / hardware and ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 407,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 408,
+          "name": "Does the course tutor have ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 409,
+          "name": "Was the teaching method ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 410,
+          "name": "Did the course stimulate ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 411,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 201,
+      "courseid": 0,
+      "number": 2,
+      "responses": [
+        {
+          "id": 412,
+          "name": "Subject",
+          "printval": "Template Course - Sem 2",
+          "rawval": "Template Course - Sem 2"
+        },
+        {
+          "id": 413,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 414,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 415,
+          "name": "Is your assessment of this ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 416,
+          "name": "What grade do you expect to...",
+          "printval": "10",
+          "rawval": "10"
+        },
+        {
+          "id": 417,
+          "name": "Is the general workload in ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 418,
+          "name": "Location / hardware and ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 419,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 420,
+          "name": "Does the course tutor have ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 421,
+          "name": "Was the teaching method ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 422,
+          "name": "Did the course stimulate ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 423,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 202,
+      "courseid": 0,
+      "number": 3,
+      "responses": [
+        {
+          "id": 424,
+          "name": "Subject",
+          "printval": "Template Course - Sem 2",
+          "rawval": "Template Course - Sem 2"
+        },
+        {
+          "id": 425,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 426,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 427,
+          "name": "Is your assessment of this ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 428,
+          "name": "What grade do you expect to...",
+          "printval": "8",
+          "rawval": "8"
+        },
+        {
+          "id": 429,
+          "name": "Is the general workload in ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 430,
+          "name": "Location / hardware and ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 431,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 432,
+          "name": "Does the course tutor have ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 433,
+          "name": "Was the teaching method ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 434,
+          "name": "Did the course stimulate ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 435,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 203,
+      "courseid": 0,
+      "number": 4,
+      "responses": [
+        {
+          "id": 436,
+          "name": "Subject",
+          "printval": "Template Course - Sem 2",
+          "rawval": "Template Course - Sem 2"
+        },
+        {
+          "id": 437,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 438,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 439,
+          "name": "Is your assessment of this ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 440,
+          "name": "What grade do you expect to...",
+          "printval": "7",
+          "rawval": "7"
+        },
+        {
+          "id": 441,
+          "name": "Is the general workload in ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 442,
+          "name": "Location / hardware and ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 443,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 444,
+          "name": "Does the course tutor have ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 445,
+          "name": "Was the teaching method ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 446,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 447,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 204,
+      "courseid": 0,
+      "number": 5,
+      "responses": [
+        {
+          "id": 448,
+          "name": "Subject",
+          "printval": "Template Course - Sem 2",
+          "rawval": "Template Course - Sem 2"
+        },
+        {
+          "id": 449,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 450,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 451,
+          "name": "Is your assessment of this ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 452,
+          "name": "What grade do you expect to...",
+          "printval": "5",
+          "rawval": "5"
+        },
+        {
+          "id": 453,
+          "name": "Is the general workload in ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 454,
+          "name": "Location / hardware and ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 455,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 456,
+          "name": "Does the course tutor have ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 457,
+          "name": "Was the teaching method ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 458,
+          "name": "Did the course stimulate ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 459,
+          "name": "Other personal comments or ...",
+          "printval": "feedback scris",
+          "rawval": "feedback scris"
+        }
+      ]
+    },
+    {
+      "id": 205,
+      "courseid": 0,
+      "number": 6,
+      "responses": [
+        {
+          "id": 460,
+          "name": "Subject",
+          "printval": "Template Course - Sem 2",
+          "rawval": "Template Course - Sem 2"
+        },
+        {
+          "id": 461,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 462,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 463,
+          "name": "Is your assessment of this ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 464,
+          "name": "What grade do you expect to...",
+          "printval": "6",
+          "rawval": "6"
+        },
+        {
+          "id": 465,
+          "name": "Is the general workload in ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 466,
+          "name": "Location / hardware and ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 467,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 468,
+          "name": "Does the course tutor have ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 469,
+          "name": "Was the teaching method ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 470,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 471,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 206,
+      "courseid": 0,
+      "number": 7,
+      "responses": [
+        {
+          "id": 472,
+          "name": "Subject",
+          "printval": "Template Course - Sem 2",
+          "rawval": "Template Course - Sem 2"
+        },
+        {
+          "id": 473,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 474,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 475,
+          "name": "Is your assessment of this ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 476,
+          "name": "What grade do you expect to...",
+          "printval": "9",
+          "rawval": "9"
+        },
+        {
+          "id": 477,
+          "name": "Is the general workload in ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 478,
+          "name": "Location / hardware and ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 479,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 480,
+          "name": "Does the course tutor have ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 481,
+          "name": "Was the teaching method ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 482,
+          "name": "Did the course stimulate ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 483,
+          "name": "Other personal comments or ...",
+          "printval": "feedback scris",
+          "rawval": "feedback scris"
+        }
+      ]
+    },
+    {
+      "id": 207,
+      "courseid": 0,
+      "number": 8,
+      "responses": [
+        {
+          "id": 484,
+          "name": "Subject",
+          "printval": "Template Course - Sem 2",
+          "rawval": "Template Course - Sem 2"
+        },
+        {
+          "id": 485,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 486,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 487,
+          "name": "Is your assessment of this ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 488,
+          "name": "What grade do you expect to...",
+          "printval": "8",
+          "rawval": "8"
+        },
+        {
+          "id": 489,
+          "name": "Is the general workload in ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 490,
+          "name": "Location / hardware and ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 491,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 492,
+          "name": "Does the course tutor have ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 493,
+          "name": "Was the teaching method ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 494,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 495,
+          "name": "Other personal comments or ...",
+          "printval": "feedback scris",
+          "rawval": "feedback scris"
+        }
+      ]
+    },
+    {
+      "id": 208,
+      "courseid": 0,
+      "number": 9,
+      "responses": [
+        {
+          "id": 496,
+          "name": "Subject",
+          "printval": "Template Course - Sem 2",
+          "rawval": "Template Course - Sem 2"
+        },
+        {
+          "id": 497,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 498,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 499,
+          "name": "Is your assessment of this ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 500,
+          "name": "What grade do you expect to...",
+          "printval": "6",
+          "rawval": "6"
+        },
+        {
+          "id": 501,
+          "name": "Is the general workload in ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 502,
+          "name": "Location / hardware and ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 503,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 504,
+          "name": "Does the course tutor have ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 505,
+          "name": "Was the teaching method ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 506,
+          "name": "Did the course stimulate ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 507,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 209,
+      "courseid": 0,
+      "number": 10,
+      "responses": [
+        {
+          "id": 508,
+          "name": "Subject",
+          "printval": "Template Course - Sem 2",
+          "rawval": "Template Course - Sem 2"
+        },
+        {
+          "id": 509,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 510,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 511,
+          "name": "Is your assessment of this ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 512,
+          "name": "What grade do you expect to...",
+          "printval": "7",
+          "rawval": "7"
+        },
+        {
+          "id": 513,
+          "name": "Is the general workload in ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 514,
+          "name": "Location / hardware and ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 515,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 516,
+          "name": "Does the course tutor have ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 517,
+          "name": "Was the teaching method ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 518,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 519,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 210,
+      "courseid": 0,
+      "number": 11,
+      "responses": [
+        {
+          "id": 520,
+          "name": "Subject",
+          "printval": "Template Course - Sem 2",
+          "rawval": "Template Course - Sem 2"
+        },
+        {
+          "id": 521,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 522,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 523,
+          "name": "Is your assessment of this ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 524,
+          "name": "What grade do you expect to...",
+          "printval": "7",
+          "rawval": "7"
+        },
+        {
+          "id": 525,
+          "name": "Is the general workload in ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 526,
+          "name": "Location / hardware and ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 527,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 528,
+          "name": "Does the course tutor have ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 529,
+          "name": "Was the teaching method ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 530,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 531,
+          "name": "Other personal comments or ...",
+          "printval": "feedback scris",
+          "rawval": "feedback scris"
+        }
+      ]
+    },
+    {
+      "id": 211,
+      "courseid": 0,
+      "number": 12,
+      "responses": [
+        {
+          "id": 532,
+          "name": "Subject",
+          "printval": "Template Course - Sem 2",
+          "rawval": "Template Course - Sem 2"
+        },
+        {
+          "id": 533,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 534,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 535,
+          "name": "Is your assessment of this ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 536,
+          "name": "What grade do you expect to...",
+          "printval": "6",
+          "rawval": "6"
+        },
+        {
+          "id": 537,
+          "name": "Is the general workload in ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 538,
+          "name": "Location / hardware and ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 539,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 540,
+          "name": "Does the course tutor have ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 541,
+          "name": "Was the teaching method ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 542,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 543,
+          "name": "Other personal comments or ...",
+          "printval": "feedback scris",
+          "rawval": "feedback scris"
+        }
+      ]
+    },
+    {
+      "id": 212,
+      "courseid": 0,
+      "number": 13,
+      "responses": [
+        {
+          "id": 544,
+          "name": "Subject",
+          "printval": "Template Course - Sem 2",
+          "rawval": "Template Course - Sem 2"
+        },
+        {
+          "id": 545,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 546,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 547,
+          "name": "Is your assessment of this ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 548,
+          "name": "What grade do you expect to...",
+          "printval": "6",
+          "rawval": "6"
+        },
+        {
+          "id": 549,
+          "name": "Is the general workload in ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 550,
+          "name": "Location / hardware and ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 551,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 552,
+          "name": "Does the course tutor have ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 553,
+          "name": "Was the teaching method ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 554,
+          "name": "Did the course stimulate ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 555,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 213,
+      "courseid": 0,
+      "number": 14,
+      "responses": [
+        {
+          "id": 556,
+          "name": "Subject",
+          "printval": "Template Course - Sem 2",
+          "rawval": "Template Course - Sem 2"
+        },
+        {
+          "id": 557,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 558,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 559,
+          "name": "Is your assessment of this ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 560,
+          "name": "What grade do you expect to...",
+          "printval": "10",
+          "rawval": "10"
+        },
+        {
+          "id": 561,
+          "name": "Is the general workload in ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 562,
+          "name": "Location / hardware and ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 563,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 564,
+          "name": "Does the course tutor have ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 565,
+          "name": "Was the teaching method ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 566,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 567,
+          "name": "Other personal comments or ...",
+          "printval": "feedback scris",
+          "rawval": "feedback scris"
+        }
+      ]
+    },
+    {
+      "id": 214,
+      "courseid": 0,
+      "number": 15,
+      "responses": [
+        {
+          "id": 568,
+          "name": "Subject",
+          "printval": "Template Course - Sem 2",
+          "rawval": "Template Course - Sem 2"
+        },
+        {
+          "id": 569,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 570,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 571,
+          "name": "Is your assessment of this ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 572,
+          "name": "What grade do you expect to...",
+          "printval": "6",
+          "rawval": "6"
+        },
+        {
+          "id": 573,
+          "name": "Is the general workload in ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 574,
+          "name": "Location / hardware and ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 575,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 576,
+          "name": "Does the course tutor have ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 577,
+          "name": "Was the teaching method ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 578,
+          "name": "Did the course stimulate ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 579,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 215,
+      "courseid": 0,
+      "number": 16,
+      "responses": [
+        {
+          "id": 580,
+          "name": "Subject",
+          "printval": "Template Course - Sem 2",
+          "rawval": "Template Course - Sem 2"
+        },
+        {
+          "id": 581,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 582,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 583,
+          "name": "Is your assessment of this ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 584,
+          "name": "What grade do you expect to...",
+          "printval": "10",
+          "rawval": "10"
+        },
+        {
+          "id": 585,
+          "name": "Is the general workload in ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 586,
+          "name": "Location / hardware and ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 587,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 588,
+          "name": "Does the course tutor have ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 589,
+          "name": "Was the teaching method ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 590,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 591,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 216,
+      "courseid": 0,
+      "number": 17,
+      "responses": [
+        {
+          "id": 592,
+          "name": "Subject",
+          "printval": "Template Course - Sem 2",
+          "rawval": "Template Course - Sem 2"
+        },
+        {
+          "id": 593,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 594,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 595,
+          "name": "Is your assessment of this ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 596,
+          "name": "What grade do you expect to...",
+          "printval": "10",
+          "rawval": "10"
+        },
+        {
+          "id": 597,
+          "name": "Is the general workload in ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 598,
+          "name": "Location / hardware and ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 599,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 600,
+          "name": "Does the course tutor have ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 601,
+          "name": "Was the teaching method ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 602,
+          "name": "Did the course stimulate ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 603,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 217,
+      "courseid": 0,
+      "number": 18,
+      "responses": [
+        {
+          "id": 604,
+          "name": "Subject",
+          "printval": "Template Course - Sem 2",
+          "rawval": "Template Course - Sem 2"
+        },
+        {
+          "id": 605,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 606,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 607,
+          "name": "Is your assessment of this ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 608,
+          "name": "What grade do you expect to...",
+          "printval": "5",
+          "rawval": "5"
+        },
+        {
+          "id": 609,
+          "name": "Is the general workload in ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 610,
+          "name": "Location / hardware and ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 611,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 612,
+          "name": "Does the course tutor have ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 613,
+          "name": "Was the teaching method ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 614,
+          "name": "Did the course stimulate ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 615,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 218,
+      "courseid": 0,
+      "number": 19,
+      "responses": [
+        {
+          "id": 616,
+          "name": "Subject",
+          "printval": "Template Course - Sem 2",
+          "rawval": "Template Course - Sem 2"
+        },
+        {
+          "id": 617,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 618,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 619,
+          "name": "Is your assessment of this ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 620,
+          "name": "What grade do you expect to...",
+          "printval": "10",
+          "rawval": "10"
+        },
+        {
+          "id": 621,
+          "name": "Is the general workload in ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 622,
+          "name": "Location / hardware and ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 623,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 624,
+          "name": "Does the course tutor have ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 625,
+          "name": "Was the teaching method ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 626,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 627,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 219,
+      "courseid": 0,
+      "number": 20,
+      "responses": [
+        {
+          "id": 628,
+          "name": "Subject",
+          "printval": "Template Course - Sem 2",
+          "rawval": "Template Course - Sem 2"
+        },
+        {
+          "id": 629,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 630,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 631,
+          "name": "Is your assessment of this ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 632,
+          "name": "What grade do you expect to...",
+          "printval": "7",
+          "rawval": "7"
+        },
+        {
+          "id": 633,
+          "name": "Is the general workload in ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 634,
+          "name": "Location / hardware and ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 635,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 636,
+          "name": "Does the course tutor have ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 637,
+          "name": "Was the teaching method ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 638,
+          "name": "Did the course stimulate ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 639,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 220,
+      "courseid": 0,
+      "number": 21,
+      "responses": [
+        {
+          "id": 640,
+          "name": "Subject",
+          "printval": "Template Course - Sem 2",
+          "rawval": "Template Course - Sem 2"
+        },
+        {
+          "id": 641,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 642,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 643,
+          "name": "Is your assessment of this ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 644,
+          "name": "What grade do you expect to...",
+          "printval": "7",
+          "rawval": "7"
+        },
+        {
+          "id": 645,
+          "name": "Is the general workload in ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 646,
+          "name": "Location / hardware and ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 647,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 648,
+          "name": "Does the course tutor have ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 649,
+          "name": "Was the teaching method ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 650,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 651,
+          "name": "Other personal comments or ...",
+          "printval": "feedback scris",
+          "rawval": "feedback scris"
+        }
+      ]
+    },
+    {
+      "id": 221,
+      "courseid": 0,
+      "number": 22,
+      "responses": [
+        {
+          "id": 652,
+          "name": "Subject",
+          "printval": "Template Course - Sem 2",
+          "rawval": "Template Course - Sem 2"
+        },
+        {
+          "id": 653,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 654,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 655,
+          "name": "Is your assessment of this ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 656,
+          "name": "What grade do you expect to...",
+          "printval": "9",
+          "rawval": "9"
+        },
+        {
+          "id": 657,
+          "name": "Is the general workload in ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 658,
+          "name": "Location / hardware and ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 659,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 660,
+          "name": "Does the course tutor have ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 661,
+          "name": "Was the teaching method ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 662,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 663,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 222,
+      "courseid": 0,
+      "number": 23,
+      "responses": [
+        {
+          "id": 664,
+          "name": "Subject",
+          "printval": "Template Course - Sem 2",
+          "rawval": "Template Course - Sem 2"
+        },
+        {
+          "id": 665,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 666,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 667,
+          "name": "Is your assessment of this ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 668,
+          "name": "What grade do you expect to...",
+          "printval": "10",
+          "rawval": "10"
+        },
+        {
+          "id": 669,
+          "name": "Is the general workload in ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 670,
+          "name": "Location / hardware and ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 671,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 672,
+          "name": "Does the course tutor have ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 673,
+          "name": "Was the teaching method ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 674,
+          "name": "Did the course stimulate ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 675,
+          "name": "Other personal comments or ...",
+          "printval": "feedback scris",
+          "rawval": "feedback scris"
+        }
+      ]
+    },
+    {
+      "id": 223,
+      "courseid": 0,
+      "number": 24,
+      "responses": [
+        {
+          "id": 676,
+          "name": "Subject",
+          "printval": "Template Course - Sem 2",
+          "rawval": "Template Course - Sem 2"
+        },
+        {
+          "id": 677,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 678,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 679,
+          "name": "Is your assessment of this ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 680,
+          "name": "What grade do you expect to...",
+          "printval": "8",
+          "rawval": "8"
+        },
+        {
+          "id": 681,
+          "name": "Is the general workload in ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 682,
+          "name": "Location / hardware and ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 683,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 684,
+          "name": "Does the course tutor have ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 685,
+          "name": "Was the teaching method ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 686,
+          "name": "Did the course stimulate ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 687,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 224,
+      "courseid": 0,
+      "number": 25,
+      "responses": [
+        {
+          "id": 688,
+          "name": "Subject",
+          "printval": "Template Course - Sem 2",
+          "rawval": "Template Course - Sem 2"
+        },
+        {
+          "id": 689,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 690,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 691,
+          "name": "Is your assessment of this ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 692,
+          "name": "What grade do you expect to...",
+          "printval": "8",
+          "rawval": "8"
+        },
+        {
+          "id": 693,
+          "name": "Is the general workload in ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 694,
+          "name": "Location / hardware and ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 695,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 696,
+          "name": "Does the course tutor have ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 697,
+          "name": "Was the teaching method ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 698,
+          "name": "Did the course stimulate ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 699,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 225,
+      "courseid": 0,
+      "number": 26,
+      "responses": [
+        {
+          "id": 700,
+          "name": "Subject",
+          "printval": "Template Course - Sem 2",
+          "rawval": "Template Course - Sem 2"
+        },
+        {
+          "id": 701,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 702,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 703,
+          "name": "Is your assessment of this ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 704,
+          "name": "What grade do you expect to...",
+          "printval": "9",
+          "rawval": "9"
+        },
+        {
+          "id": 705,
+          "name": "Is the general workload in ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 706,
+          "name": "Location / hardware and ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 707,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 708,
+          "name": "Does the course tutor have ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 709,
+          "name": "Was the teaching method ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 710,
+          "name": "Did the course stimulate ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 711,
+          "name": "Other personal comments or ...",
+          "printval": "feedback scris",
+          "rawval": "feedback scris"
+        }
+      ]
+    },
+    {
+      "id": 226,
+      "courseid": 0,
+      "number": 27,
+      "responses": [
+        {
+          "id": 712,
+          "name": "Subject",
+          "printval": "Template Course - Sem 2",
+          "rawval": "Template Course - Sem 2"
+        },
+        {
+          "id": 713,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 714,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 715,
+          "name": "Is your assessment of this ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 716,
+          "name": "What grade do you expect to...",
+          "printval": "7",
+          "rawval": "7"
+        },
+        {
+          "id": 717,
+          "name": "Is the general workload in ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 718,
+          "name": "Location / hardware and ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 719,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 720,
+          "name": "Does the course tutor have ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 721,
+          "name": "Was the teaching method ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 722,
+          "name": "Did the course stimulate ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 723,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 227,
+      "courseid": 0,
+      "number": 28,
+      "responses": [
+        {
+          "id": 724,
+          "name": "Subject",
+          "printval": "Template Course - Sem 2",
+          "rawval": "Template Course - Sem 2"
+        },
+        {
+          "id": 725,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 726,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 727,
+          "name": "Is your assessment of this ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 728,
+          "name": "What grade do you expect to...",
+          "printval": "10",
+          "rawval": "10"
+        },
+        {
+          "id": 729,
+          "name": "Is the general workload in ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 730,
+          "name": "Location / hardware and ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 731,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 732,
+          "name": "Does the course tutor have ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 733,
+          "name": "Was the teaching method ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 734,
+          "name": "Did the course stimulate ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 735,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 228,
+      "courseid": 0,
+      "number": 29,
+      "responses": [
+        {
+          "id": 736,
+          "name": "Subject",
+          "printval": "Template Course - Sem 2",
+          "rawval": "Template Course - Sem 2"
+        },
+        {
+          "id": 737,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 738,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 739,
+          "name": "Is your assessment of this ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 740,
+          "name": "What grade do you expect to...",
+          "printval": "10",
+          "rawval": "10"
+        },
+        {
+          "id": 741,
+          "name": "Is the general workload in ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 742,
+          "name": "Location / hardware and ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 743,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 744,
+          "name": "Does the course tutor have ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 745,
+          "name": "Was the teaching method ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 746,
+          "name": "Did the course stimulate ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 747,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 229,
+      "courseid": 0,
+      "number": 30,
+      "responses": [
+        {
+          "id": 748,
+          "name": "Subject",
+          "printval": "Template Course - Sem 2",
+          "rawval": "Template Course - Sem 2"
+        },
+        {
+          "id": 749,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 750,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 751,
+          "name": "Is your assessment of this ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 752,
+          "name": "What grade do you expect to...",
+          "printval": "7",
+          "rawval": "7"
+        },
+        {
+          "id": 753,
+          "name": "Is the general workload in ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 754,
+          "name": "Location / hardware and ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 755,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 756,
+          "name": "Does the course tutor have ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 757,
+          "name": "Was the teaching method ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 758,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 759,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 230,
+      "courseid": 0,
+      "number": 31,
+      "responses": [
+        {
+          "id": 760,
+          "name": "Subject",
+          "printval": "Template Course - Sem 2",
+          "rawval": "Template Course - Sem 2"
+        },
+        {
+          "id": 761,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 762,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 763,
+          "name": "Is your assessment of this ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 764,
+          "name": "What grade do you expect to...",
+          "printval": "8",
+          "rawval": "8"
+        },
+        {
+          "id": 765,
+          "name": "Is the general workload in ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 766,
+          "name": "Location / hardware and ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 767,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 768,
+          "name": "Does the course tutor have ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 769,
+          "name": "Was the teaching method ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 770,
+          "name": "Did the course stimulate ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 771,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 231,
+      "courseid": 0,
+      "number": 32,
+      "responses": [
+        {
+          "id": 772,
+          "name": "Subject",
+          "printval": "Template Course - Sem 2",
+          "rawval": "Template Course - Sem 2"
+        },
+        {
+          "id": 773,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 774,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 775,
+          "name": "Is your assessment of this ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 776,
+          "name": "What grade do you expect to...",
+          "printval": "7",
+          "rawval": "7"
+        },
+        {
+          "id": 777,
+          "name": "Is the general workload in ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 778,
+          "name": "Location / hardware and ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 779,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 780,
+          "name": "Does the course tutor have ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 781,
+          "name": "Was the teaching method ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 782,
+          "name": "Did the course stimulate ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 783,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 232,
+      "courseid": 0,
+      "number": 33,
+      "responses": [
+        {
+          "id": 784,
+          "name": "Subject",
+          "printval": "Template Course - Sem 2",
+          "rawval": "Template Course - Sem 2"
+        },
+        {
+          "id": 785,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 786,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 787,
+          "name": "Is your assessment of this ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 788,
+          "name": "What grade do you expect to...",
+          "printval": "7",
+          "rawval": "7"
+        },
+        {
+          "id": 789,
+          "name": "Is the general workload in ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 790,
+          "name": "Location / hardware and ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 791,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 792,
+          "name": "Does the course tutor have ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 793,
+          "name": "Was the teaching method ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 794,
+          "name": "Did the course stimulate ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 795,
+          "name": "Other personal comments or ...",
+          "printval": "feedback scris",
+          "rawval": "feedback scris"
+        }
+      ]
+    },
+    {
+      "id": 233,
+      "courseid": 0,
+      "number": 34,
+      "responses": [
+        {
+          "id": 796,
+          "name": "Subject",
+          "printval": "Template Course - Sem 2",
+          "rawval": "Template Course - Sem 2"
+        },
+        {
+          "id": 797,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 798,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 799,
+          "name": "Is your assessment of this ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 800,
+          "name": "What grade do you expect to...",
+          "printval": "7",
+          "rawval": "7"
+        },
+        {
+          "id": 801,
+          "name": "Is the general workload in ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 802,
+          "name": "Location / hardware and ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 803,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 804,
+          "name": "Does the course tutor have ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 805,
+          "name": "Was the teaching method ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 806,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 807,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 234,
+      "courseid": 0,
+      "number": 35,
+      "responses": [
+        {
+          "id": 808,
+          "name": "Subject",
+          "printval": "Template Course - Sem 2",
+          "rawval": "Template Course - Sem 2"
+        },
+        {
+          "id": 809,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 810,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 811,
+          "name": "Is your assessment of this ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 812,
+          "name": "What grade do you expect to...",
+          "printval": "5",
+          "rawval": "5"
+        },
+        {
+          "id": 813,
+          "name": "Is the general workload in ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 814,
+          "name": "Location / hardware and ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 815,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 816,
+          "name": "Does the course tutor have ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 817,
+          "name": "Was the teaching method ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 818,
+          "name": "Did the course stimulate ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 819,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 235,
+      "courseid": 0,
+      "number": 36,
+      "responses": [
+        {
+          "id": 820,
+          "name": "Subject",
+          "printval": "Template Course - Sem 2",
+          "rawval": "Template Course - Sem 2"
+        },
+        {
+          "id": 821,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 822,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 823,
+          "name": "Is your assessment of this ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 824,
+          "name": "What grade do you expect to...",
+          "printval": "10",
+          "rawval": "10"
+        },
+        {
+          "id": 825,
+          "name": "Is the general workload in ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 826,
+          "name": "Location / hardware and ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 827,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 828,
+          "name": "Does the course tutor have ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 829,
+          "name": "Was the teaching method ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 830,
+          "name": "Did the course stimulate ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 831,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 236,
+      "courseid": 0,
+      "number": 37,
+      "responses": [
+        {
+          "id": 832,
+          "name": "Subject",
+          "printval": "Template Course - Sem 2",
+          "rawval": "Template Course - Sem 2"
+        },
+        {
+          "id": 833,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 834,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 835,
+          "name": "Is your assessment of this ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 836,
+          "name": "What grade do you expect to...",
+          "printval": "8",
+          "rawval": "8"
+        },
+        {
+          "id": 837,
+          "name": "Is the general workload in ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 838,
+          "name": "Location / hardware and ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 839,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 840,
+          "name": "Does the course tutor have ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 841,
+          "name": "Was the teaching method ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 842,
+          "name": "Did the course stimulate ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 843,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 237,
+      "courseid": 0,
+      "number": 38,
+      "responses": [
+        {
+          "id": 844,
+          "name": "Subject",
+          "printval": "Template Course - Sem 2",
+          "rawval": "Template Course - Sem 2"
+        },
+        {
+          "id": 845,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 846,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 847,
+          "name": "Is your assessment of this ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 848,
+          "name": "What grade do you expect to...",
+          "printval": "5",
+          "rawval": "5"
+        },
+        {
+          "id": 849,
+          "name": "Is the general workload in ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 850,
+          "name": "Location / hardware and ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 851,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 852,
+          "name": "Does the course tutor have ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 853,
+          "name": "Was the teaching method ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 854,
+          "name": "Did the course stimulate ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 855,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 238,
+      "courseid": 0,
+      "number": 39,
+      "responses": [
+        {
+          "id": 856,
+          "name": "Subject",
+          "printval": "Template Course - Sem 2",
+          "rawval": "Template Course - Sem 2"
+        },
+        {
+          "id": 857,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 858,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 859,
+          "name": "Is your assessment of this ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 860,
+          "name": "What grade do you expect to...",
+          "printval": "6",
+          "rawval": "6"
+        },
+        {
+          "id": 861,
+          "name": "Is the general workload in ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 862,
+          "name": "Location / hardware and ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 863,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 864,
+          "name": "Does the course tutor have ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 865,
+          "name": "Was the teaching method ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 866,
+          "name": "Did the course stimulate ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 867,
+          "name": "Other personal comments or ...",
+          "printval": "feedback scris",
+          "rawval": "feedback scris"
+        }
+      ]
+    },
+    {
+      "id": 239,
+      "courseid": 0,
+      "number": 40,
+      "responses": [
+        {
+          "id": 868,
+          "name": "Subject",
+          "printval": "Template Course - Sem 2",
+          "rawval": "Template Course - Sem 2"
+        },
+        {
+          "id": 869,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 870,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 871,
+          "name": "Is your assessment of this ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 872,
+          "name": "What grade do you expect to...",
+          "printval": "7",
+          "rawval": "7"
+        },
+        {
+          "id": 873,
+          "name": "Is the general workload in ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 874,
+          "name": "Location / hardware and ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 875,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 876,
+          "name": "Does the course tutor have ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 877,
+          "name": "Was the teaching method ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 878,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 879,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 240,
+      "courseid": 0,
+      "number": 41,
+      "responses": [
+        {
+          "id": 880,
+          "name": "Subject",
+          "printval": "Template Course - Sem 2",
+          "rawval": "Template Course - Sem 2"
+        },
+        {
+          "id": 881,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 882,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 883,
+          "name": "Is your assessment of this ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 884,
+          "name": "What grade do you expect to...",
+          "printval": "10",
+          "rawval": "10"
+        },
+        {
+          "id": 885,
+          "name": "Is the general workload in ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 886,
+          "name": "Location / hardware and ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 887,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 888,
+          "name": "Does the course tutor have ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 889,
+          "name": "Was the teaching method ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 890,
+          "name": "Did the course stimulate ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 891,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 241,
+      "courseid": 0,
+      "number": 42,
+      "responses": [
+        {
+          "id": 892,
+          "name": "Subject",
+          "printval": "Template Course - Sem 2",
+          "rawval": "Template Course - Sem 2"
+        },
+        {
+          "id": 893,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 894,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 895,
+          "name": "Is your assessment of this ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 896,
+          "name": "What grade do you expect to...",
+          "printval": "7",
+          "rawval": "7"
+        },
+        {
+          "id": 897,
+          "name": "Is the general workload in ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 898,
+          "name": "Location / hardware and ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 899,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 900,
+          "name": "Does the course tutor have ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 901,
+          "name": "Was the teaching method ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 902,
+          "name": "Did the course stimulate ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 903,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 242,
+      "courseid": 0,
+      "number": 43,
+      "responses": [
+        {
+          "id": 904,
+          "name": "Subject",
+          "printval": "Template Course - Sem 2",
+          "rawval": "Template Course - Sem 2"
+        },
+        {
+          "id": 905,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 906,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 907,
+          "name": "Is your assessment of this ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 908,
+          "name": "What grade do you expect to...",
+          "printval": "5",
+          "rawval": "5"
+        },
+        {
+          "id": 909,
+          "name": "Is the general workload in ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 910,
+          "name": "Location / hardware and ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 911,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 912,
+          "name": "Does the course tutor have ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 913,
+          "name": "Was the teaching method ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 914,
+          "name": "Did the course stimulate ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 915,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 243,
+      "courseid": 0,
+      "number": 44,
+      "responses": [
+        {
+          "id": 916,
+          "name": "Subject",
+          "printval": "Template Course - Sem 2",
+          "rawval": "Template Course - Sem 2"
+        },
+        {
+          "id": 917,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 918,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 919,
+          "name": "Is your assessment of this ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 920,
+          "name": "What grade do you expect to...",
+          "printval": "9",
+          "rawval": "9"
+        },
+        {
+          "id": 921,
+          "name": "Is the general workload in ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 922,
+          "name": "Location / hardware and ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 923,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 924,
+          "name": "Does the course tutor have ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 925,
+          "name": "Was the teaching method ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 926,
+          "name": "Did the course stimulate ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 927,
+          "name": "Other personal comments or ...",
+          "printval": "feedback scris",
+          "rawval": "feedback scris"
+        }
+      ]
+    }
+  ],
+  "totalanonattempts": 44,
+  "warnings": []
+}

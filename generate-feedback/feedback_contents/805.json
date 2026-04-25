@@ -1,0 +1,5380 @@
+{
+  "attempts": [],
+  "totalattempts": 0,
+  "anonattempts": [
+    {
+      "id": 80500,
+      "courseid": 0,
+      "number": 1,
+      "responses": [
+        {
+          "id": 161000,
+          "name": "Subject",
+          "printval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)",
+          "rawval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)"
+        },
+        {
+          "id": 161001,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161002,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161003,
+          "name": "Is your assessment of this ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 161004,
+          "name": "What grade do you expect to...",
+          "printval": "8",
+          "rawval": "8"
+        },
+        {
+          "id": 161005,
+          "name": "Is the general workload in ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161006,
+          "name": "Location / hardware and ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 161007,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 161008,
+          "name": "Does the course tutor have ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 161009,
+          "name": "Was the teaching method ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 161010,
+          "name": "Did the course stimulate ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 161011,
+          "name": "Other personal comments or ...",
+          "printval": "feedback scris",
+          "rawval": "feedback scris"
+        }
+      ]
+    },
+    {
+      "id": 80501,
+      "courseid": 0,
+      "number": 2,
+      "responses": [
+        {
+          "id": 161012,
+          "name": "Subject",
+          "printval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)",
+          "rawval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)"
+        },
+        {
+          "id": 161013,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161014,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161015,
+          "name": "Is your assessment of this ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161016,
+          "name": "What grade do you expect to...",
+          "printval": "5",
+          "rawval": "5"
+        },
+        {
+          "id": 161017,
+          "name": "Is the general workload in ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 161018,
+          "name": "Location / hardware and ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161019,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 161020,
+          "name": "Does the course tutor have ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 161021,
+          "name": "Was the teaching method ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161022,
+          "name": "Did the course stimulate ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 161023,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 80502,
+      "courseid": 0,
+      "number": 3,
+      "responses": [
+        {
+          "id": 161024,
+          "name": "Subject",
+          "printval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)",
+          "rawval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)"
+        },
+        {
+          "id": 161025,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161026,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161027,
+          "name": "Is your assessment of this ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 161028,
+          "name": "What grade do you expect to...",
+          "printval": "10",
+          "rawval": "10"
+        },
+        {
+          "id": 161029,
+          "name": "Is the general workload in ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161030,
+          "name": "Location / hardware and ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 161031,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 161032,
+          "name": "Does the course tutor have ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161033,
+          "name": "Was the teaching method ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 161034,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161035,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 80503,
+      "courseid": 0,
+      "number": 4,
+      "responses": [
+        {
+          "id": 161036,
+          "name": "Subject",
+          "printval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)",
+          "rawval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)"
+        },
+        {
+          "id": 161037,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161038,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161039,
+          "name": "Is your assessment of this ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 161040,
+          "name": "What grade do you expect to...",
+          "printval": "6",
+          "rawval": "6"
+        },
+        {
+          "id": 161041,
+          "name": "Is the general workload in ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 161042,
+          "name": "Location / hardware and ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161043,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 161044,
+          "name": "Does the course tutor have ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 161045,
+          "name": "Was the teaching method ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 161046,
+          "name": "Did the course stimulate ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 161047,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 80504,
+      "courseid": 0,
+      "number": 5,
+      "responses": [
+        {
+          "id": 161048,
+          "name": "Subject",
+          "printval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)",
+          "rawval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)"
+        },
+        {
+          "id": 161049,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161050,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161051,
+          "name": "Is your assessment of this ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161052,
+          "name": "What grade do you expect to...",
+          "printval": "8",
+          "rawval": "8"
+        },
+        {
+          "id": 161053,
+          "name": "Is the general workload in ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161054,
+          "name": "Location / hardware and ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 161055,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 161056,
+          "name": "Does the course tutor have ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 161057,
+          "name": "Was the teaching method ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161058,
+          "name": "Did the course stimulate ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 161059,
+          "name": "Other personal comments or ...",
+          "printval": "feedback scris",
+          "rawval": "feedback scris"
+        }
+      ]
+    },
+    {
+      "id": 80505,
+      "courseid": 0,
+      "number": 6,
+      "responses": [
+        {
+          "id": 161060,
+          "name": "Subject",
+          "printval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)",
+          "rawval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)"
+        },
+        {
+          "id": 161061,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161062,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161063,
+          "name": "Is your assessment of this ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 161064,
+          "name": "What grade do you expect to...",
+          "printval": "7",
+          "rawval": "7"
+        },
+        {
+          "id": 161065,
+          "name": "Is the general workload in ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 161066,
+          "name": "Location / hardware and ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 161067,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 161068,
+          "name": "Does the course tutor have ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 161069,
+          "name": "Was the teaching method ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 161070,
+          "name": "Did the course stimulate ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161071,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 80506,
+      "courseid": 0,
+      "number": 7,
+      "responses": [
+        {
+          "id": 161072,
+          "name": "Subject",
+          "printval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)",
+          "rawval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)"
+        },
+        {
+          "id": 161073,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161074,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161075,
+          "name": "Is your assessment of this ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 161076,
+          "name": "What grade do you expect to...",
+          "printval": "9",
+          "rawval": "9"
+        },
+        {
+          "id": 161077,
+          "name": "Is the general workload in ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161078,
+          "name": "Location / hardware and ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 161079,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 161080,
+          "name": "Does the course tutor have ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 161081,
+          "name": "Was the teaching method ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161082,
+          "name": "Did the course stimulate ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 161083,
+          "name": "Other personal comments or ...",
+          "printval": "feedback scris",
+          "rawval": "feedback scris"
+        }
+      ]
+    },
+    {
+      "id": 80507,
+      "courseid": 0,
+      "number": 8,
+      "responses": [
+        {
+          "id": 161084,
+          "name": "Subject",
+          "printval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)",
+          "rawval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)"
+        },
+        {
+          "id": 161085,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161086,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161087,
+          "name": "Is your assessment of this ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 161088,
+          "name": "What grade do you expect to...",
+          "printval": "7",
+          "rawval": "7"
+        },
+        {
+          "id": 161089,
+          "name": "Is the general workload in ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 161090,
+          "name": "Location / hardware and ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161091,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 161092,
+          "name": "Does the course tutor have ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 161093,
+          "name": "Was the teaching method ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161094,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161095,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 80508,
+      "courseid": 0,
+      "number": 9,
+      "responses": [
+        {
+          "id": 161096,
+          "name": "Subject",
+          "printval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)",
+          "rawval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)"
+        },
+        {
+          "id": 161097,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161098,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161099,
+          "name": "Is your assessment of this ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161100,
+          "name": "What grade do you expect to...",
+          "printval": "10",
+          "rawval": "10"
+        },
+        {
+          "id": 161101,
+          "name": "Is the general workload in ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 161102,
+          "name": "Location / hardware and ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 161103,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 161104,
+          "name": "Does the course tutor have ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 161105,
+          "name": "Was the teaching method ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 161106,
+          "name": "Did the course stimulate ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161107,
+          "name": "Other personal comments or ...",
+          "printval": "feedback scris",
+          "rawval": "feedback scris"
+        }
+      ]
+    },
+    {
+      "id": 80509,
+      "courseid": 0,
+      "number": 10,
+      "responses": [
+        {
+          "id": 161108,
+          "name": "Subject",
+          "printval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)",
+          "rawval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)"
+        },
+        {
+          "id": 161109,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161110,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161111,
+          "name": "Is your assessment of this ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161112,
+          "name": "What grade do you expect to...",
+          "printval": "7",
+          "rawval": "7"
+        },
+        {
+          "id": 161113,
+          "name": "Is the general workload in ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161114,
+          "name": "Location / hardware and ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 161115,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 161116,
+          "name": "Does the course tutor have ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 161117,
+          "name": "Was the teaching method ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161118,
+          "name": "Did the course stimulate ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 161119,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 80510,
+      "courseid": 0,
+      "number": 11,
+      "responses": [
+        {
+          "id": 161120,
+          "name": "Subject",
+          "printval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)",
+          "rawval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)"
+        },
+        {
+          "id": 161121,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161122,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161123,
+          "name": "Is your assessment of this ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161124,
+          "name": "What grade do you expect to...",
+          "printval": "9",
+          "rawval": "9"
+        },
+        {
+          "id": 161125,
+          "name": "Is the general workload in ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161126,
+          "name": "Location / hardware and ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 161127,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 161128,
+          "name": "Does the course tutor have ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 161129,
+          "name": "Was the teaching method ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161130,
+          "name": "Did the course stimulate ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 161131,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 80511,
+      "courseid": 0,
+      "number": 12,
+      "responses": [
+        {
+          "id": 161132,
+          "name": "Subject",
+          "printval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)",
+          "rawval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)"
+        },
+        {
+          "id": 161133,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161134,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161135,
+          "name": "Is your assessment of this ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 161136,
+          "name": "What grade do you expect to...",
+          "printval": "5",
+          "rawval": "5"
+        },
+        {
+          "id": 161137,
+          "name": "Is the general workload in ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161138,
+          "name": "Location / hardware and ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 161139,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 161140,
+          "name": "Does the course tutor have ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 161141,
+          "name": "Was the teaching method ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161142,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161143,
+          "name": "Other personal comments or ...",
+          "printval": "feedback scris",
+          "rawval": "feedback scris"
+        }
+      ]
+    },
+    {
+      "id": 80512,
+      "courseid": 0,
+      "number": 13,
+      "responses": [
+        {
+          "id": 161144,
+          "name": "Subject",
+          "printval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)",
+          "rawval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)"
+        },
+        {
+          "id": 161145,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161146,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161147,
+          "name": "Is your assessment of this ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161148,
+          "name": "What grade do you expect to...",
+          "printval": "8",
+          "rawval": "8"
+        },
+        {
+          "id": 161149,
+          "name": "Is the general workload in ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161150,
+          "name": "Location / hardware and ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 161151,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 161152,
+          "name": "Does the course tutor have ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161153,
+          "name": "Was the teaching method ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161154,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161155,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 80513,
+      "courseid": 0,
+      "number": 14,
+      "responses": [
+        {
+          "id": 161156,
+          "name": "Subject",
+          "printval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)",
+          "rawval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)"
+        },
+        {
+          "id": 161157,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161158,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161159,
+          "name": "Is your assessment of this ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161160,
+          "name": "What grade do you expect to...",
+          "printval": "5",
+          "rawval": "5"
+        },
+        {
+          "id": 161161,
+          "name": "Is the general workload in ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161162,
+          "name": "Location / hardware and ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161163,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 161164,
+          "name": "Does the course tutor have ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 161165,
+          "name": "Was the teaching method ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161166,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161167,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 80514,
+      "courseid": 0,
+      "number": 15,
+      "responses": [
+        {
+          "id": 161168,
+          "name": "Subject",
+          "printval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)",
+          "rawval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)"
+        },
+        {
+          "id": 161169,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161170,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161171,
+          "name": "Is your assessment of this ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 161172,
+          "name": "What grade do you expect to...",
+          "printval": "6",
+          "rawval": "6"
+        },
+        {
+          "id": 161173,
+          "name": "Is the general workload in ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 161174,
+          "name": "Location / hardware and ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 161175,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 161176,
+          "name": "Does the course tutor have ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161177,
+          "name": "Was the teaching method ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161178,
+          "name": "Did the course stimulate ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 161179,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 80515,
+      "courseid": 0,
+      "number": 16,
+      "responses": [
+        {
+          "id": 161180,
+          "name": "Subject",
+          "printval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)",
+          "rawval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)"
+        },
+        {
+          "id": 161181,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161182,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161183,
+          "name": "Is your assessment of this ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161184,
+          "name": "What grade do you expect to...",
+          "printval": "6",
+          "rawval": "6"
+        },
+        {
+          "id": 161185,
+          "name": "Is the general workload in ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161186,
+          "name": "Location / hardware and ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 161187,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 161188,
+          "name": "Does the course tutor have ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 161189,
+          "name": "Was the teaching method ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161190,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161191,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 80516,
+      "courseid": 0,
+      "number": 17,
+      "responses": [
+        {
+          "id": 161192,
+          "name": "Subject",
+          "printval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)",
+          "rawval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)"
+        },
+        {
+          "id": 161193,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161194,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161195,
+          "name": "Is your assessment of this ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 161196,
+          "name": "What grade do you expect to...",
+          "printval": "7",
+          "rawval": "7"
+        },
+        {
+          "id": 161197,
+          "name": "Is the general workload in ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161198,
+          "name": "Location / hardware and ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 161199,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 161200,
+          "name": "Does the course tutor have ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161201,
+          "name": "Was the teaching method ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 161202,
+          "name": "Did the course stimulate ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 161203,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 80517,
+      "courseid": 0,
+      "number": 18,
+      "responses": [
+        {
+          "id": 161204,
+          "name": "Subject",
+          "printval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)",
+          "rawval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)"
+        },
+        {
+          "id": 161205,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161206,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161207,
+          "name": "Is your assessment of this ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161208,
+          "name": "What grade do you expect to...",
+          "printval": "10",
+          "rawval": "10"
+        },
+        {
+          "id": 161209,
+          "name": "Is the general workload in ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161210,
+          "name": "Location / hardware and ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 161211,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 161212,
+          "name": "Does the course tutor have ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 161213,
+          "name": "Was the teaching method ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 161214,
+          "name": "Did the course stimulate ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161215,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 80518,
+      "courseid": 0,
+      "number": 19,
+      "responses": [
+        {
+          "id": 161216,
+          "name": "Subject",
+          "printval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)",
+          "rawval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)"
+        },
+        {
+          "id": 161217,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161218,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161219,
+          "name": "Is your assessment of this ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 161220,
+          "name": "What grade do you expect to...",
+          "printval": "6",
+          "rawval": "6"
+        },
+        {
+          "id": 161221,
+          "name": "Is the general workload in ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 161222,
+          "name": "Location / hardware and ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 161223,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 161224,
+          "name": "Does the course tutor have ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 161225,
+          "name": "Was the teaching method ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 161226,
+          "name": "Did the course stimulate ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 161227,
+          "name": "Other personal comments or ...",
+          "printval": "feedback scris",
+          "rawval": "feedback scris"
+        }
+      ]
+    },
+    {
+      "id": 80519,
+      "courseid": 0,
+      "number": 20,
+      "responses": [
+        {
+          "id": 161228,
+          "name": "Subject",
+          "printval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)",
+          "rawval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)"
+        },
+        {
+          "id": 161229,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161230,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161231,
+          "name": "Is your assessment of this ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161232,
+          "name": "What grade do you expect to...",
+          "printval": "8",
+          "rawval": "8"
+        },
+        {
+          "id": 161233,
+          "name": "Is the general workload in ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 161234,
+          "name": "Location / hardware and ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161235,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 161236,
+          "name": "Does the course tutor have ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 161237,
+          "name": "Was the teaching method ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161238,
+          "name": "Did the course stimulate ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 161239,
+          "name": "Other personal comments or ...",
+          "printval": "feedback scris",
+          "rawval": "feedback scris"
+        }
+      ]
+    },
+    {
+      "id": 80520,
+      "courseid": 0,
+      "number": 21,
+      "responses": [
+        {
+          "id": 161240,
+          "name": "Subject",
+          "printval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)",
+          "rawval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)"
+        },
+        {
+          "id": 161241,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161242,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161243,
+          "name": "Is your assessment of this ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161244,
+          "name": "What grade do you expect to...",
+          "printval": "7",
+          "rawval": "7"
+        },
+        {
+          "id": 161245,
+          "name": "Is the general workload in ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161246,
+          "name": "Location / hardware and ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161247,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 161248,
+          "name": "Does the course tutor have ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 161249,
+          "name": "Was the teaching method ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161250,
+          "name": "Did the course stimulate ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 161251,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 80521,
+      "courseid": 0,
+      "number": 22,
+      "responses": [
+        {
+          "id": 161252,
+          "name": "Subject",
+          "printval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)",
+          "rawval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)"
+        },
+        {
+          "id": 161253,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161254,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161255,
+          "name": "Is your assessment of this ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 161256,
+          "name": "What grade do you expect to...",
+          "printval": "8",
+          "rawval": "8"
+        },
+        {
+          "id": 161257,
+          "name": "Is the general workload in ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161258,
+          "name": "Location / hardware and ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161259,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 161260,
+          "name": "Does the course tutor have ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161261,
+          "name": "Was the teaching method ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 161262,
+          "name": "Did the course stimulate ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 161263,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 80522,
+      "courseid": 0,
+      "number": 23,
+      "responses": [
+        {
+          "id": 161264,
+          "name": "Subject",
+          "printval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)",
+          "rawval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)"
+        },
+        {
+          "id": 161265,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161266,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161267,
+          "name": "Is your assessment of this ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161268,
+          "name": "What grade do you expect to...",
+          "printval": "7",
+          "rawval": "7"
+        },
+        {
+          "id": 161269,
+          "name": "Is the general workload in ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161270,
+          "name": "Location / hardware and ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161271,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 161272,
+          "name": "Does the course tutor have ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 161273,
+          "name": "Was the teaching method ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161274,
+          "name": "Did the course stimulate ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 161275,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 80523,
+      "courseid": 0,
+      "number": 24,
+      "responses": [
+        {
+          "id": 161276,
+          "name": "Subject",
+          "printval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)",
+          "rawval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)"
+        },
+        {
+          "id": 161277,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161278,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161279,
+          "name": "Is your assessment of this ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161280,
+          "name": "What grade do you expect to...",
+          "printval": "10",
+          "rawval": "10"
+        },
+        {
+          "id": 161281,
+          "name": "Is the general workload in ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 161282,
+          "name": "Location / hardware and ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161283,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 161284,
+          "name": "Does the course tutor have ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161285,
+          "name": "Was the teaching method ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161286,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161287,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 80524,
+      "courseid": 0,
+      "number": 25,
+      "responses": [
+        {
+          "id": 161288,
+          "name": "Subject",
+          "printval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)",
+          "rawval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)"
+        },
+        {
+          "id": 161289,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161290,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161291,
+          "name": "Is your assessment of this ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161292,
+          "name": "What grade do you expect to...",
+          "printval": "5",
+          "rawval": "5"
+        },
+        {
+          "id": 161293,
+          "name": "Is the general workload in ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161294,
+          "name": "Location / hardware and ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 161295,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 161296,
+          "name": "Does the course tutor have ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 161297,
+          "name": "Was the teaching method ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161298,
+          "name": "Did the course stimulate ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 161299,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 80525,
+      "courseid": 0,
+      "number": 26,
+      "responses": [
+        {
+          "id": 161300,
+          "name": "Subject",
+          "printval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)",
+          "rawval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)"
+        },
+        {
+          "id": 161301,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161302,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161303,
+          "name": "Is your assessment of this ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 161304,
+          "name": "What grade do you expect to...",
+          "printval": "5",
+          "rawval": "5"
+        },
+        {
+          "id": 161305,
+          "name": "Is the general workload in ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161306,
+          "name": "Location / hardware and ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 161307,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 161308,
+          "name": "Does the course tutor have ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161309,
+          "name": "Was the teaching method ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 161310,
+          "name": "Did the course stimulate ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 161311,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 80526,
+      "courseid": 0,
+      "number": 27,
+      "responses": [
+        {
+          "id": 161312,
+          "name": "Subject",
+          "printval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)",
+          "rawval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)"
+        },
+        {
+          "id": 161313,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161314,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161315,
+          "name": "Is your assessment of this ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 161316,
+          "name": "What grade do you expect to...",
+          "printval": "10",
+          "rawval": "10"
+        },
+        {
+          "id": 161317,
+          "name": "Is the general workload in ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 161318,
+          "name": "Location / hardware and ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161319,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 161320,
+          "name": "Does the course tutor have ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161321,
+          "name": "Was the teaching method ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 161322,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161323,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 80527,
+      "courseid": 0,
+      "number": 28,
+      "responses": [
+        {
+          "id": 161324,
+          "name": "Subject",
+          "printval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)",
+          "rawval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)"
+        },
+        {
+          "id": 161325,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161326,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161327,
+          "name": "Is your assessment of this ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 161328,
+          "name": "What grade do you expect to...",
+          "printval": "6",
+          "rawval": "6"
+        },
+        {
+          "id": 161329,
+          "name": "Is the general workload in ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161330,
+          "name": "Location / hardware and ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 161331,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 161332,
+          "name": "Does the course tutor have ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 161333,
+          "name": "Was the teaching method ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 161334,
+          "name": "Did the course stimulate ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 161335,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 80528,
+      "courseid": 0,
+      "number": 29,
+      "responses": [
+        {
+          "id": 161336,
+          "name": "Subject",
+          "printval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)",
+          "rawval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)"
+        },
+        {
+          "id": 161337,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161338,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161339,
+          "name": "Is your assessment of this ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161340,
+          "name": "What grade do you expect to...",
+          "printval": "5",
+          "rawval": "5"
+        },
+        {
+          "id": 161341,
+          "name": "Is the general workload in ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 161342,
+          "name": "Location / hardware and ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 161343,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 161344,
+          "name": "Does the course tutor have ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161345,
+          "name": "Was the teaching method ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 161346,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161347,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 80529,
+      "courseid": 0,
+      "number": 30,
+      "responses": [
+        {
+          "id": 161348,
+          "name": "Subject",
+          "printval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)",
+          "rawval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)"
+        },
+        {
+          "id": 161349,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161350,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161351,
+          "name": "Is your assessment of this ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161352,
+          "name": "What grade do you expect to...",
+          "printval": "5",
+          "rawval": "5"
+        },
+        {
+          "id": 161353,
+          "name": "Is the general workload in ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161354,
+          "name": "Location / hardware and ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 161355,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 161356,
+          "name": "Does the course tutor have ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 161357,
+          "name": "Was the teaching method ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161358,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161359,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 80530,
+      "courseid": 0,
+      "number": 31,
+      "responses": [
+        {
+          "id": 161360,
+          "name": "Subject",
+          "printval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)",
+          "rawval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)"
+        },
+        {
+          "id": 161361,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161362,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161363,
+          "name": "Is your assessment of this ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 161364,
+          "name": "What grade do you expect to...",
+          "printval": "5",
+          "rawval": "5"
+        },
+        {
+          "id": 161365,
+          "name": "Is the general workload in ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161366,
+          "name": "Location / hardware and ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161367,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 161368,
+          "name": "Does the course tutor have ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 161369,
+          "name": "Was the teaching method ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 161370,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161371,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 80531,
+      "courseid": 0,
+      "number": 32,
+      "responses": [
+        {
+          "id": 161372,
+          "name": "Subject",
+          "printval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)",
+          "rawval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)"
+        },
+        {
+          "id": 161373,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161374,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161375,
+          "name": "Is your assessment of this ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161376,
+          "name": "What grade do you expect to...",
+          "printval": "10",
+          "rawval": "10"
+        },
+        {
+          "id": 161377,
+          "name": "Is the general workload in ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161378,
+          "name": "Location / hardware and ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 161379,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 161380,
+          "name": "Does the course tutor have ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 161381,
+          "name": "Was the teaching method ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 161382,
+          "name": "Did the course stimulate ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 161383,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 80532,
+      "courseid": 0,
+      "number": 33,
+      "responses": [
+        {
+          "id": 161384,
+          "name": "Subject",
+          "printval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)",
+          "rawval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)"
+        },
+        {
+          "id": 161385,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161386,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161387,
+          "name": "Is your assessment of this ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 161388,
+          "name": "What grade do you expect to...",
+          "printval": "7",
+          "rawval": "7"
+        },
+        {
+          "id": 161389,
+          "name": "Is the general workload in ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161390,
+          "name": "Location / hardware and ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161391,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 161392,
+          "name": "Does the course tutor have ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161393,
+          "name": "Was the teaching method ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 161394,
+          "name": "Did the course stimulate ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161395,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 80533,
+      "courseid": 0,
+      "number": 34,
+      "responses": [
+        {
+          "id": 161396,
+          "name": "Subject",
+          "printval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)",
+          "rawval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)"
+        },
+        {
+          "id": 161397,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161398,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161399,
+          "name": "Is your assessment of this ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 161400,
+          "name": "What grade do you expect to...",
+          "printval": "8",
+          "rawval": "8"
+        },
+        {
+          "id": 161401,
+          "name": "Is the general workload in ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161402,
+          "name": "Location / hardware and ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161403,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 161404,
+          "name": "Does the course tutor have ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 161405,
+          "name": "Was the teaching method ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161406,
+          "name": "Did the course stimulate ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 161407,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 80534,
+      "courseid": 0,
+      "number": 35,
+      "responses": [
+        {
+          "id": 161408,
+          "name": "Subject",
+          "printval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)",
+          "rawval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)"
+        },
+        {
+          "id": 161409,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161410,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161411,
+          "name": "Is your assessment of this ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161412,
+          "name": "What grade do you expect to...",
+          "printval": "5",
+          "rawval": "5"
+        },
+        {
+          "id": 161413,
+          "name": "Is the general workload in ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161414,
+          "name": "Location / hardware and ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 161415,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 161416,
+          "name": "Does the course tutor have ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161417,
+          "name": "Was the teaching method ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161418,
+          "name": "Did the course stimulate ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 161419,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 80535,
+      "courseid": 0,
+      "number": 36,
+      "responses": [
+        {
+          "id": 161420,
+          "name": "Subject",
+          "printval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)",
+          "rawval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)"
+        },
+        {
+          "id": 161421,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161422,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161423,
+          "name": "Is your assessment of this ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 161424,
+          "name": "What grade do you expect to...",
+          "printval": "10",
+          "rawval": "10"
+        },
+        {
+          "id": 161425,
+          "name": "Is the general workload in ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 161426,
+          "name": "Location / hardware and ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 161427,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 161428,
+          "name": "Does the course tutor have ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161429,
+          "name": "Was the teaching method ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 161430,
+          "name": "Did the course stimulate ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 161431,
+          "name": "Other personal comments or ...",
+          "printval": "feedback scris",
+          "rawval": "feedback scris"
+        }
+      ]
+    },
+    {
+      "id": 80536,
+      "courseid": 0,
+      "number": 37,
+      "responses": [
+        {
+          "id": 161432,
+          "name": "Subject",
+          "printval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)",
+          "rawval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)"
+        },
+        {
+          "id": 161433,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161434,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161435,
+          "name": "Is your assessment of this ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 161436,
+          "name": "What grade do you expect to...",
+          "printval": "8",
+          "rawval": "8"
+        },
+        {
+          "id": 161437,
+          "name": "Is the general workload in ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 161438,
+          "name": "Location / hardware and ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161439,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 161440,
+          "name": "Does the course tutor have ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 161441,
+          "name": "Was the teaching method ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161442,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161443,
+          "name": "Other personal comments or ...",
+          "printval": "feedback scris",
+          "rawval": "feedback scris"
+        }
+      ]
+    },
+    {
+      "id": 80537,
+      "courseid": 0,
+      "number": 38,
+      "responses": [
+        {
+          "id": 161444,
+          "name": "Subject",
+          "printval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)",
+          "rawval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)"
+        },
+        {
+          "id": 161445,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161446,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161447,
+          "name": "Is your assessment of this ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 161448,
+          "name": "What grade do you expect to...",
+          "printval": "6",
+          "rawval": "6"
+        },
+        {
+          "id": 161449,
+          "name": "Is the general workload in ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161450,
+          "name": "Location / hardware and ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 161451,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 161452,
+          "name": "Does the course tutor have ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161453,
+          "name": "Was the teaching method ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 161454,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161455,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 80538,
+      "courseid": 0,
+      "number": 39,
+      "responses": [
+        {
+          "id": 161456,
+          "name": "Subject",
+          "printval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)",
+          "rawval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)"
+        },
+        {
+          "id": 161457,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161458,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161459,
+          "name": "Is your assessment of this ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161460,
+          "name": "What grade do you expect to...",
+          "printval": "5",
+          "rawval": "5"
+        },
+        {
+          "id": 161461,
+          "name": "Is the general workload in ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 161462,
+          "name": "Location / hardware and ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 161463,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 161464,
+          "name": "Does the course tutor have ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 161465,
+          "name": "Was the teaching method ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161466,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161467,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 80539,
+      "courseid": 0,
+      "number": 40,
+      "responses": [
+        {
+          "id": 161468,
+          "name": "Subject",
+          "printval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)",
+          "rawval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)"
+        },
+        {
+          "id": 161469,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161470,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161471,
+          "name": "Is your assessment of this ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161472,
+          "name": "What grade do you expect to...",
+          "printval": "7",
+          "rawval": "7"
+        },
+        {
+          "id": 161473,
+          "name": "Is the general workload in ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 161474,
+          "name": "Location / hardware and ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161475,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 161476,
+          "name": "Does the course tutor have ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161477,
+          "name": "Was the teaching method ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161478,
+          "name": "Did the course stimulate ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 161479,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 80540,
+      "courseid": 0,
+      "number": 41,
+      "responses": [
+        {
+          "id": 161480,
+          "name": "Subject",
+          "printval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)",
+          "rawval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)"
+        },
+        {
+          "id": 161481,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161482,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161483,
+          "name": "Is your assessment of this ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 161484,
+          "name": "What grade do you expect to...",
+          "printval": "5",
+          "rawval": "5"
+        },
+        {
+          "id": 161485,
+          "name": "Is the general workload in ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161486,
+          "name": "Location / hardware and ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161487,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 161488,
+          "name": "Does the course tutor have ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 161489,
+          "name": "Was the teaching method ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161490,
+          "name": "Did the course stimulate ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 161491,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 80541,
+      "courseid": 0,
+      "number": 42,
+      "responses": [
+        {
+          "id": 161492,
+          "name": "Subject",
+          "printval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)",
+          "rawval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)"
+        },
+        {
+          "id": 161493,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161494,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161495,
+          "name": "Is your assessment of this ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 161496,
+          "name": "What grade do you expect to...",
+          "printval": "7",
+          "rawval": "7"
+        },
+        {
+          "id": 161497,
+          "name": "Is the general workload in ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161498,
+          "name": "Location / hardware and ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161499,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 161500,
+          "name": "Does the course tutor have ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161501,
+          "name": "Was the teaching method ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 161502,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161503,
+          "name": "Other personal comments or ...",
+          "printval": "feedback scris",
+          "rawval": "feedback scris"
+        }
+      ]
+    },
+    {
+      "id": 80542,
+      "courseid": 0,
+      "number": 43,
+      "responses": [
+        {
+          "id": 161504,
+          "name": "Subject",
+          "printval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)",
+          "rawval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)"
+        },
+        {
+          "id": 161505,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161506,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161507,
+          "name": "Is your assessment of this ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161508,
+          "name": "What grade do you expect to...",
+          "printval": "5",
+          "rawval": "5"
+        },
+        {
+          "id": 161509,
+          "name": "Is the general workload in ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 161510,
+          "name": "Location / hardware and ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 161511,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 161512,
+          "name": "Does the course tutor have ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 161513,
+          "name": "Was the teaching method ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 161514,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161515,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 80543,
+      "courseid": 0,
+      "number": 44,
+      "responses": [
+        {
+          "id": 161516,
+          "name": "Subject",
+          "printval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)",
+          "rawval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)"
+        },
+        {
+          "id": 161517,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161518,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161519,
+          "name": "Is your assessment of this ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161520,
+          "name": "What grade do you expect to...",
+          "printval": "7",
+          "rawval": "7"
+        },
+        {
+          "id": 161521,
+          "name": "Is the general workload in ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 161522,
+          "name": "Location / hardware and ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 161523,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 161524,
+          "name": "Does the course tutor have ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 161525,
+          "name": "Was the teaching method ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 161526,
+          "name": "Did the course stimulate ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 161527,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 80544,
+      "courseid": 0,
+      "number": 45,
+      "responses": [
+        {
+          "id": 161528,
+          "name": "Subject",
+          "printval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)",
+          "rawval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)"
+        },
+        {
+          "id": 161529,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161530,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161531,
+          "name": "Is your assessment of this ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161532,
+          "name": "What grade do you expect to...",
+          "printval": "8",
+          "rawval": "8"
+        },
+        {
+          "id": 161533,
+          "name": "Is the general workload in ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 161534,
+          "name": "Location / hardware and ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 161535,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 161536,
+          "name": "Does the course tutor have ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 161537,
+          "name": "Was the teaching method ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 161538,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161539,
+          "name": "Other personal comments or ...",
+          "printval": "feedback scris",
+          "rawval": "feedback scris"
+        }
+      ]
+    },
+    {
+      "id": 80545,
+      "courseid": 0,
+      "number": 46,
+      "responses": [
+        {
+          "id": 161540,
+          "name": "Subject",
+          "printval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)",
+          "rawval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)"
+        },
+        {
+          "id": 161541,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161542,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161543,
+          "name": "Is your assessment of this ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 161544,
+          "name": "What grade do you expect to...",
+          "printval": "7",
+          "rawval": "7"
+        },
+        {
+          "id": 161545,
+          "name": "Is the general workload in ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 161546,
+          "name": "Location / hardware and ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 161547,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 161548,
+          "name": "Does the course tutor have ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161549,
+          "name": "Was the teaching method ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161550,
+          "name": "Did the course stimulate ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 161551,
+          "name": "Other personal comments or ...",
+          "printval": "feedback scris",
+          "rawval": "feedback scris"
+        }
+      ]
+    },
+    {
+      "id": 80546,
+      "courseid": 0,
+      "number": 47,
+      "responses": [
+        {
+          "id": 161552,
+          "name": "Subject",
+          "printval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)",
+          "rawval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)"
+        },
+        {
+          "id": 161553,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161554,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161555,
+          "name": "Is your assessment of this ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161556,
+          "name": "What grade do you expect to...",
+          "printval": "8",
+          "rawval": "8"
+        },
+        {
+          "id": 161557,
+          "name": "Is the general workload in ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 161558,
+          "name": "Location / hardware and ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161559,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 161560,
+          "name": "Does the course tutor have ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 161561,
+          "name": "Was the teaching method ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161562,
+          "name": "Did the course stimulate ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 161563,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 80547,
+      "courseid": 0,
+      "number": 48,
+      "responses": [
+        {
+          "id": 161564,
+          "name": "Subject",
+          "printval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)",
+          "rawval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)"
+        },
+        {
+          "id": 161565,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161566,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161567,
+          "name": "Is your assessment of this ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 161568,
+          "name": "What grade do you expect to...",
+          "printval": "10",
+          "rawval": "10"
+        },
+        {
+          "id": 161569,
+          "name": "Is the general workload in ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161570,
+          "name": "Location / hardware and ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 161571,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 161572,
+          "name": "Does the course tutor have ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 161573,
+          "name": "Was the teaching method ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 161574,
+          "name": "Did the course stimulate ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 161575,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 80548,
+      "courseid": 0,
+      "number": 49,
+      "responses": [
+        {
+          "id": 161576,
+          "name": "Subject",
+          "printval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)",
+          "rawval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)"
+        },
+        {
+          "id": 161577,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161578,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161579,
+          "name": "Is your assessment of this ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161580,
+          "name": "What grade do you expect to...",
+          "printval": "5",
+          "rawval": "5"
+        },
+        {
+          "id": 161581,
+          "name": "Is the general workload in ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 161582,
+          "name": "Location / hardware and ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 161583,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 161584,
+          "name": "Does the course tutor have ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 161585,
+          "name": "Was the teaching method ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161586,
+          "name": "Did the course stimulate ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 161587,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 80549,
+      "courseid": 0,
+      "number": 50,
+      "responses": [
+        {
+          "id": 161588,
+          "name": "Subject",
+          "printval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)",
+          "rawval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)"
+        },
+        {
+          "id": 161589,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161590,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161591,
+          "name": "Is your assessment of this ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 161592,
+          "name": "What grade do you expect to...",
+          "printval": "9",
+          "rawval": "9"
+        },
+        {
+          "id": 161593,
+          "name": "Is the general workload in ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 161594,
+          "name": "Location / hardware and ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161595,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 161596,
+          "name": "Does the course tutor have ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 161597,
+          "name": "Was the teaching method ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 161598,
+          "name": "Did the course stimulate ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 161599,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 80550,
+      "courseid": 0,
+      "number": 51,
+      "responses": [
+        {
+          "id": 161600,
+          "name": "Subject",
+          "printval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)",
+          "rawval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)"
+        },
+        {
+          "id": 161601,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161602,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161603,
+          "name": "Is your assessment of this ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 161604,
+          "name": "What grade do you expect to...",
+          "printval": "9",
+          "rawval": "9"
+        },
+        {
+          "id": 161605,
+          "name": "Is the general workload in ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161606,
+          "name": "Location / hardware and ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 161607,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 161608,
+          "name": "Does the course tutor have ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 161609,
+          "name": "Was the teaching method ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161610,
+          "name": "Did the course stimulate ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 161611,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 80551,
+      "courseid": 0,
+      "number": 52,
+      "responses": [
+        {
+          "id": 161612,
+          "name": "Subject",
+          "printval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)",
+          "rawval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)"
+        },
+        {
+          "id": 161613,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161614,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161615,
+          "name": "Is your assessment of this ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 161616,
+          "name": "What grade do you expect to...",
+          "printval": "6",
+          "rawval": "6"
+        },
+        {
+          "id": 161617,
+          "name": "Is the general workload in ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161618,
+          "name": "Location / hardware and ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161619,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 161620,
+          "name": "Does the course tutor have ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 161621,
+          "name": "Was the teaching method ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161622,
+          "name": "Did the course stimulate ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161623,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 80552,
+      "courseid": 0,
+      "number": 53,
+      "responses": [
+        {
+          "id": 161624,
+          "name": "Subject",
+          "printval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)",
+          "rawval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)"
+        },
+        {
+          "id": 161625,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161626,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161627,
+          "name": "Is your assessment of this ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161628,
+          "name": "What grade do you expect to...",
+          "printval": "9",
+          "rawval": "9"
+        },
+        {
+          "id": 161629,
+          "name": "Is the general workload in ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161630,
+          "name": "Location / hardware and ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 161631,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 161632,
+          "name": "Does the course tutor have ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 161633,
+          "name": "Was the teaching method ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 161634,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161635,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 80553,
+      "courseid": 0,
+      "number": 54,
+      "responses": [
+        {
+          "id": 161636,
+          "name": "Subject",
+          "printval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)",
+          "rawval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)"
+        },
+        {
+          "id": 161637,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161638,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161639,
+          "name": "Is your assessment of this ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161640,
+          "name": "What grade do you expect to...",
+          "printval": "5",
+          "rawval": "5"
+        },
+        {
+          "id": 161641,
+          "name": "Is the general workload in ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161642,
+          "name": "Location / hardware and ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 161643,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 161644,
+          "name": "Does the course tutor have ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 161645,
+          "name": "Was the teaching method ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161646,
+          "name": "Did the course stimulate ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161647,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 80554,
+      "courseid": 0,
+      "number": 55,
+      "responses": [
+        {
+          "id": 161648,
+          "name": "Subject",
+          "printval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)",
+          "rawval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)"
+        },
+        {
+          "id": 161649,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161650,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161651,
+          "name": "Is your assessment of this ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161652,
+          "name": "What grade do you expect to...",
+          "printval": "9",
+          "rawval": "9"
+        },
+        {
+          "id": 161653,
+          "name": "Is the general workload in ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 161654,
+          "name": "Location / hardware and ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161655,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 161656,
+          "name": "Does the course tutor have ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161657,
+          "name": "Was the teaching method ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 161658,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161659,
+          "name": "Other personal comments or ...",
+          "printval": "feedback scris",
+          "rawval": "feedback scris"
+        }
+      ]
+    },
+    {
+      "id": 80555,
+      "courseid": 0,
+      "number": 56,
+      "responses": [
+        {
+          "id": 161660,
+          "name": "Subject",
+          "printval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)",
+          "rawval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)"
+        },
+        {
+          "id": 161661,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161662,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161663,
+          "name": "Is your assessment of this ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161664,
+          "name": "What grade do you expect to...",
+          "printval": "6",
+          "rawval": "6"
+        },
+        {
+          "id": 161665,
+          "name": "Is the general workload in ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 161666,
+          "name": "Location / hardware and ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 161667,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 161668,
+          "name": "Does the course tutor have ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161669,
+          "name": "Was the teaching method ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161670,
+          "name": "Did the course stimulate ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 161671,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 80556,
+      "courseid": 0,
+      "number": 57,
+      "responses": [
+        {
+          "id": 161672,
+          "name": "Subject",
+          "printval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)",
+          "rawval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)"
+        },
+        {
+          "id": 161673,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161674,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161675,
+          "name": "Is your assessment of this ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161676,
+          "name": "What grade do you expect to...",
+          "printval": "6",
+          "rawval": "6"
+        },
+        {
+          "id": 161677,
+          "name": "Is the general workload in ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161678,
+          "name": "Location / hardware and ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 161679,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 161680,
+          "name": "Does the course tutor have ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161681,
+          "name": "Was the teaching method ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161682,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161683,
+          "name": "Other personal comments or ...",
+          "printval": "feedback scris",
+          "rawval": "feedback scris"
+        }
+      ]
+    },
+    {
+      "id": 80557,
+      "courseid": 0,
+      "number": 58,
+      "responses": [
+        {
+          "id": 161684,
+          "name": "Subject",
+          "printval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)",
+          "rawval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)"
+        },
+        {
+          "id": 161685,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161686,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161687,
+          "name": "Is your assessment of this ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 161688,
+          "name": "What grade do you expect to...",
+          "printval": "10",
+          "rawval": "10"
+        },
+        {
+          "id": 161689,
+          "name": "Is the general workload in ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 161690,
+          "name": "Location / hardware and ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161691,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 161692,
+          "name": "Does the course tutor have ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 161693,
+          "name": "Was the teaching method ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161694,
+          "name": "Did the course stimulate ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 161695,
+          "name": "Other personal comments or ...",
+          "printval": "feedback scris",
+          "rawval": "feedback scris"
+        }
+      ]
+    },
+    {
+      "id": 80558,
+      "courseid": 0,
+      "number": 59,
+      "responses": [
+        {
+          "id": 161696,
+          "name": "Subject",
+          "printval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)",
+          "rawval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)"
+        },
+        {
+          "id": 161697,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161698,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161699,
+          "name": "Is your assessment of this ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161700,
+          "name": "What grade do you expect to...",
+          "printval": "7",
+          "rawval": "7"
+        },
+        {
+          "id": 161701,
+          "name": "Is the general workload in ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161702,
+          "name": "Location / hardware and ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161703,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 161704,
+          "name": "Does the course tutor have ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 161705,
+          "name": "Was the teaching method ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161706,
+          "name": "Did the course stimulate ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 161707,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 80559,
+      "courseid": 0,
+      "number": 60,
+      "responses": [
+        {
+          "id": 161708,
+          "name": "Subject",
+          "printval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)",
+          "rawval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)"
+        },
+        {
+          "id": 161709,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161710,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161711,
+          "name": "Is your assessment of this ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 161712,
+          "name": "What grade do you expect to...",
+          "printval": "10",
+          "rawval": "10"
+        },
+        {
+          "id": 161713,
+          "name": "Is the general workload in ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 161714,
+          "name": "Location / hardware and ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 161715,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 161716,
+          "name": "Does the course tutor have ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 161717,
+          "name": "Was the teaching method ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161718,
+          "name": "Did the course stimulate ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161719,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 80560,
+      "courseid": 0,
+      "number": 61,
+      "responses": [
+        {
+          "id": 161720,
+          "name": "Subject",
+          "printval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)",
+          "rawval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)"
+        },
+        {
+          "id": 161721,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161722,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161723,
+          "name": "Is your assessment of this ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161724,
+          "name": "What grade do you expect to...",
+          "printval": "5",
+          "rawval": "5"
+        },
+        {
+          "id": 161725,
+          "name": "Is the general workload in ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 161726,
+          "name": "Location / hardware and ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161727,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 161728,
+          "name": "Does the course tutor have ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 161729,
+          "name": "Was the teaching method ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 161730,
+          "name": "Did the course stimulate ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 161731,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 80561,
+      "courseid": 0,
+      "number": 62,
+      "responses": [
+        {
+          "id": 161732,
+          "name": "Subject",
+          "printval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)",
+          "rawval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)"
+        },
+        {
+          "id": 161733,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161734,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161735,
+          "name": "Is your assessment of this ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161736,
+          "name": "What grade do you expect to...",
+          "printval": "9",
+          "rawval": "9"
+        },
+        {
+          "id": 161737,
+          "name": "Is the general workload in ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 161738,
+          "name": "Location / hardware and ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161739,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 161740,
+          "name": "Does the course tutor have ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 161741,
+          "name": "Was the teaching method ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 161742,
+          "name": "Did the course stimulate ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161743,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 80562,
+      "courseid": 0,
+      "number": 63,
+      "responses": [
+        {
+          "id": 161744,
+          "name": "Subject",
+          "printval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)",
+          "rawval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)"
+        },
+        {
+          "id": 161745,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161746,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161747,
+          "name": "Is your assessment of this ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161748,
+          "name": "What grade do you expect to...",
+          "printval": "7",
+          "rawval": "7"
+        },
+        {
+          "id": 161749,
+          "name": "Is the general workload in ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 161750,
+          "name": "Location / hardware and ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 161751,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 161752,
+          "name": "Does the course tutor have ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 161753,
+          "name": "Was the teaching method ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 161754,
+          "name": "Did the course stimulate ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 161755,
+          "name": "Other personal comments or ...",
+          "printval": "feedback scris",
+          "rawval": "feedback scris"
+        }
+      ]
+    },
+    {
+      "id": 80563,
+      "courseid": 0,
+      "number": 64,
+      "responses": [
+        {
+          "id": 161756,
+          "name": "Subject",
+          "printval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)",
+          "rawval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)"
+        },
+        {
+          "id": 161757,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161758,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161759,
+          "name": "Is your assessment of this ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161760,
+          "name": "What grade do you expect to...",
+          "printval": "9",
+          "rawval": "9"
+        },
+        {
+          "id": 161761,
+          "name": "Is the general workload in ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161762,
+          "name": "Location / hardware and ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 161763,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 161764,
+          "name": "Does the course tutor have ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 161765,
+          "name": "Was the teaching method ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 161766,
+          "name": "Did the course stimulate ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161767,
+          "name": "Other personal comments or ...",
+          "printval": "feedback scris",
+          "rawval": "feedback scris"
+        }
+      ]
+    },
+    {
+      "id": 80564,
+      "courseid": 0,
+      "number": 65,
+      "responses": [
+        {
+          "id": 161768,
+          "name": "Subject",
+          "printval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)",
+          "rawval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)"
+        },
+        {
+          "id": 161769,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161770,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161771,
+          "name": "Is your assessment of this ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 161772,
+          "name": "What grade do you expect to...",
+          "printval": "5",
+          "rawval": "5"
+        },
+        {
+          "id": 161773,
+          "name": "Is the general workload in ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 161774,
+          "name": "Location / hardware and ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 161775,
+          "name": "The approximate number of ...",
+          "printval": "40% .. 60%",
+          "rawval": "3"
+        },
+        {
+          "id": 161776,
+          "name": "Does the course tutor have ...",
+          "printval": "4  - ...",
+          "rawval": "2"
+        },
+        {
+          "id": 161777,
+          "name": "Was the teaching method ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 161778,
+          "name": "Did the course stimulate ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161779,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 80565,
+      "courseid": 0,
+      "number": 66,
+      "responses": [
+        {
+          "id": 161780,
+          "name": "Subject",
+          "printval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)",
+          "rawval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)"
+        },
+        {
+          "id": 161781,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161782,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161783,
+          "name": "Is your assessment of this ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161784,
+          "name": "What grade do you expect to...",
+          "printval": "6",
+          "rawval": "6"
+        },
+        {
+          "id": 161785,
+          "name": "Is the general workload in ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161786,
+          "name": "Location / hardware and ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 161787,
+          "name": "The approximate number of ...",
+          "printval": "80% .. 100%",
+          "rawval": "5"
+        },
+        {
+          "id": 161788,
+          "name": "Does the course tutor have ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 161789,
+          "name": "Was the teaching method ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161790,
+          "name": "Did the course stimulate ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 161791,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 80566,
+      "courseid": 0,
+      "number": 67,
+      "responses": [
+        {
+          "id": 161792,
+          "name": "Subject",
+          "printval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)",
+          "rawval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)"
+        },
+        {
+          "id": 161793,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161794,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161795,
+          "name": "Is your assessment of this ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161796,
+          "name": "What grade do you expect to...",
+          "printval": "8",
+          "rawval": "8"
+        },
+        {
+          "id": 161797,
+          "name": "Is the general workload in ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161798,
+          "name": "Location / hardware and ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161799,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 161800,
+          "name": "Does the course tutor have ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 161801,
+          "name": "Was the teaching method ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161802,
+          "name": "Did the course stimulate ...",
+          "printval": "1  - Deloc de acord",
+          "rawval": "5"
+        },
+        {
+          "id": 161803,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    },
+    {
+      "id": 80567,
+      "courseid": 0,
+      "number": 68,
+      "responses": [
+        {
+          "id": 161804,
+          "name": "Subject",
+          "printval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)",
+          "rawval": "02-Energ-M-A1-S1: Scientific research I/Cercetare științifică I (Seria S_MS16 - 2024)"
+        },
+        {
+          "id": 161805,
+          "name": "Teacher",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161806,
+          "name": "Laboratory/seminar/project ...",
+          "printval": "Prenume NUME",
+          "rawval": "Prenume NUME"
+        },
+        {
+          "id": 161807,
+          "name": "Is your assessment of this ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161808,
+          "name": "What grade do you expect to...",
+          "printval": "8",
+          "rawval": "8"
+        },
+        {
+          "id": 161809,
+          "name": "Is the general workload in ...",
+          "printval": "3  - ...",
+          "rawval": "3"
+        },
+        {
+          "id": 161810,
+          "name": "Location / hardware and ...",
+          "printval": "2  - ...",
+          "rawval": "4"
+        },
+        {
+          "id": 161811,
+          "name": "The approximate number of ...",
+          "printval": "60% .. 80%",
+          "rawval": "4"
+        },
+        {
+          "id": 161812,
+          "name": "Does the course tutor have ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161813,
+          "name": "Was the teaching method ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161814,
+          "name": "Did the course stimulate ...",
+          "printval": "5  - Complet de Acord",
+          "rawval": "1"
+        },
+        {
+          "id": 161815,
+          "name": "Other personal comments or ...",
+          "printval": "",
+          "rawval": ""
+        }
+      ]
+    }
+  ],
+  "totalanonattempts": 68,
+  "warnings": []
+}
