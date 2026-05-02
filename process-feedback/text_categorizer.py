@@ -79,7 +79,8 @@ def categorize_all_texts(texts, keywords_db=None):
 
     TODO: Iterate over texts, apply categorize_text(),
           separate categorized from uncategorized,
-          compute per-category statistics.
+          compute per-category statistics.  
+          
     """
     pass
 
