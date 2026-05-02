@@ -9,6 +9,9 @@ import re
 import statistics
 from anytree import NodeMixin, RenderTree, PreOrderIter
 
+# TODO: import categorize_all_texts, update_keywords from text_categorizer
+# TODO: import analyze_with_gemini from llm_client
+
 
 class FeedbackAverage():
 
@@ -424,11 +427,24 @@ class FeedbackContent():
             fa.compute()
             self.result['assists'][item] = fa.get_result()
 
+    def compute_text_categories(self):
+        """Categorize textual feedback from 'other' field.
+
+        TODO: Extract texts from self.feedback_data['other']['values'],
+              filter out empty texts,
+              call categorize_all_texts() for local categorization,
+              then analyze_with_gemini() for uncategorized texts,
+              then update_keywords() with new words from Gemini,
+              save results in self.result['text_categories'].
+        """
+        pass
+
     def compute_averages(self):
         self.compute_average_overall()
         self.compute_average_per_course()
         self.compute_average_per_prof()
         self.compute_average_per_assist()
+        # TODO: self.compute_text_categories()
 
     def key_value_for_response(self, index, r):
         k = self.keys[index]
