@@ -90,6 +90,10 @@ def get_random_response(question_type):
         choice = random.choice(options)
         return choice["print"], choice["raw"]
 
+    elif question_type == "hours":
+        val = str(random.randint(0, 10))
+        return val, val
+
     return "", ""
 
 def generate_feedback_data(feedback_id, course_name, teacher_name, num_students):
@@ -112,6 +116,19 @@ def generate_feedback_data(feedback_id, course_name, teacher_name, num_students)
         ("Does the course tutor have ...", "likert", ""),
         ("Was the teaching method ...", "likert", ""),
         ("Did the course stimulate ...", "likert", ""),
+        ("Comportamentul cadrului didactic...", "likert", ""),
+        ("Materialele didactice curs...", "likert", ""),
+        ("Cadrul didactic laborator...", "likert", ""),
+        ("Cadrul didactic a sprijinit...", "likert", ""),
+        ("Aplicatile au stimulat...", "likert", ""),
+        ("Comportamentul asistent...", "likert", ""),
+        ("Materialele didactice laborator...", "likert", ""),
+        ("Ore saptamana teme...", "hours", ""),
+        ("Numarul si dificultatea temelor...", "likert", ""),
+        ("Temele au ajutat...", "likert", ""),
+        ("Aspecte pozitive...", "text", ""),
+        ("Ce trebuie imbunatatit...", "text", ""),
+        ("Dificultatea principala...", "text", ""),
         ("Other personal comments or ...", "text", "")
     ]
 
@@ -197,14 +214,9 @@ def main():
             category_name = ""
 
             if course_obj:
-                course_name = course_obj.get('fullname', 'Curs Fara Nume')
-                cat_id = course_obj.get('category')
-                if cat_id and cat_id in categories_map:
-                    category_name = categories_map[cat_id].get('name', '')
+                course_name = course_obj.get('shortname', 'Curs-Necunoscut')
 
             full_subject_name = course_name
-            if category_name:
-                full_subject_name += f" ({category_name})"
 
             teacher_name = "Prenume NUME"
             num_students = random.randint(min_students, max_students)
