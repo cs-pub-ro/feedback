@@ -69,6 +69,10 @@ mkdir "$top"/summary-xlsx
 mkdir "$top"/summary-xlsx/cti
 mkdir "$top"/summary-xlsx/is
 
+mkdir "$top"/summary-xlsx
+mkdir "$top"/summary-xlsx/cti
+mkdir "$top"/summary-xlsx/is
+
 mkdir "$top"/mapping/
 mkdir "$top"/mapping/num_feedbacks
 mkdir "$top"/mapping/cti
