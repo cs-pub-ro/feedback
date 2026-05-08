@@ -1,0 +1,5 @@
+[flake8]
+max-line-length = 120
+per-file-ignores =
+    generate-feedback/*.py: E251,E302,E305,F541,F841
+    process-feedback/*.py: E251,E302,E305,F541,F841,W291,W293,E501,E711,E712,W503,E128,E127,E126,E121,E122,E123,E124,E125,E131,F401,E265,E231,E713,E272,E117,E722,E275
