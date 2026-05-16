@@ -84,3 +84,241 @@ razvan@drone:~/feedback.git/process-feedback$ ls so2/
 ```
 
 The resulting file `SO2 2013-2014 - Feedback studenti - neprelucrat-prelucrat.xls` shows all numerical results for teachers and assistants.
+
+## Text Categorization (WIP)
+
+In addition to the numerical processing above, a text categorization module is being developed to automatically analyze the qualitative (free-text) feedback fields (`positive`, `negative`, `other`).
+
+### How It Works
+
+Feedback texts are categorized into 9 labels:
+
+| Category | What it detects |
+|----------|----------------|
+| `profesor` | Comments about the course lecturer |
+| `asistent` | Comments about the teaching assistant |
+| `curs` | Aspects related to the course/lectures |
+| `laborator` | Aspects related to labs/seminars |
+| `teme` | Homework/projects/deadlines |
+| `examen` | Exams/tests/grades/grading criteria |
+| `materiale` | Slides/documentation/resources |
+| `pozitiv` | Positive sentiment |
+| `negativ` | Negative sentiment |
+
+The system uses a **three-step approach**:
+
+1. **Word-frequency mining** — Before any classification occurs, the system automatically performs a local word-frequency analysis on the `other` feedback field (via `print_top_frequent_words`). This prints the most common words to the terminal, helping users quickly discover prominent discussion topics and easily identify new keywords to add to `keywords_db.json`.
+2. **Local keyword matching** (`text_categorizer.py`) — fast, zero-cost classification using a keyword database (`keywords_db.json`). Handles ~70-80% of texts.
+3. **LLM fallback** (`llm_client.py`) — sends uncategorized texts to Google Gemini API for context-aware classification. Also suggests new keywords to improve future local matching.
+
+### Negation & Conflict Detection
+
+The local keyword matcher includes two safeguards to avoid misclassification:
+
+**1. Negation detection** — If the Romanian negation word `nu` appears as a standalone word in the text (e.g., *"nu predă bine"*, *"nu e pregătit"*), the local categorizer skips the text entirely and sends it to the LLM for contextual analysis. This prevents false positives like matching `bine` ("well") as `pozitiv` when the student actually wrote *"nu predă bine"* ("doesn't teach well").
+
+> Word-boundary checking is used so words that merely *contain* `nu` (e.g., `număr`, `anunț`, `minunat`) do **not** trigger this safeguard.
+
+**2. Conflict detection** — If the local scan finds **both** `pozitiv` and `negativ` keywords in the same text, it drops both sentiment categories (since the algorithm can't determine the true sentiment) and keeps only the topic categories (`profesor`, `curs`, `laborator`, etc.). If no topic categories remain after dropping sentiments, the text becomes uncategorized and goes to the LLM.
+
+| Scenario | Example | Behavior |
+|----------|---------|----------|
+| Negation | *"Profesorul nu explică bine"* | → `[]` (forced to LLM) |
+| Conflict (with topics) | *"Cursul e bine dar examenul e prost"* | → `['curs', 'examen']` (sentiments dropped) |
+| Conflict (no topics) | *"E super dar și groaznic"* | → `[]` (forced to LLM) |
+| Normal | *"Profesorul explică foarte bine"* | → `['profesor', 'pozitiv']` (unchanged) |
+
+### Text Mining — Word Frequency Analysis
+
+The `print_top_frequent_words(texts, top_n=10)` function in `text_categorizer.py` provides a quick overview of the most common words in the *other* feedback field.
+
+**How it works:**
+
+1. Lowercases and removes diacritics (reuses `remove_diacritics`).
+2. Strips punctuation using `string.punctuation`.
+3. Filters out common Romanian stop words (`și`, `la`, `de`, `că`, `pentru`, etc.).
+4. Counts remaining words with `collections.Counter` and prints a ranked list.
+
+**Example output:**
+
+```
+=== Top 10 Most Frequent Words in 'Other' Feedback ===
+   1. cursul               (42)
+   2. laborator             (37)
+   3. profesorul            (28)
+   ...
+```
+
+> Pass an empty list and the function returns immediately without printing anything.
+
+### New & Modified Files
+
+- `keywords_db.json` — keyword database per category (editable)
+- `text_categorizer.py` — local keyword-based categorizer (with negation & conflict detection) and word-frequency analysis (`print_top_frequent_words`)
+- `llm_client.py` — Gemini API client (requires `.env` with `GEMINI_API_KEY`)
+- `test_categorizer.py` — tests for the categorization module (includes negation & conflict tests)
+- `processor.py` — contains `TODO` comments where the new categorization logic will be integrated into the main pipeline
+
+### Setup
+
+To use the LLM fallback, create a `.env` file in `process-feedback/`:
+
+```
+GEMINI_API_KEY=your_api_key_here
+```
+
+Install the required packages:
+
+```
+pip install google-genai python-dotenv
+```
+
+The local keyword matching works without any extra setup.
+
+---
+
+## Project Summary
+
+This project automates the processing and analysis of student feedback from [curs.pub.ro](http://curs.pub.ro) (Moodle-based platform at University POLITEHNICA of Bucharest). It consists of two main components:
+
+1. **Numerical feedback processing** — Reads raw feedback spreadsheets (`.xls`/`.csv`), computes per-course, per-professor, and per-assistant averages and statistics, and exports the results as processed spreadsheets.
+
+2. **Text categorization** — Automatically classifies free-text student comments (positive, negative, suggestions) into 9 categories (`profesor`, `asistent`, `curs`, `laborator`, `teme`, `examen`, `materiale`, `pozitiv`, `negativ`) using a two-level approach:
+   - **Local keyword matching** (`text_categorizer.py`) — Fast, zero-cost classification using a keyword database (`keywords_db.json`). Handles the majority of texts.
+   - **LLM fallback** (`llm_client.py`) — Sends remaining uncategorized texts to the Google Gemini API for context-aware classification. Also suggests new keywords to improve future local matching.
+
+### How to Run
+
+#### 1. Setup the virtual environment
+
+The project needs a Python virtual environment to install dependencies without breaking the system Python.
+
+```bash
+cd process-feedback/
+
+# Create the virtual environment (only once)
+python3 -m venv venv
+
+# Activate it
+source venv/bin/activate
+
+# Install required packages
+pip install -r requirements.txt
+```
+
+> **Note:** Every time you open a new terminal, you need to activate the venv again with `source venv/bin/activate`, or use `./venv/bin/python3` directly.
+
+#### 2. Configure the Gemini API key (optional)
+
+If you want the LLM fallback (Gemini) to work, create a `.env` file:
+
+```bash
+# In process-feedback/ directory
+echo "GEMINI_API_KEY=your_api_key_here" > .env
+```
+
+The `.env` file is already in `.gitignore`, so it won't be committed.
+
+Without a Gemini API key, the system works using only the local keyword matching — the Gemini tests will be skipped automatically.
+
+#### 3. Run the tests
+
+```bash
+cd process-feedback/
+
+# Option A: If venv is activated
+python3 test_categorizer.py
+
+# Option B: Without activating venv
+./venv/bin/python3 test_categorizer.py
+```
+
+#### 4. Verify the output
+
+If everything works, you should see output like this:
+
+```
+Running categorizer tests...
+
+  Testing categorize_text() — simple texts...
+    OK: 'Profesorul explica foarte bine' -> ['profesor', 'pozitiv']
+    OK: 'Laboratorul e prost organizat' -> ['laborator', 'negativ']
+    OK: 'Examenul a fost greu' -> ['examen', 'negativ']
+    OK: Empty text -> []
+    OK: None text -> []
+    OK: Text with diacritics -> ['profesor', 'curs', 'pozitiv']
+    OK: Whitespace only -> []
+  PASSED: categorize_text() — simple texts
+
+  Testing categorize_text() — multi-category texts...
+    OK: prof + curs + pozitiv -> ['profesor', 'curs', 'pozitiv']
+    OK: teme + laborator (sentiments dropped via conflict) -> ['laborator', 'teme']
+    OK: materiale + curs + pozitiv -> ['curs', 'materiale', 'pozitiv']
+    OK: asistent + examen + pozitiv -> ['asistent', 'examen', 'pozitiv']
+  PASSED: categorize_text() — multi-category texts
+
+  Testing categorize_text() — long realistic texts...
+    ...
+  PASSED: categorize_text() — long realistic texts
+
+  Testing negation and conflict detection...
+    OK: 'nu preda bine' -> [] (negation detected)
+    OK: 'Nu mi-a placut cursul deloc' -> [] (negation detected)
+    OK: 'Profesorul nu explica bine materia' -> [] (negation detected)
+    OK: Negation with diacritics -> [] (negation detected)
+    OK: 'numar' does NOT trigger negation -> ['teme', 'pozitiv']
+    OK: 'minunat' does NOT trigger negation -> ['curs', 'pozitiv']
+    OK: 'anunt' does NOT trigger negation -> ['examen', 'pozitiv']
+    OK: Conflict detected, sentiments dropped, topics kept -> ['curs', 'examen']
+    OK: Pure sentiment conflict -> [] (fully uncategorized)
+    OK: Single pozitiv sentiment works normally -> ['curs', 'pozitiv']
+    OK: Single negativ sentiment works normally -> ['laborator', 'negativ']
+    OK: categorize_all_texts integration -> 2 categorized, 2 uncategorized
+  PASSED: negation and conflict detection
+
+  Testing categorize_all_texts()...
+    ...
+  PASSED: categorize_all_texts()
+
+  Testing update_keywords()...
+    OK: New words added successfully
+    OK: No duplicates created
+    OK: New category created with words
+    OK: Multiple words added to multiple categories
+    OK: Original DB restored
+  PASSED: update_keywords()
+
+  Testing analyze_with_gemini()...
+    SKIPPED: GEMINI_API_KEY not set in environment    # <-- normal without API key
+
+  Testing full flow...
+    Local: 3 categorized, 3 uncategorized
+    SKIPPED Gemini step: no API key
+  PASSED: full flow
+
+All tests passed (or skipped).
+```
+
+> If `analyze_with_gemini` shows `SKIPPED`, that's normal — it means the API key is missing or `python-dotenv` is not installed.
+
+#### 5. Numerical processing (spreadsheets)
+
+This is the older numerical pipeline — not related to text categorization. Replace `data/` with your actual data folder:
+
+```bash
+cd process-feedback/
+mkdir data/                                # Create a folder for your data
+cp /path/to/feedback.xls data/             # Copy the raw spreadsheet there
+./xls2csv.sh data/                         # Convert .xls to .csv
+./process_feedback.py data/                # Process and generate results
+./csv2xlsx data/                           # Convert results to .xlsx
+```
+
+#### 6. Troubleshooting
+
+| Problem | Solution |
+|---------|----------|
+| `pip install` fails with "externally-managed-environment" | Use a venv (see step 1) |
+| `analyze_with_gemini` is SKIPPED | Create `.env` with `GEMINI_API_KEY=...` and install `python-dotenv` |
+| `ModuleNotFoundError: google.genai` | Run `pip install google-genai` inside the venv |
+| `GEMINI_API_KEY not found` | Check that `.env` exists in `process-feedback/` and contains the key |
