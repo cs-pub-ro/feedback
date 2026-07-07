@@ -1,4 +1,4 @@
-#!/usr/bin/env python
+#!/usr/bin/env python3
 
 import sys
 import csv
@@ -6,45 +6,85 @@ import re
 
 
 def main():
+    # Verifica argumentele primite.
     if len(sys.argv) != 2:
-        sys.stderr.write("Usage: {} <all-mapping-course-feedback-csv-file>\n".format(sys.argv[0]))
+        sys.stderr.write(
+            "Usage: {} <all-mapping-course-feedback-csv-file>\n".format(
+                sys.argv[0]
+            )
+        )
         sys.exit(1)
 
+    # Dictionar care retine cursurile ce respecta criteriile de selectie.
     courses = {}
-    csvfile = open(sys.argv[1], "rt")
-    reader = csv.reader(csvfile, delimiter=',', quotechar='"')
-    for row in reader:
-        if not re.match("[LM]-", row[0]):
-            continue
-        if re.match("M-.*-Cercetare-", row[0]):
-            continue
-        if re.match("M-.*-CSP-", row[0]):
-            continue
-        if re.match("M-.*-ELD-", row[0]):
-            continue
-        if re.match("M-.*-CSPED-", row[0]):
-            continue
-        if re.match("M-.*-ET-", row[0]):
-            continue
-        if re.match("M-.*-AR-", row[0]):
-            continue
-        if re.match("[LM]-A[1-4]-S[1-2]-[^-]+-[^-]+-[^-]+", row[0]):
-            continue
-        if not re.match("[LM]-A[1-4]-S[1-2]-", row[0]):
-            continue
-        if int(row[3]) < 5:
-            continue
-        courses[row[0]] = {
+
+    # Deschide fisierul CSV.
+    with open(sys.argv[1], "rt", newline="") as csvfile:
+        reader = csv.reader(csvfile, delimiter=",", quotechar='"')
+
+        # Sare peste antet, daca exista.
+        next(reader, None)
+
+        # Parcurge toate cursurile.
+        for row in reader:
+            # Ignora liniile incomplete.
+            if len(row) < 5:
+                continue
+
+            course = row[0]
+
+            # Se iau in calcul doar cursurile de licenta si master.
+            if not re.match(r"[LM]-", course):
+                continue
+
+            # Exclude anumite categorii de cursuri.
+            if re.match(r"M-.*-Cercetare-", course):
+                continue
+            if re.match(r"M-.*-CSP-", course):
+                continue
+            if re.match(r"M-.*-ELD-", course):
+                continue
+            if re.match(r"M-.*-CSPED-", course):
+                continue
+            if re.match(r"M-.*-ET-", course):
+                continue
+            if re.match(r"M-.*-AR-", course):
+                continue
+
+            # Ignora denumirile care contin mai multe componente decat formatul standard.
+            if re.match(r"[LM]-A[1-4]-S[1-2]-[^-]+-[^-]+-[^-]+", course):
+                continue
+
+            # Pastreaza doar cursurile care respecta formatul asteptat.
+            if not re.match(r"[LM]-A[1-4]-S[1-2]-", course):
+                continue
+
+            # Sunt pastrate doar cursurile cu suficienti utilizatori.
+            if int(row[3]) < 5:
+                continue
+
+            courses[course] = {
                 "nfeedback": int(row[1]),
                 "perc": float(row[2]),
                 "users": int(row[3]),
                 "course_grade": float(row[4]),
-                }
-    csvfile.close()
+            }
 
-    print("\"curs\",\"num_feedback\",\"proc_feedback\",\"num_utilizatori\",\"evaluare_curs\"")
-    for k in courses:
-        print("\"{}\",\"{:d}\",\"{:4.2f}\",\"{:d}\",\"{:3.2f}\"".format(k, courses[k]["nfeedback"], courses[k]["perc"], courses[k]["users"], courses[k]["course_grade"]))
+    # Afiseaza antetul tabelului.
+    print("\"curs\",\"num_feedback\",\"proc_feedback\","
+          "\"num_utilizatori\",\"evaluare_curs\"")
+
+    # Afiseaza cursurile selectate.
+    for course, data in courses.items():
+        print(
+            "\"{}\",\"{:d}\",\"{:4.2f}\",\"{:d}\",\"{:3.2f}\"".format(
+                course,
+                data["nfeedback"],
+                data["perc"],
+                data["users"],
+                data["course_grade"],
+            )
+        )
 
 
 if __name__ == "__main__":

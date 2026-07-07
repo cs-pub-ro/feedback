@@ -1,76 +1,92 @@
-#!/usr/bin/env python
+#!/usr/bin/env python3
 
 import sys
 import csv
-import glob
-import os
-import re
 
-
+# Numarul minim de feedback-uri necesar pentru includerea asistentului.
 NUM_LIMIT = 10
 
 
 def stats(asist):
+    # Dictionar care grupeaza asistentii in functie de evaluare.
     zones = {
-            "4-5": {
-                "nfeedback": 0,
-                "eval": 0.0,
-                "num": 0
-                },
-            "3-4": {
-                "nfeedback": 0,
-                "eval": 0.0,
-                "num": 0
-                },
-            "2-3": {
-                "nfeedback": 0,
-                "eval": 0.0,
-                "num": 0
-                },
-            "1-2": {
-                "nfeedback": 0,
-                "eval": 0.0,
-                "num": 0
-                }
-            }
-    for c in asist.keys():
-        if asist[c]["asist_grade"] > 4:
-            idx = "4-5"
-        elif asist[c]["asist_grade"] > 3:
-            idx = "3-4"
-        elif asist[c]["asist_grade"] > 2:
-            idx = "2-3"
-        else:
-            idx = "1-2"
-        zones[idx]["num"] += 1
-        zones[idx]["nfeedback"] += asist[c]["nfeedback"]
-        zones[idx]["eval"] += asist[c]["nfeedback"] * asist[c]["asist_grade"]
+        "4-5": {"nfeedback": 0, "eval": 0.0, "num": 0},
+        "3-4": {"nfeedback": 0, "eval": 0.0, "num": 0},
+        "2-3": {"nfeedback": 0, "eval": 0.0, "num": 0},
+        "1-2": {"nfeedback": 0, "eval": 0.0, "num": 0},
+    }
 
-    print("\"zona\",\"num_prof\",\"proc_prof\",\"n_med_feedback\",\"eval_med\"")
-    for idx in zones.keys():
-        if zones[idx]["num"]:
-            print("\"{}\",\"{:d}\",\"{:4.2f}\",\"{:5.2f}\",\"{:3.2f}\"".format(idx, zones[idx]["num"], 100.0 * zones[idx]["num"] / len(asist), float(zones[idx]["nfeedback"]) / zones[idx]["num"], float(zones[idx]["eval"]) / zones[idx]["nfeedback"]))
+    # Incadreaza fiecare asistent in zona corespunzatoare.
+    for assistant in asist.values():
+        if assistant["asist_grade"] > 4:
+            zone = "4-5"
+        elif assistant["asist_grade"] > 3:
+            zone = "3-4"
+        elif assistant["asist_grade"] > 2:
+            zone = "2-3"
+        else:
+            zone = "1-2"
+
+        zones[zone]["num"] += 1
+        zones[zone]["nfeedback"] += assistant["nfeedback"]
+        zones[zone]["eval"] += (
+            assistant["nfeedback"] * assistant["asist_grade"]
+        )
+
+    # Afiseaza rezultatele.
+    print("\"zona\",\"num_prof\",\"proc_prof\","
+          "\"n_med_feedback\",\"eval_med\"")
+
+    total_asist = len(asist)
+
+    for zone, data in zones.items():
+        if data["num"] == 0:
+            continue
+
+        # Evita impartirea la zero.
+        if data["nfeedback"] == 0:
+            continue
+
+        print(
+            "\"{}\",\"{:d}\",\"{:4.2f}\",\"{:5.2f}\",\"{:3.2f}\"".format(
+                zone,
+                data["num"],
+                100.0 * data["num"] / total_asist,
+                data["nfeedback"] / data["num"],
+                data["eval"] / data["nfeedback"],
+            )
+        )
 
 
 def main():
+    # Verifica argumentele din linia de comanda.
     if len(sys.argv) != 2:
         sys.stderr.write("Usage: {} <prof-file>\n".format(sys.argv[0]))
         sys.exit(1)
 
+    # Dictionar cu informatiile fiecarui asistent.
     asist = {}
-    csvfile = open(sys.argv[1], "rt")
-    reader = csv.reader(csvfile, delimiter=',', quotechar='"')
-    # Skip header.
-    h = next(reader)
-    for row in reader:
-        if int(row[1]) < NUM_LIMIT:
-            continue
-        asist[row[0]] = {
+
+    with open(sys.argv[1], "rt", newline="") as csvfile:
+        reader = csv.reader(csvfile, delimiter=",", quotechar='"')
+
+        # Sare peste antet.
+        next(reader, None)
+
+        # Citeste toate inregistrarile.
+        for row in reader:
+            if len(row) < 4:
+                continue
+
+            # Sunt pastrati doar asistentii cu suficiente feedback-uri.
+            if int(row[1]) < NUM_LIMIT:
+                continue
+
+            asist[row[0]] = {
                 "nfeedback": int(row[1]),
                 "course_grade": float(row[2]),
-                "asist_grade": float(row[3])
-                }
-    csvfile.close()
+                "asist_grade": float(row[3]),
+            }
 
     stats(asist)
 
