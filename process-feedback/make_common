@@ -1,5 +1,9 @@
 #!/bin/bash
 
+# Exit immediately if a command exits with a non-zero status
+set -e
+
+# Verify that exactly two arguments are provided
 if test $# -ne 2; then
     echo "Usage: $0 <csv-input-folder> <output-common-folder>" 1>&2
     exit 1
@@ -8,35 +12,47 @@ fi
 in="$1"
 out="$2"
 
+# Verify that the input directory exists
 if test ! -d "$in"; then
-    echo "Error: Folder $in does not exist or is not a folder." 1>&2
+    echo "Error: Folder '$in' does not exist or is not a folder." 1>&2
     exit 1
 fi
 
-if test ! -d "$out"; then
-    echo "Error: Folder $out does not exist or is not a folder." 1>&2
-    exit 1
-fi
+# Ensure that the output directory exists
+mkdir -p "$out"
 
-IFS='\n'
+# Set IFS to newline and enable nullglob for robust path handling
+IFS=$'\n'
+shopt -s nullglob
+
+# Iterate through all CSV files, extract the course identifier, and sort uniquely
 for i in "$in"/*.csv; do
     b="$(basename "$i")"
     grep -o '[LM]-A[1-4]-S[1-2]-[^-]\+' <<< "$b"
 done | sort -u | \
-while read id; do
-    num=$(ls "$in"/"$id"-*.csv 2> /dev/null | wc -l)
-    if test $num -eq 0; then
+while read -r id; do
+    # Count how many files match the current course identifier
+    num=$(ls "$in/$id"-*.csv 2> /dev/null | wc -l)
+    if test "$num" -eq 0; then
         continue
     fi
-    if test $num -eq 1; then
-        result="$out"/$(basename "$in"/"$id"-*.csv)
-        echo "Creating $result ..."
-        head -1 "$(ls "$in"/"$id"-*.csv | head -1)" > "$result"
-        tail -q -n +2 "$in"/"$id"-*.csv >> "$result"
-        continue
+    
+    # Determine the output filename: if only one file exists, keep the original name;
+    # if multiple series exist, group them under a single "-all.csv" suffix.
+    if test "$num" -eq 1; then
+        single_file=$(ls "$in/$id"-*.csv | head -n 1)
+        result="$out/$(basename "$single_file")"
+    else
+        result="$out/$id-all.csv"
     fi
-    result="$out"/"$id"-all.csv
+    
     echo "Creating $result ..."
-    head -1 "$(ls "$in"/"$id"-*.csv | head -1)" > "$result"
-    tail -q -n +2 "$in"/"$id"-*.csv >> "$result"
+    
+    # Extract the header from the first matching file
+    first_file=$(ls "$in/$id"-*.csv | head -n 1)
+    head -n 1 "$first_file" > "$result"
+    
+    # Append the content of all matching files starting from the second line (skipping header)
+    tail -q -n +2 "$in/$id"-*.csv >> "$result"
 done
+

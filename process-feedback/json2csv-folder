@@ -1,5 +1,9 @@
 #!/bin/bash
 
+# Exit immediately if a command exits with a non-zero status
+set -e
+
+# Verify that exactly two arguments are provided
 if test $# -ne 2; then
     echo "Usage: $0 <json-folder> <csv-folder>" 1>&2
     exit 1
@@ -8,8 +12,27 @@ fi
 in="$1"
 out="$2"
 
-a=("$in"/*.json)
-for i in "${a[@]}"; do
+# Verify that the input directory exists
+if test ! -d "$in"; then
+    echo "Error: Input folder '$in' does not exist." 1>&2
+    exit 1
+fi
+
+# Ensure that the output directory exists
+mkdir -p "$out"
+
+# Verify that the helper script json2csv-file exists and is executable
+if test ! -x "./json2csv-file"; then
+    echo "Error: Helper script './json2csv-file' is missing or not executable." 1>&2
+    exit 1
+fi
+
+# Enable nullglob to safely skip the loop if no JSON files exist
+shopt -s nullglob
+
+# Iterate and convert all JSON files in the directory
+for i in "$in"/*.json; do
     echo "Converting $i ..."
-    ./json2csv-file "$i" > "$out"/"$(basename "$i" .json)".csv
+    ./json2csv-file "$i" > "$out/$(basename "$i" .json).csv"
 done
+

@@ -1,5 +1,9 @@
 #!/bin/bash
 
+# Exit immediately if a command exits with a non-zero status
+set -e
+
+# Verify that exactly one argument (the top-level data folder) is provided
 if test $# -ne 1; then
     echo "Usage: $0 <top-folder>" 1>&2
     exit 1
@@ -7,19 +11,41 @@ fi
 
 top="$1"
 
+# Verify that the specified top-level folder exists
 if test ! -d "$top"; then
-    echo "Error: Folder $top does not exist or is not a folder." 1>&2
+    echo "Error: Folder '$top' does not exist or is not a folder." 1>&2
     exit 1
 fi
 
-rm -f "$top"/csv/entire/*
-rm -f "$top"/csv/common/*
-rm -f "$top"/csv/per-series/*
-rm -f "$top"/csv/per-semester/*
+# Function to safely clear files in a directory if it exists
+clean_dir_files() {
+    local dir="$1"
+    if test -d "$dir"; then
+        echo "Cleaning files in $dir ..."
+        rm -f "$dir"/* 2>/dev/null || true
+    fi
+}
 
-find "$top"/xls -type f -delete
-find "$top"/sep -type f -delete
-find "$top"/sep-xls -type f -delete
-find "$top"/processed-xls -type f -delete
-find "$top"/sep-processed -type f -delete
-find "$top"/sep-processed-xls -type f -delete
+# Function to safely delete files inside a folder recursively if it exists
+delete_recursive() {
+    local dir="$1"
+    if test -d "$dir"; then
+        echo "Deleting files recursively in $dir ..."
+        find "$dir" -type f -delete 2>/dev/null || true
+    fi
+}
+
+# Clear flat output directories
+clean_dir_files "$top/csv/entire"
+clean_dir_files "$top/csv/common"
+clean_dir_files "$top/csv/per-series"
+clean_dir_files "$top/csv/per-semester"
+
+# Recursively clear other processed/separated categories
+delete_recursive "$top/xls"
+delete_recursive "$top/sep"
+delete_recursive "$top/sep-xls"
+delete_recursive "$top/processed-xls"
+delete_recursive "$top/sep-processed"
+delete_recursive "$top/sep-processed-xls"
+

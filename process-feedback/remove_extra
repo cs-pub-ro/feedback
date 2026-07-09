@@ -1,5 +1,9 @@
 #!/bin/bash
 
+# Exit immediately if a command exits with a non-zero status
+set -e
+
+# Verify that exactly one argument (the input CSV folder) is provided
 if test $# -ne 1; then
     echo "Usage: $0 <csv-folder>" 1>&2
     exit 1
@@ -7,4 +11,14 @@ fi
 
 in="$1"
 
+# Verify that the target folder exists
+if test ! -d "$in"; then
+    echo "Error: Folder '$in' does not exist." 1>&2
+    exit 1
+fi
+
+echo "Removing extra CSP files from '$in'..."
+
+# Delete temporary files that match the CSP pattern
 find "$in" -type f -name '*-CSP-*.csv' -delete
+

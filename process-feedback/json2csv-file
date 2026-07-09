@@ -1,5 +1,9 @@
 #!/bin/bash
 
+# Exit immediately if a command exits with a non-zero status
+set -e
+
+# Verify that exactly one argument (the input JSON file) is provided
 if test $# -ne 1; then
     echo "Usage: $0 <json-file>" 1>&2
     exit 1
@@ -7,14 +11,27 @@ fi
 
 in="$1"
 
+# Verify that the input file exists and is a regular file
+if test ! -f "$in"; then
+    echo "Error: File '$in' does not exist or is not a file." 1>&2
+    exit 1
+fi
+
+# Extract questionnaire headers (questions) from the JSON.
+# Note: Hardcoded to maximum 25 questions due to legacy tool limits.
 get_header()
 {
     jq '.anonattempts[] | [.responses][0][] | [.name][]' | head -25 | sed 's/<span.*$/"/g' | pr -25 -a -t -s,
 }
 
+# Extract response values from the JSON.
+# Note: Relies on flat-stream grouping via 'pr -25', which can shift columns if responses are skipped.
 json_to_csv()
 {
     jq '.anonattempts[] | [.responses][][] | [.printval] | @csv' | sed 's/\\"//g' | pr -25 -a -t -s,
 }
 
-(cat "$in" | get_header ; cat "$in" | json_to_csv) | nl -s ',' | sed 's/^[ ]\+\([0-9]\)/1/g'
+# Run the header and body conversion, number the rows, and strip leading padding spaces.
+# Uses sed 's/^[ ]\+//g' to clean up leading spaces from 'nl' output without corrupting row index digits.
+(get_header < "$in"; json_to_csv < "$in") | nl -s ',' | sed 's/^[ ]\+//g'
+

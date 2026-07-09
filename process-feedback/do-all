@@ -1,5 +1,9 @@
 #!/bin/bash
 
+# Exit immediately if a command exits with a non-zero status
+set -e
+
+# Verify that exactly one argument (the top-level data folder) is provided
 if test $# -ne 1; then
     echo "Usage: $0 <top-folder>" 1>&2
     exit 1
@@ -7,29 +11,64 @@ fi
 
 top="$1"
 
+# Verify that the specified top-level folder exists
 if test ! -d "$top"; then
-    echo "Error: Folder $top does not exist or is not a folder." 1>&2
+    echo "Error: Folder '$top' does not exist or is not a folder." 1>&2
     exit 1
 fi
 
+# List of required helper scripts
+required_scripts=(
+    "./separate_acs"
+    "./make_entire"
+    "./make_common"
+    "./make_per_series"
+    "./make_per_semester"
+    "./process_folder"
+    "./append_average"
+    "./csv2xlsx"
+)
+
+# Verify all required helper scripts exist and are executable
+for script in "${required_scripts[@]}"; do
+    if test ! -x "$script"; then
+        echo "Error: Required helper script '$script' is missing or not executable." 1>&2
+        exit 1
+    fi
+done
+
+echo "Starting feedback processing workflow..."
+
+# 1. Separate ACS students into CTI and IS folders
+echo "[1/7] Separating ACS students..."
 ./separate_acs "$top"/csv/raw/ "$top"/sep/
 
+# 2. Generate aggregated files containing all responses (entire)
+echo "[2/7] Generating 'entire' aggregated files..."
 ./make_entire "$top"/csv/raw/ "$top"/csv/entire/
 ./make_entire "$top"/sep/cti/raw/ "$top"/sep/cti/entire/
 ./make_entire "$top"/sep/is/raw/ "$top"/sep/is/entire/
 
+# 3. Generate common course-wide feedback files (across series)
+echo "[3/7] Generating 'common' aggregated files..."
 ./make_common "$top"/csv/raw/ "$top"/csv/common/
 ./make_common "$top"/sep/cti/raw/ "$top"/sep/cti/common/
 ./make_common "$top"/sep/is/raw/ "$top"/sep/is/common/
 
+# 4. Generate series-level aggregated files
+echo "[4/7] Generating 'per-series' aggregated files..."
 ./make_per_series "$top"/csv/raw/ "$top"/csv/per-series/
 ./make_per_series "$top"/sep/cti/raw/ "$top"/sep/cti/per-series/
 ./make_per_series "$top"/sep/is/raw/ "$top"/sep/is/per-series/
 
+# 5. Generate semester-level aggregated files
+echo "[5/7] Generating 'per-semester' aggregated files..."
 ./make_per_semester "$top"/csv/raw/ "$top"/csv/per-semester/
 ./make_per_semester "$top"/sep/cti/raw/ "$top"/sep/cti/per-semester/
 ./make_per_semester "$top"/sep/is/raw/ "$top"/sep/is/per-semester/
 
+# 6. Process all raw and aggregated CSV folders through python processor
+echo "[6/7] Processing CSV folders with python engine..."
 ./process_folder "$top"/csv/raw/ "$top"/processed/raw/
 ./process_folder "$top"/csv/entire/ "$top"/processed/entire/
 ./process_folder "$top"/csv/common/ "$top"/processed/common/
@@ -48,9 +87,13 @@ fi
 ./process_folder "$top"/sep/is/per-series/ "$top"/sep-processed/is/per-series/
 ./process_folder "$top"/sep/is/per-semester/ "$top"/sep-processed/is/per-semester/
 
+# 7. Append averages to the processed series files for CTI and IS
+echo "[7/7] Appending averages..."
 ./append_average "$top"/sep-processed/cti/
 ./append_average "$top"/sep-processed/is/
 
+# 8. Convert all CSV folders into final XLSX spreadsheets
+echo "Converting all folders to XLSX..."
 ./csv2xlsx "$top"/csv/raw/ "$top"/xlsx/raw/
 ./csv2xlsx "$top"/csv/entire/ "$top"/xlsx/entire/
 ./csv2xlsx "$top"/csv/common/ "$top"/xlsx/common/
@@ -87,3 +130,6 @@ fi
 ./csv2xlsx "$top"/sep-processed/is/common/ "$top"/sep-processed-xlsx/is/common/
 ./csv2xlsx "$top"/sep-processed/is/per-series/ "$top"/sep-processed-xlsx/is/per-series/
 ./csv2xlsx "$top"/sep-processed/is/average/ "$top"/sep-processed-xlsx/is/average/
+
+echo "Feedback processing completed successfully."
+

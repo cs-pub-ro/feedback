@@ -1,5 +1,9 @@
 #!/bin/bash
 
+# Exit immediately if any command fails
+set -e
+
+# Verify that exactly one argument (the input directory) is provided
 if test $# -ne 1; then
     echo "Usage: $0 <csv-input-folder>" 1>&2
     exit 1
@@ -7,46 +11,82 @@ fi
 
 in="$1"
 
+# Verify that the input directory exists
 if test ! -d "$in"; then
-    echo "Error: Folder $in does not exist or is not a folder." 1>&2
+    echo "Error: Folder '$in' does not exist or is not a folder." 1>&2
     exit 1
 fi
 
-IFS='\n'
+# Ensure the output directory for averages exists
+mkdir -p "$in/average"
+
+# Use nullglob to avoid running the loop if no CSV files are found
+shopt -s nullglob
+
+# Set IFS to newline to handle file names with spaces correctly
+IFS=$'\n'
+
 for i in "$in"/raw/*.csv; do
     base=$(basename "$i" .csv)
+    
+    # Extract prefix (e.g. L-A1-S1), course name, and series from file name
     b=$(echo "$base" | sed "s/^\([LM]-[^-]\+-[^-]\+\)-.*$/\1/g")
     course=$(echo "$base" | sed "s/^[LM]-[^-]\+-[^-]\+-\([^-\.]\+\).*$/\1/g")
     series=$(echo "$base" | sed "s/^.*-\([^-]\+\)$/\1/g")
-    #echo "base: $b, course: $course, series: $series"
 
-    result="$in"/average/"$base".csv
+    result="$in/average/$base.csv"
     echo "Writing to $result ..."
     cp "$i" "$result"
 
+    # Append a blank line separator
     echo '""' >> "$result"
 
-    # Looking for common file.
-    common="$in"/common/"$b"-"$course"-all.csv
+    # 1. Process common (course-wide) stats if available
+    common="$in/common/$b-$course-all.csv"
     echo "Looking for $common ..."
     if test -f "$common"; then
-        rest=$(sed -n '/Mediu/ { s/^[^,]\+,[^,]\+,\(.*\)$/\1/g ; p }' "$common")
-        num_feedbacks=$(grep 'Mediu' "$common" | cut -d ',' -f 2 | tr -d '"')
-        num_courses=$(ls "$in"/raw/"$b"-"$course"-*.csv | wc -l)
-        average=$(("$num_feedbacks" / "$num_courses"))
-        #echo "num_feedbacks: $num_feedbacks, num_courses: $num_courses, average: $average"
-        echo "\"Medie cursuri "$course" de la toate seriile\",\"$average\",$rest" >> "$result"
+        # Extract the fields from the "Mediu" row (ignoring first two columns)
+        rest=$(sed -n '/Mediu/ { s/^[^,]\+,[^,]\+,\(.*\)$/\1/g ; p }' "$common" | head -n 1)
+        
+        # Get count of feedbacks from the "Mediu" row (second column)
+        num_feedbacks=$(grep -m 1 'Mediu' "$common" | cut -d ',' -f 2 | tr -d '"')
+        
+        # Count how many individual series directories have raw feedback for this course
+        num_courses=$(ls "$in"/raw/"$b"-"$course"-*.csv 2>/dev/null | wc -l)
+        
+        # Calculate course-wide average feedback count (safeguarding against division by zero)
+        if test -n "$num_feedbacks" && test "$num_courses" -gt 0; then
+            average=$(("$num_feedbacks" / "$num_courses"))
+        else
+            average=0
+        fi
+        
+        # Append the calculated average to the file
+        echo "\"Medie cursuri $course de la toate seriile\",\"$average\",$rest" >> "$result"
     fi
 
-    # Looking for per-series files
-    per_series="$in"/per-series/"$b"-"$series".csv
+    # 2. Process per-series stats if available
+    per_series="$in/per-series/$b-$series.csv"
     echo "Looking for $per_series ..."
     if test -f "$per_series"; then
-        rest=$(sed -n '/Mediu/ { s/^[^,]\+,[^,]\+,\(.*\)$/\1/g ; p }' "$per_series")
-        num_feedbacks=$(grep 'Mediu' "$per_series" | cut -d ',' -f 2 | tr -d '"')
-        num_courses=$(ls "$in"/raw/"$b"-*-"$series".csv | wc -l)
-        average=$(("$num_feedbacks" / "$num_courses"))
-        #echo "num_feedbacks: $num_feedbacks, num_courses: $num_courses, average: $average"
+        # Extract the fields from the "Mediu" row
+        rest=$(sed -n '/Mediu/ { s/^[^,]\+,[^,]\+,\(.*\)$/\1/g ; p }' "$per_series" | head -n 1)
+        
+        # Get count of feedbacks
+        num_feedbacks=$(grep -m 1 'Mediu' "$per_series" | cut -d ',' -f 2 | tr -d '"')
+        
+        # Count how many courses this series takes in raw format
+        num_courses=$(ls "$in"/raw/"$b"-*-"$series".csv 2>/dev/null | wc -l)
+        
+        # Calculate series average (safeguarding against division by zero)
+        if test -n "$num_feedbacks" && test "$num_courses" -gt 0; then
+            average=$(("$num_feedbacks" / "$num_courses"))
+        else
+            average=0
+        fi
+        
+        # Append the calculated series average to the file
         echo "\"Medie cursuri de la seria $series\",\"$average\",$rest" >> "$result"
     fi
 done
+
