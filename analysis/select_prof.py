@@ -1,40 +1,63 @@
-#!/usr/bin/env python
+#!/usr/bin/env python3
 
 import sys
 import csv
-import glob
-import os
-import re
 
+# Prag minim pentru procentul de feedback.
 PERC_LIMIT = 7.0
+
+# Numar minim de feedback-uri necesar pentru afisare.
 NUM_LIMIT = 15
 
+
 def main():
+    # Verifica numarul de argumente primite.
     if len(sys.argv) != 2:
         sys.stderr.write("Usage: {} <prof-file>\n".format(sys.argv[0]))
         sys.exit(1)
 
+    # Dictionar care retine informatiile fiecarui profesor.
     profs = {}
-    csvfile = open(sys.argv[1], "rt")
-    reader = csv.reader(csvfile, delimiter=',', quotechar='"')
-    # Skip header.
-    h = next(reader)
-    for row in reader:
-        profs[row[0]] = {
+
+    # Deschide fisierul CSV.
+    with open(sys.argv[1], "rt", newline="") as csvfile:
+        reader = csv.reader(csvfile, delimiter=",", quotechar='"')
+
+        # Sare peste antet.
+        next(reader, None)
+
+        # Citeste fiecare profesor din fisier.
+        for row in reader:
+            # Ignora liniile incomplete.
+            if len(row) < 7:
+                continue
+
+            profs[row[0]] = {
                 "ncourses": int(row[1]),
                 "nfeedback": int(row[2]),
                 "perc": float(row[3]),
                 "users": int(row[4]),
                 "course_grade": float(row[5]),
-                "prof_grade": float(row[6])
-                }
-    csvfile.close()
+                "prof_grade": float(row[6]),
+            }
 
-    print("\"prof\",\"num_cursuri\",\"num_feedback\",\"proc_feedback\",\"num_utilizatori\",\"evaluare_curs\",\"evaluare_prof\"")
-    for k in sorted(profs, key=lambda x: profs[x]["prof_grade"], reverse=True):
-        if profs[k]["perc"] < PERC_LIMIT or profs[k]["nfeedback"] < NUM_LIMIT:
+    # Afiseaza antetul tabelului.
+    print("\"prof\",\"num_cursuri\",\"num_feedback\",\"proc_feedback\","
+          "\"num_utilizatori\",\"evaluare_curs\",\"evaluare_prof\"")
+
+    # Sorteaza profesorii descrescator dupa evaluarea profesorului.
+    for prof in sorted(
+        profs,
+        key=lambda name: profs[name]["prof_grade"],
+        reverse=True,
+    ):
+        data = profs[prof]
+
+        # Afiseaza doar profesorii care indeplinesc pragurile minime.
+        if data["perc"] < PERC_LIMIT or data["nfeedback"] < NUM_LIMIT:
             continue
-        print("\"{}\",\"{:d}\",\"{:d}\",\"{:4.2f}\",\"{:d}\",\"{:3.2f}\",\"{:3.2f}\"".format(k, profs[k]["ncourses"], profs[k]["nfeedback"], profs[k]["perc"], profs[k]["users"], profs[k]["course_grade"], profs[k]["prof_grade"]))
+
+        print("\"{}\",\"{:d}\",\"{:d}\",\"{:4.2f}\",\"{:d}\",\"{:3.2f}\",\"{:3.2f}\"".format(prof,data["ncourses"],data["nfeedback"],data["perc"],data["users"],data["course_grade"],data["prof_grade"],))
 
 
 if __name__ == "__main__":
