@@ -1,36 +1,65 @@
-#!/usr/bin/env python
+#!/usr/bin/env python3
 
 import sys
 import csv
-import glob
-import os
-import re
 
 
 def main():
+    # Verifica argumentele din linia de comanda.
     if len(sys.argv) != 2:
         sys.stderr.write("Usage: {} <prof-file>\n".format(sys.argv[0]))
         sys.exit(1)
 
+    # Dictionar cu informatiile fiecarui profesor.
     profs = {}
-    csvfile = open(sys.argv[1], "rt")
-    reader = csv.reader(csvfile, delimiter=',', quotechar='"')
-    # Skip header.
-    h = next(reader)
-    for row in reader:
-        profs[row[0]] = {
+
+    # Deschide fisierul CSV.
+    with open(sys.argv[1], "rt", newline="") as csvfile:
+        reader = csv.reader(csvfile, delimiter=",", quotechar='"')
+
+        # Sare peste antet.
+        next(reader, None)
+
+        # Citeste toate inregistrarile.
+        for row in reader:
+            # Ignora liniile incomplete.
+            if len(row) < 7:
+                continue
+
+            profs[row[0]] = {
                 "ncourses": int(row[1]),
                 "nfeedback": int(row[2]),
                 "perc": float(row[3]),
                 "users": int(row[4]),
                 "course_grade": float(row[5]),
-                "prof_grade": float(row[6])
-                }
-    csvfile.close()
+                "prof_grade": float(row[6]),
+            }
 
-    print("\"prof\",\"num_cursuri\",\"num_feedback\",\"proc_feedback\",\"num_utilizatori\",\"evaluare_curs\",\"evaluare_prof\"")
-    for k in sorted(profs, key=lambda x: profs[x]["perc"], reverse=True):
-        print("\"{}\",\"{:d}\",\"{:d}\",\"{:4.2f}\",\"{:d}\",\"{:3.2f}\",\"{:3.2f}\"".format(k, profs[k]["ncourses"], profs[k]["nfeedback"], profs[k]["perc"], profs[k]["users"], profs[k]["course_grade"], profs[k]["prof_grade"]))
+    # Afiseaza antetul tabelului.
+    print("\"prof\",\"num_cursuri\",\"num_feedback\","
+          "\"proc_feedback\",\"num_utilizatori\","
+          "\"evaluare_curs\",\"evaluare_prof\"")
+
+    # Sorteaza profesorii descrescator dupa procentul de feedback.
+    for prof in sorted(
+        profs,
+        key=lambda name: profs[name]["perc"],
+        reverse=True,
+    ):
+        data = profs[prof]
+
+        print(
+            "\"{}\",\"{:d}\",\"{:d}\",\"{:4.2f}\","
+            "\"{:d}\",\"{:3.2f}\",\"{:3.2f}\"".format(
+                prof,
+                data["ncourses"],
+                data["nfeedback"],
+                data["perc"],
+                data["users"],
+                data["course_grade"],
+                data["prof_grade"],
+            )
+        )
 
 
 if __name__ == "__main__":
