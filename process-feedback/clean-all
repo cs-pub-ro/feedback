@@ -43,9 +43,14 @@ clean_dir_files "$top/csv/per-semester"
 
 # Recursively clear other processed/separated categories
 delete_recursive "$top/xls"
+delete_recursive "$top/xlsx"
 delete_recursive "$top/sep"
 delete_recursive "$top/sep-xls"
+delete_recursive "$top/sep-xlsx"
 delete_recursive "$top/processed-xls"
+delete_recursive "$top/processed-xlsx"
 delete_recursive "$top/sep-processed"
 delete_recursive "$top/sep-processed-xls"
+delete_recursive "$top/sep-processed-xlsx"
+
 
