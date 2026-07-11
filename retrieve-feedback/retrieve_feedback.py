@@ -271,8 +271,8 @@ def get_user_feedback():
         # '/' is not valid in file names, therefore replace it.
         filename = course_name.replace("/", "|") + ".json"
 
-        with open(filename, "w") as outfile:
-            json.dump(res_json, outfile, indent=4)
+        with open(filename, "w", encoding = "utf-8") as outfile:
+            json.dump(res_json, outfile, indent=4, ensure_ascii = False)
 
 
 def main():

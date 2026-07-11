@@ -132,7 +132,7 @@ def get_stats(text, csv_data, f):
 
     # General evaluation.
     row.append(f(csv_data, get_eval, 4))
-    row.append(f(csv_data, float, 5))
+    row.append(f(csv_data, get_nota, 5))
     row.append(f(csv_data, get_eval, 6))
     row.append(f(csv_data, get_eval, 7))
     row.append(f(csv_data, get_h, 8))

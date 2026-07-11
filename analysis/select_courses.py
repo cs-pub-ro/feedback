@@ -38,9 +38,6 @@ def main():
     with open(sys.argv[1], "rt", newline="") as csvfile:
         reader = csv.reader(csvfile, delimiter=",", quotechar='"')
 
-        # Daca fisierul contine antet, acesta este ignorat.
-        next(reader, None)
-
         # Citeste fiecare curs din fisier.
         for row in reader:
 

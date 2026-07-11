@@ -4,8 +4,6 @@
 # sudo pip3 install requests
 # https://docs.moodle.org/dev/Web_service_API_functions
 
-#!/usr/bin/env python3
-
 
 
 import requests

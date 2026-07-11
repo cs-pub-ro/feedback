@@ -22,9 +22,6 @@ def main():
     with open(sys.argv[1], "rt", newline="") as csvfile:
         reader = csv.reader(csvfile, delimiter=",", quotechar='"')
 
-        # Sare peste antet, daca exista.
-        next(reader, None)
-
         # Parcurge toate cursurile.
         for row in reader:
             # Ignora liniile incomplete.
