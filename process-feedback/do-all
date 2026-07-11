@@ -129,6 +129,7 @@ echo "Converting all folders to XLSX..."
 ./csv2xlsx "$top"/sep-processed/is/entire/ "$top"/sep-processed-xlsx/is/entire/
 ./csv2xlsx "$top"/sep-processed/is/common/ "$top"/sep-processed-xlsx/is/common/
 ./csv2xlsx "$top"/sep-processed/is/per-series/ "$top"/sep-processed-xlsx/is/per-series/
+./csv2xlsx "$top"/sep-processed/is/per-semester/ "$top"/sep-processed-xlsx/is/per-semester/
 ./csv2xlsx "$top"/sep-processed/is/average/ "$top"/sep-processed-xlsx/is/average/
 
 echo "Feedback processing completed successfully."
