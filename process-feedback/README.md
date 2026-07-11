@@ -1,86 +1,162 @@
-# Process curs.pub.ro Feedback
+# curs.pub.ro Feedback Processor
 
-These are are a set of quick'n'dirty scripts to process [curs.pub.ro](http://curs.pub.ro) feedback. curs.pub.ro is based on [Moodle](https://moodle.org) and is used in [University POLITEHNICA of Bucharest](http://www.upb.ro).
+This repository contains a suite of automation and processing scripts designed to parse, aggregate, analyze, and format student feedback collected from [curs.pub.ro](http://curs.pub.ro) (a Moodle-based e-learning platform used at the National University of Science and Technology POLITEHNICA Bucharest). 
 
-## Requirements
+These scripts process raw feedback data (exported in JSON or XLS format), segment students by department/series, aggregate responses at various academic levels, calculate descriptive statistics (minimum, average, maximum, per-lecturer, and per-assistant stats), and generate formatted Excel (`.xlsx`) spreadsheets for reporting.
 
-You need the `gnumeric` package installed on your system. It's easy to install it on Linux systems. You can use brew or MacPorts on macOS.
+---
 
+## 📋 System Requirements
 
-Make sure `gnumeric` package is installed. We need the `ssconvert` tool
+To run the processing pipeline, ensure you have the following dependencies installed on your system:
 
-```
-razvan@drone:~/feedback.git$ which ssconvert
-/usr/bin/ssconvert
-razvan@drone:~/feedback.git$ dpkg -S $(which ssconvert)
-gnumeric: /usr/bin/ssconvert
-```
+*   **Linux/Bash environment** (tested on Ubuntu/Debian)
+*   **Python 3.x**
+*   **jq** (Command-line JSON processor)
+*   **gnumeric** (Provides the `ssconvert` utility for CSV/XLSX conversions)
 
-## Setting Up
+### Installing Dependencies
 
-Clone the repository.
-
-```
-razvan@drone:~$ git clone https://github.com/cs-pub-ro/feedback feedback.git
-Cloning into 'feedback.git'...
-remote: Enumerating objects: 53, done.
-remote: Total 53 (delta 0), reused 0 (delta 0), pack-reused 53
-Unpacking objects: 100% (53/53), done.
+On Ubuntu/Debian-based systems, you can install the required packages using:
+```bash
+sudo apt update
+sudo apt install python3 jq gnumeric
 ```
 
-Change to the repository folder, create the processing folder (`so2`) in our case and get the initial "unprocessed" spreadsheet in that folder.
+---
 
-```
-razvan@drone:~$ cd feedback.git/process-feedback/
-razvan@drone:~/feedback.git/process-feedback$ mkdir so2
- LICENSE   README  'SO2 2013-2014 - Feedback studenti - neprelucrat.xls'   csv2xls.sh   process_feedback.py   so2   xls2csv.sh
-razvan@drone:~/feedback.git/process-feedback$ cp ~/school/so2/SO2\ 2013-2014\ -\ Feedback\ studenti\ -\ neprelucrat.xls so2/
-razvan@drone:~/feedback.git/process-feedback$ ls so2
-'SO2 2013-2014 - Feedback studenti - neprelucrat.xls'
-```
+## 🛠️ Repository Contents
 
-## Repository Contents
+The project is structured into primary pipeline controllers, helper scripts, and the Python processing engine.
 
-There are three scripts as part of the repository:
-  * `xls2csv.sh` converts all `.xls` files to `.csv` files in the folder passed as argument. `.csv` files are required for the actual processing.
-  * `process_feedback.py` does the actual processing resulting in a new file with the `-prelucrat.csv` suffix.
-  * `csv2xls.sh` converts the resulting `-prelucrat.csv` file to an `.xls` file.
+### Core Pipelines
+*   `all-prepare` - Converts raw Moodle JSON exports to clean CSV files.
+*   `do-all` - The master orchestration script that executes the separation, aggregation, analysis, and Excel conversion workflow.
+*   `clean-all` - Cleans up all generated files (CSV, XLS, XLSX) and temporary directories, leaving only your raw input data.
 
-See how to use them below.
+### Parser & Processing Engines
+*   `json2csv-folder` - Converts a folder containing Moodle JSON exports to CSVs.
+*   `json2csv-file` - Extract questionnaire headers and student responses from a single Moodle JSON file.
+*   `process_feedback.py` - The core Python engine. It computes min, average, max stats, and breaks down the feedback by course lecturers and assistants.
+*   `process_folder` - Runs the Python engine on all CSV files in a directory.
 
-## Processing the Feedback
+### Aggregation & Structuring Helpers
+*   `separate_acs` - Separates Automatic Control and Computer Science (ACS) feedback files into CTI (Computer Science) and IS (Systems Engineering) directories based on series prefixes.
+*   `make_entire` - Aggregates all feedback files (e.g., Bachelor's `L-*.csv` and Master's `M-*.csv`) into single files.
+*   `make_common` - Aggregates series-level feedback for the same course into a single file (e.g., `L-A1-S1-USO-all.csv` from series `CA`, `CB`, etc.).
+*   `make_per_series` - Groups and aggregates feedback by series (e.g., CA, CB, CC, CD).
+*   `make_per_semester` - Groups and aggregates feedback by semester and year levels.
+*   `append_average` - Appends course-wide averages and series averages to individual teacher/assistant feedback files.
 
-We run scripts in order: `xls2csv.sh`, `process_feedback.py` and `csv2xls.sh`.
+### Conversion Utilities
+*   `csv2xlsx` - Batch-converts CSV folders to XLSX files using `ssconvert`.
+*   `xls2csv.sh` - Legacy utility to batch-convert `.xls` or `.xlsx` files in a folder into `.csv` format.
 
-```
-razvan@drone:~/feedback.git/process-feedback$ ./xls2csv.sh
-Usage: ./xls2csv.sh DIR_DATA
-razvan@drone:~/feedback.git/process-feedback$ ./xls2csv.sh so2/
-Convert SO2 2013-2014 - Feedback studenti - neprelucrat.xls to SO2 2013-2014 - Feedback studenti - neprelucrat.csv
-razvan@drone:~/feedback.git/process-feedback$ ls so2/
-'SO2 2013-2014 - Feedback studenti - neprelucrat.csv'  'SO2 2013-2014 - Feedback studenti - neprelucrat.xls'
-razvan@drone:~/feedback.git/process-feedback$ ./process_feedback.py so2/
-Generate results in so2//SO2 2013-2014 - Feedback studenti - neprelucrat-prelucrat.csv
-razvan@drone:~/feedback.git/process-feedback$ ls so2/
-'SO2 2013-2014 - Feedback studenti - neprelucrat-prelucrat.csv'  'SO2 2013-2014 - Feedback studenti - neprelucrat.csv'  'SO2 2013-2014 - Feedback studenti - neprelucrat.xls'
-razvan@drone:~/feedback.git/process-feedback$ cat so2/SO2\ 2013-2014\ -\ Feedback\ studenti\ -\ neprelucrat-prelucrat.csv
-"categorie","count","Nr. ore","Eval gen","Nota astept","Incarcare mai mare","Prezenta C","Prezenta L","Preg. C","Preg. L","Expl clare C","Expl clare L","Rasp clare C","Rasp clare L","Interes C","Interes L","Comport. C","Comport. L","Expl supl C","Expl supl L","Materiale C","Materiale L","Nr. teme","Indepl. ob."
-"Minim","51","5","3","5","0","1","2","3","4","2","3","3","4","2","3","3","33","4","3","4","2","4","2"
-"Mediu","51","9.65","4.61","7.82","1.69","3.1","3.78","5.18","5.41","4.59","5.12","5.14","5.35","4.71","5.22","5.2","2345.04","5.37","5.12","5.33","4.71","5.2","4.22"
-"Maxim","51","17","6","10","2","4","4","6","6","6","6","6","6","6","6","6","9953","6","6","6","6","6","6"
-"Octavian Purdila","49","9.53","4.61","7.86","1.67","3.08","3.8","5.18","5.43","4.59","5.16","5.16","5.39","4.71","5.24","5.22","2221.84","5.41","5.14","5.37","4.69","5.2","4.24"
-"Razvan Deaconescu","2","12.5","4.5","7.0","2.0","3.5","3.5","5.0","5.0","4.5","4.0","4.5","4.5","4.5","4.5","4.5","5363.5","4.5","4.5","4.5","5.0","5.0","3.5"
-"Razvan Deaconescu","20","10.55","4.6","8.35","1.7","3.15","3.9","5.2","5.7","4.6","5.45","5.35","5.6","4.75","5.55","5.5","2846.65","5.7","5.2","5.5","4.65","5.35","4.25"
-"Daniel Baluta","9","9.33","4.78","7.33","1.78","3.44","3.89","5.44","5.44","4.78","5.0","4.89","5.11","4.56","5.0","5.44","1610.0","5.33","5.33","5.33","5.22","5.22","4.22"
-"Dumitru-Vlăduţ DOGARU","16","8.94","4.5","7.31","1.56","2.94","3.69","5.06","5.19","4.63","4.94","5.06","5.25","4.81","5.19","4.75","1988.75","5.13","5.0","5.19","4.94","5.25","4.31"
-"Laura-Mihaela VASILESCU","6","9.0","4.67","8.17","1.83","2.83","3.5","5.0","5.0","4.17","4.67","5.0","5.17","4.5","4.5","5.0","2725.67","5.0","4.83","5.17","3.5","4.5","3.83"
-razvan@drone:~/feedback.git/process-feedback$ ./csv2xls.sh
-Usage: ./csv2xls.sh DIR_DATA
-razvan@drone:~/feedback.git/process-feedback$ ./csv2xls.sh so2/
-Convert SO2 2013-2014 - Feedback studenti - neprelucrat-prelucrat.csv to SO2 2013-2014 - Feedback studenti - neprelucrat-prelucrat.xls
-razvan@drone:~/feedback.git/process-feedback$ ls so2/
-'SO2 2013-2014 - Feedback studenti - neprelucrat-prelucrat.csv'  'SO2 2013-2014 - Feedback studenti - neprelucrat.csv'
-'SO2 2013-2014 - Feedback studenti - neprelucrat-prelucrat.xls'  'SO2 2013-2014 - Feedback studenti - neprelucrat.xls'
+---
+
+## 🔄 Workflow Pipeline
+
+The complete feedback processing workflow can be visualized as follows:
+
+```mermaid
+graph TD
+    A[Moodle JSON Exports] -->|all-prepare| B(raw CSVs)
+    B -->|do-all| C[separate_acs]
+    C -->|CTI & IS separation| D(Raw CTI / IS CSVs)
+    
+    B & D -->|make_entire / make_common / make_per_series / make_per_semester| E(Aggregated CSVs)
+    
+    B & E -->|process_folder + process_feedback.py| F(Processed Statistics CSVs)
+    
+    F -->|append_average| G(Processed CSVs with Course/Series Averages)
+    
+    F & G & E -->|csv2xlsx| H[Final XLSX Spreadsheets]
 ```
 
-The resulting file `SO2 2013-2014 - Feedback studenti - neprelucrat-prelucrat.xls` shows all numerical results for teachers and assistants.
+---
+
+## 🚀 Usage Guide
+
+### Step 1: Set Up Directory Structure
+Create a root data directory (e.g., `feedback_data/`) and copy your exported JSON files from curs.pub.ro into `json/raw/` under that folder:
+
+```bash
+mkdir -p feedback_data/json/raw
+# Copy your Moodle questionnaire .json files into feedback_data/json/raw/
+```
+
+> [!IMPORTANT]
+> The raw JSON files must follow the standard naming convention used by the department:
+> `[L|M]-A[Year]-S[Semester]-[Course]-[Series].json`
+> (e.g., `L-A1-S1-USO-CA.json` for Bachelor, Year 1, Semester 1, Uso course, series CA).
+
+### Step 2: Convert JSON to CSV
+Run the preparation script to convert raw JSON exports to CSVs:
+
+```bash
+./all-prepare feedback_data
+```
+This reads from `feedback_data/json/raw/`, produces clean CSV files in `feedback_data/csv/raw/`, and automatically strips out any temporary or irrelevant files.
+
+### Step 3: Run the Processing Pipeline
+Execute the master processing pipeline:
+
+```bash
+./do-all feedback_data
+```
+This script automates the entire aggregation, processing, averaging, and XLSX conversion.
+
+### Step 4: Access Your Outputs
+All generated outputs will be located in the `feedback_data/` directory. The structure will be:
+
+*   `feedback_data/csv/` - Intermediate aggregated CSVs (entire, common, per-series, per-semester).
+*   `feedback_data/sep/` - Raw CSVs separated by department (`cti/` and `is/`).
+*   `feedback_data/processed/` - CSVs after calculating metrics (Min, Average, Max, and per-teacher/assistant breakdown).
+*   `feedback_data/sep-processed/` - Processed CSVs for CTI/IS, including a subfolder `average/` containing course/series benchmark averages appended.
+*   `feedback_data/xlsx/` - Converted spreadsheets of basic aggregated data.
+*   `feedback_data/processed-xlsx/` - Converted spreadsheets of processed global metrics.
+*   `feedback_data/sep-processed-xlsx/` - **The final spreadsheets for teachers and departments**, containing detailed evaluations, breakdowns, and average benchmarks.
+
+### Cleanup
+To reset the data directory and remove all generated files (keeping only your raw `json/raw` input):
+
+```bash
+./clean-all feedback_data
+```
+
+---
+
+## 📊 Evaluation Metrics & Questionnaire Structure
+
+The Python processor (`process_feedback.py`) parses columns **4 through 21** of the feedback questionnaire (mapping to questions 1–18 in Moodle):
+
+| Index | Questionnaire Topic | Question Context / Text |
+| :---: | :--- | :--- |
+| **4** | General Evaluation | General course/lab quality rating |
+| **5** | Expected Grade | Expected grade for the course |
+| **6** | Workload | General student workload (low, average, high) |
+| **7** | Infrastructure | Location equipment and room conditions |
+| **8** | Attendance | Student attendance percentage |
+| **9** | Course Mastery | Lecturer's knowledge and stapanirea materiei |
+| **10**| Presentation Method | Lecturer's method of explanation |
+| **11**| Stimulation | Course stimulation of interest |
+| **12**| Course Behavior | Lecturer's attitude and behavior |
+| **13**| Course Materials | Sufficiency of course materials |
+| **14**| Application Mastery | Assistant's knowledge and preparation |
+| **15**| Individual Support | Assistant's support for individual activity |
+| **16**| Q&A | Assistant's answers to student questions |
+| **17**| Application Behavior| Assistant's attitude and behavior |
+| **18**| Application Materials| Sufficiency of application/laboratory guides |
+| **19**| Study Time | Number of study hours spent per week for homework |
+| **20**| Homework Difficulty | Quantity and difficulty of tasks/homework |
+| **21**| Homework Utility | Homework usefulness in understanding the subject |
+
+The script processes these responses to output:
+*   **Minim / Mediu / Maxim**: General statistics for each question.
+*   **Titulari Curs**: Average ratings of each course lecturer.
+*   **Asistenți**: Average ratings of each laboratory assistant.
+
+---
+
+## 📜 License
+This project is developed and maintained by the Computer Science Department (cs.pub.ro) at University POLITEHNICA of Bucharest.

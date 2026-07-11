@@ -1,5 +1,9 @@
 #!/bin/bash
 
+# Exit immediately if a command exits with a non-zero status
+set -e
+
+# Verify that exactly two arguments are provided
 if test $# -ne 2; then
     echo "Usage: $0 <csv-input-folder> <output-per-series-folder>" 1>&2
     exit 1
@@ -8,38 +12,63 @@ fi
 in="$1"
 out="$2"
 
+# Verify that the input directory exists
 if test ! -d "$in"; then
-    echo "Error: Folder $in does not exist or is not a folder." 1>&2
+    echo "Error: Folder '$in' does not exist or is not a folder." 1>&2
     exit 1
 fi
 
-if test ! -d "$out"; then
-    echo "Error: Folder $out does not exist or is not a folder." 1>&2
-    exit 1
-fi
+# Ensure that the output directory exists
+mkdir -p "$out"
 
-for init in "L-A1-S1" "L-A1-S2" "L-A2-S1" "L-A2-S2" "L-A3-S1" "L-A3-S2" "L-A4-S1" "L-A4-S2" "M-A1-S1" "M-A1-S2" "M-A2-S1" "M-A2-S2"; do
-    for series in "CA" "CB" "CC" "CD" "AA" "AB" "AC" "C1" "C2" "C3" "C4" "A" "B" "Tehnologia informaţiei" "CTI" "IS" "AAC" "ABD" "eGuv" "G" "GMRV" "IA" "ISI" "MTI" "SAS" "SCPD" "SPF" "SRIC" "SSA" "AII" "CASTR" "IMSA"; do
-        num=$(ls "$in"/"$init"-*-"$series".csv 2> /dev/null | wc -l)
-        if test $num -eq 0; then
-            continue
-        fi
-        result="$out"/"$init"-"$series".csv
-        echo "Creating $result ..."
-        head -1 "$(ls "$in"/"$init"-*-"$series".csv | head -1)" > "$result"
-        tail -q -n +2 "$in"/"$init"-*-"$series".csv >> "$result"
+# Set IFS to newline and enable nullglob to handle file names safely and natively
+IFS=$'\n'
+shopt -s nullglob
+
+# Hardcoded lists of prefixes and series (as used in the legacy system)
+prefixes_semester=(
+    "L-A1-S1" "L-A1-S2" "L-A2-S1" "L-A2-S2" "L-A3-S1" "L-A3-S2" "L-A4-S1" "L-A4-S2"
+    "M-A1-S1" "M-A1-S2" "M-A2-S1" "M-A2-S2"
+)
+prefixes_year=("L-A1" "L-A2" "L-A3" "L-A4" "M-A1" "M-A2")
+
+series_list=(
+    "CA" "CB" "CC" "CD" "AA" "AB" "AC" "C1" "C2" "C3" "C4" "A" "B" "Tehnologia informaţiei"
+    "CTI" "IS" "AAC" "ABD" "eGuv" "G" "GMRV" "IA" "ISI" "MTI" "SAS" "SCPD" "SPF" "SRIC"
+    "SSA" "AII" "CASTR" "IMSA"
+)
+
+# Helper function to aggregate CSV files matching a specific glob pattern
+aggregate_series() {
+    local init="$1"
+    local series="$2"
+    local glob_pattern="$3"
+    
+    # Expand glob natively into a Bash array without spawning subshells
+    local match_files=("$in"/$glob_pattern)
+    if test ${#match_files[@]} -eq 0; then
+        return 0
+    fi
+    
+    local result="$out/$init-$series.csv"
+    echo "Creating $result ..."
+    
+    # Write header using the first matching file, then append data from all (skipping headers)
+    head -n 1 "${match_files[0]}" > "$result"
+    tail -q -n +2 "${match_files[@]}" >> "$result"
+}
+
+# 1. Aggregate semester-specific files by series (e.g. L-A1-S1-SO-CA.csv -> L-A1-S1-CA.csv)
+for init in "${prefixes_semester[@]}"; do
+    for series in "${series_list[@]}"; do
+        aggregate_series "$init" "$series" "$init-*-${series}.csv"
     done
 done
 
-for init in "L-A1" "L-A2" "L-A3" "L-A4" "M-A1" "M-A2"; do
-    for series in "CA" "CB" "CC" "CD" "AA" "AB" "AC" "C1" "C2" "C3" "C4" "A" "B" "Tehnologia informaţiei" "CTI" "IS" "AAC" "ABD" "eGuv" "G" "GMRV" "IA" "ISI" "MTI" "SAS" "SCPD" "SPF" "SRIC" "SSA" "AII" "CASTR" "IMSA"; do
-        num=$(ls "$in"/"$init"-*-*-"$series".csv 2> /dev/null | wc -l)
-        if test $num -eq 0; then
-            continue
-        fi
-        result="$out"/"$init"-"$series".csv
-        echo "Creating $result ..."
-        head -1 "$(ls "$in"/"$init"-*-*-"$series".csv | head -1)" > "$result"
-        tail -q -n +2 "$in"/"$init"-*-*-"$series".csv >> "$result"
+# 2. Aggregate year-specific files by series (e.g. L-A1-S1-SO-CA.csv -> L-A1-CA.csv)
+for init in "${prefixes_year[@]}"; do
+    for series in "${series_list[@]}"; do
+        aggregate_series "$init" "$series" "$init-*-*-${series}.csv"
     done
 done
+

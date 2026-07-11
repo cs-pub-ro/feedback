@@ -1,5 +1,9 @@
 #!/bin/bash
 
+# Exit immediately if a command exits with a non-zero status
+set -e
+
+# Verify that exactly two arguments are provided
 if test $# -ne 2; then
     echo "Usage: $0 <input-folder> <output-separated-folder>" 1>&2
     exit 1
@@ -7,43 +11,57 @@ fi
 
 in="$1"
 out="$2"
-cti="$2"/cti/raw
-is="$2"/is/raw
+cti="$out/cti/raw"
+is="$out/is/raw"
 
+# Verify that the input directory exists
 if test ! -d "$in"; then
-    echo "Error: Argument $in (input) is not a folder." 1>&2
+    echo "Error: Argument '$in' (input) is not a folder." 1>&2
     exit 1
 fi
 
-if test ! -d "$out"; then
-    echo "Error: Argument $out (output) is not a folder." 1>&2
-    exit 1
-fi
+# Ensure that the destination directories exist
+mkdir -p "$cti" "$is"
 
-if test ! -d "$cti"; then
-    echo "Error: $cti folder does not exist. Please create it beforehand." 1>&2
-    exit 1
-fi
+# Set IFS to newline and enable nullglob to handle file names safely and natively
+IFS=$'\n'
+shopt -s nullglob
 
-if test ! -d "$is"; then
-    echo "Error: $is subfolder does not exist. Please create it beforehand." 1>&2
-    exit 1
-fi
+# List of prefixes and CTI-specific series to search and separate
+prefixes=(
+    "L-A1-S1" "L-A1-S2" "L-A2-S1" "L-A2-S2" "L-A3-S1" "L-A3-S2" "L-A4-S1" "L-A4-S2"
+    "M-A1-S1" "M-A1-S2" "M-A2-S1" "M-A2-S2"
+)
+cti_series=(
+    "CA" "CB" "CC" "CD" "C1" "C2" "C3" "C4" "Tehnologia informaţiei" "CTI" "AAC" "ABD"
+    "eGuv" "G" "GMRV" "IA" "ISI" "MTI" "SAS" "SCPD" "SPF" "SRIC" "SSA" "EGOV"
+)
 
-for init in "L-A1-S1" "L-A1-S2" "L-A2-S1" "L-A2-S2" "L-A3-S1" "L-A3-S2" "L-A4-S1" "L-A4-S2" "M-A1-S1" "M-A1-S2" "M-A2-S1" "M-A2-S2"; do
-    for series in "CA" "CB" "CC" "CD" "C1" "C2" "C3" "C4" "Tehnologia informaţiei" "CTI" "AAC" "ABD" "eGuv" "G" "GMRV" "IA" "ISI" "MTI" "SAS" "SCPD" "SPF" "SRIC" "SSA" "EGOV"; do
-        num=$(ls "$in"/"$init"-*-"$series".* 2> /dev/null | wc -l)
-        if test $num -lt 1; then
-            continue
-        fi
-        ln -f "$in"/"$init"-*-"$series".* "$cti"
+# 1. Identify and link/copy CTI-specific feedback files
+for init in "${prefixes[@]}"; do
+    for series in "${cti_series[@]}"; do
+        # Expand matching files natively into a Bash array
+        match_files=("$in"/$init-*-$series.*)
+        for f in "${match_files[@]}"; do
+            # Skip if it is not a regular file
+            test -f "$f" || continue
+            
+            # Try to hardlink first (keeps behavior identical); fallback to cp if cross-filesystem
+            ln -f "$f" "$cti" 2>/dev/null || cp -pf "$f" "$cti"
+        done
     done
 done
 
-IFS='\n'
+# 2. Link/copy all remaining feedback files (the IS department)
 for f in "$in"/*; do
+    # Skip directories or non-files
+    test -f "$f" || continue
+    
     b="$(basename "$f")"
-    if test ! -f "$cti"/"$b"; then
-        ln -f "$f" "$is"
+    
+    # If the file wasn't categorized under CTI, send it to IS
+    if test ! -f "$cti/$b"; then
+        ln -f "$f" "$is" 2>/dev/null || cp -pf "$f" "$is"
     fi
 done
+

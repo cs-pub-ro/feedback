@@ -1,18 +1,45 @@
 #!/bin/bash
 
+# Exit immediately if a command exits with a non-zero status
+set -e
+
+# Verify that exactly two arguments are provided
 if test $# -ne 2; then
     echo "Usage: $0 <csv-folder> <xlsx-folder>" 1>&2
     exit 1
 fi
 
-if ! command -v ssconvert > /dev/null 2>&1; then
-    echo 'ssconvert missing (search for the "gnumeric" package)' 1>&2
+csv_dir="$1"
+xlsx_dir="$2"
+
+# Verify that the input directory exists
+if test ! -d "$csv_dir"; then
+    echo "Error: Input folder '$csv_dir' does not exist." 1>&2
     exit 1
 fi
 
+# Ensure that the output directory exists
+mkdir -p "$xlsx_dir"
+
+# Verify that ssconvert is installed
+if ! command -v ssconvert > /dev/null 2>&1; then
+    echo 'Error: ssconvert is missing (please install the "gnumeric" package).' 1>&2
+    exit 1
+fi
+
+# Set IFS to newline and enable nullglob to handle spaces and empty directories
 IFS=$'\n'
-for f in "$1"/*.csv; do
-    xlsx="$2"/"$(basename "$f" .csv).xlsx"
-    echo "Convert $f to $xlsx"
-    ssconvert "$f" "$xlsx" > /dev/null 2>&1
+shopt -s nullglob
+
+# Iterate and convert each CSV file
+for f in "$csv_dir"/*.csv; do
+    base_name=$(basename "$f" .csv)
+    xlsx="$xlsx_dir/$base_name.xlsx"
+    echo "Converting $f to $xlsx ..."
+    
+    # Run conversion and warn on failure instead of failing silently
+    if ! ssconvert "$f" "$xlsx" > /dev/null 2>&1; then
+        echo "Warning: Failed to convert '$f' to XLSX." 1>&2
+    fi
 done
+

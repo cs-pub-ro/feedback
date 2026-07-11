@@ -1,5 +1,9 @@
 #!/bin/bash
 
+# Exit immediately if a command exits with a non-zero status
+set -e
+
+# Verify that exactly two arguments are provided
 if test $# -ne 2; then
     echo "Usage: $0 <csv-unprocessed-folder> <csv-processed-folder>" 1>&2
     exit 1
@@ -8,7 +12,28 @@ fi
 in="$1"
 out="$2"
 
+# Verify that the input directory exists
+if test ! -d "$in"; then
+    echo "Error: Input folder '$in' does not exist." 1>&2
+    exit 1
+fi
+
+# Ensure that the output directory exists
+mkdir -p "$out"
+
+# Verify that the python processor engine script exists and is executable
+if test ! -x "./process_feedback.py"; then
+    echo "Error: Processing script './process_feedback.py' is missing or not executable." 1>&2
+    exit 1
+fi
+
+# Set IFS to newline and enable nullglob to safely handle empty directory listings
+IFS=$'\n'
+shopt -s nullglob
+
+# Iterate and process each CSV file through the Python engine
 for i in "$in"/*.csv; do
     echo "Processing $i ..."
-    ./process_feedback.py < "$i" > "$out"/"$(basename "$i")"
+    ./process_feedback.py < "$i" > "$out/$(basename "$i")"
 done
+

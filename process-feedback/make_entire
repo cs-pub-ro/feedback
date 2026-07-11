@@ -1,5 +1,9 @@
 #!/bin/bash
 
+# Exit immediately if a command exits with a non-zero status
+set -e
+
+# Verify that exactly two arguments are provided
 if test $# -ne 2; then
     echo "Usage: $0 <csv-input-folder> <output-entire-folder>" 1>&2
     exit 1
@@ -8,27 +12,48 @@ fi
 in="$1"
 out="$2"
 
+# Verify that the input directory exists
 if test ! -d "$in"; then
-    echo "Error: Folder $in does not exist or is not a folder." 1>&2
+    echo "Error: Folder '$in' does not exist or is not a folder." 1>&2
     exit 1
 fi
 
-if test ! -d "$out"; then
-    echo "Error: Folder $out does not exist or is not a folder." 1>&2
-    exit 1
+# Ensure that the output directory exists
+mkdir -p "$out"
+
+# Set IFS to newline and enable nullglob to handle file names safely
+IFS=$'\n'
+shopt -s nullglob
+
+# Check if there are any CSV files in the input folder
+files=("$in"/*.csv)
+if test ${#files[@]} -eq 0; then
+    echo "Warning: No CSV files found in '$in'. Skipping entire aggregation." 1>&2
+    exit 0
 fi
 
-result="$out"/L.csv
-echo "Creating $result ..."
-head -1 "$(ls "$in"/*.csv | head -1)" > "$result"
-tail -q -n +2 "$in"/L-*.csv >> "$result"
+# Use the first CSV file to extract the header
+header_file="${files[0]}"
 
-result="$out"/M.csv
-echo "Creating $result ..."
-head -1 "$(ls "$in"/*.csv | head -1)" > "$result"
-tail -q -n +2 "$in"/M-*.csv >> "$result"
+# Helper function to safely aggregate files matching a pattern
+aggregate_pattern() {
+    local pattern="$1"
+    local dest_file="$2"
+    
+    # Expand glob pattern into an array
+    local match_files=("$in"/$pattern)
+    
+    if test ${#match_files[@]} -gt 0; then
+        echo "Creating $dest_file ..."
+        head -n 1 "$header_file" > "$dest_file"
+        tail -q -n +2 "${match_files[@]}" >> "$dest_file"
+    else
+        echo "Info: No files found matching '$pattern'. Skipping $dest_file."
+    fi
+}
 
-result="$out"/all.csv
-echo "Creating $result ..."
-head -1 "$(ls "$in"/*.csv | head -1)" > "$result"
-tail -q -n +2 "$in"/*.csv >> "$result"
+# Aggregate License, Master, and all CSV files
+aggregate_pattern "L-*.csv" "$out/L.csv"
+aggregate_pattern "M-*.csv" "$out/M.csv"
+aggregate_pattern "*.csv" "$out/all.csv"
+
